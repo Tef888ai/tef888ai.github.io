@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chat öffnen</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1f4b;color:#fff;font:17px/1.5 system-ui,sans-serif}
+main{max-width:420px;padding:24px;text-align:center}
+a{display:inline-block;margin-top:14px;padding:12px 20px;border-radius:10px;background:#e0115f;color:#fff;text-decoration:none;font-weight:600}
+p{color:#c9d3ee}
+</style>
+</head>
+<body>
+<main>
+<h1 style="font-size:24px;margin:0 0 8px">Chat wird geöffnet …</h1>
+<p id="t">Falls nichts passiert, tippe auf den Knopf.</p>
+<a id="b" href="#">Chat in Claude öffnen</a>
+</main>
+<script>
+{
+const id=(location.hash||"").slice(1);
+const ok=/^local_[0-9a-f-]{36}$/.test(id);
+const b=document.getElementById("b");
+if(!ok){document.getElementById("t").textContent="Kein gültiger Chat angegeben.";b.hidden=true;}
+else{const u="claude://claude.ai/epitaxy/"+id;b.href=u;setTimeout(()=>{location.href=u;},150);}
+}
+</script>
+</body>
+</html>
