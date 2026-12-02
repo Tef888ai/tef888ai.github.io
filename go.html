@@ -15,7 +15,7 @@ p{color:#c9d3ee}
 <body>
 <main>
 <h1 style="font-size:24px;margin:0 0 8px">Chat wird geöffnet …</h1>
-<p id="t">Falls nichts passiert, tippe auf den Knopf.</p>
+<p id="t">Dieser Reiter schließt sich gleich von selbst. Falls nichts passiert, tippe auf den Knopf.</p>
 <a id="b" href="#">Chat in Claude öffnen</a>
 </main>
 <script>
@@ -24,7 +24,11 @@ const id=(location.hash||"").slice(1);
 const ok=/^local_[0-9a-f-]{36}$/.test(id);
 const b=document.getElementById("b");
 if(!ok){document.getElementById("t").textContent="Kein gültiger Chat angegeben.";b.hidden=true;}
-else{const u="claude://claude.ai/epitaxy/"+id;b.href=u;setTimeout(()=>{location.href=u;},150);}
+else{const u="claude://claude.ai/epitaxy/"+id;b.href=u;
+ const zu=()=>{try{window.close();}catch(e){}};
+ window.addEventListener("blur",()=>setTimeout(zu,400));
+ setTimeout(()=>{location.href=u;},150);
+ setTimeout(zu,8000);}
 }
 </script>
 </body>
