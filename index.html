@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HexWerk-Werkstatt | MetaTrader-5-Tools, Malbücher &amp; Planer</title>
-<meta name="description" content="HexWerk-Werkstatt: eigene Produkte (Trading-Bot-Buch, MT5-Werkzeuge, Malbücher und Planer zum Ausdrucken) und ruhige Erklärvideos. Alle Kanäle von HexWerk an einer Stelle.">
+<meta name="description" content="HexWerk-Werkstatt: Trading-Bot-Buch, MT5-Werkzeuge, Malbücher und Planer zum Ausdrucken. Alle Kanäle von HexWerk an einer Stelle.">
 <meta name="p:domain_verify" content="c485eb8536fcf306aaf50b545e9c9806"/>
 <link rel="canonical" href="https://tef888ai.github.io/">
 <link rel="icon" href="hw_logo.png">
@@ -54,6 +54,14 @@
   .massarbeit .knopf { display: inline-block; background: var(--gruen); color: var(--navy); font-weight: 800; font-size: 16px;
                        border-radius: 999px; padding: 11px 22px; text-decoration: none; }
   .massarbeit .knopf:active { transform: scale(0.98); }
+  .inhalt a.amazonbtn { background: #ff9900; border-color: #ff9900; color: var(--navy); font-weight: 700; }
+  .massarbeit.amazon { border-color: #ff9900; }
+  .massarbeit.amazon .sym { background: linear-gradient(135deg, #ff9900, #ffc266); }
+  .massarbeit.amazon .knopf { background: #ff9900; }
+  .massarbeit .klein { color: var(--grau); font-size: 12px; margin: 10px 0 0; }
+  .massreihe { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 16px; }
+  .massreihe section { display: flex; flex-direction: column; }
+  .massreihe .massarbeit { flex: 1; max-width: none; }
   section.gruppe { scroll-margin-top: 12px; }
   h2 { font-size: 15px; color: var(--gruen); letter-spacing: 1px; text-transform: uppercase; margin: 26px 0 10px; }
   h2 .hoch { float: right; color: var(--grau); font-size: 12px; font-weight: 400; letter-spacing: 0; text-transform: none; text-decoration: none; }
@@ -85,7 +93,7 @@
 <main>
 <header id="top">
   <img src="hw_logo.png" alt="HexWerk-Logo" width="56" height="56">
-  <div><h1>Hex<span>Werk</span>-Werkstatt</h1><div class="unter">Eigene Produkte und ruhige Erklärvideos</div></div>
+  <div><h1>Hex<span>Werk</span>-Werkstatt</h1></div>
 </header>
 
 <p class="lead">HexWerk macht Bücher, Werkzeuge und Vorlagen für Alltag und Hobby: ein Trading-Bot-Ratgeber, MetaTrader-5-Werkzeuge, Malbücher und Planer zum Ausdrucken. Hier sind alle Kanäle an einer Stelle.</p>
@@ -96,8 +104,9 @@
   <div class="treffer" id="treffer" role="status" aria-live="polite"></div>
 </div>
 
-<nav id="inhalt" class="inhalt" aria-label="Inhalt"><a class="alle" href="https://tef888ai.github.io/hexwerk/">Fundstücke &amp; Empfehlungen →</a><a class="massbtn" href="#massgeschneiderte-loesung">Maßgeschneiderte Lösung</a><a href="#wichtigste">Wichtigste</a><a href="#trading">Trading</a><a href="#malbuecher">Malbücher</a><a href="#spiele">Spiele &amp; Rätsel</a><a href="#ausbilder">Ausbilder (AEVO)</a><a href="#kanaele">Shops &amp; Kanäle</a></nav>
+<nav id="inhalt" class="inhalt" aria-label="Inhalt"><a class="alle" href="https://tef888ai.github.io/hexwerk/">Fundstücke &amp; Empfehlungen →</a><a class="massbtn" href="#massgeschneiderte-loesung">Maßgeschneiderte Lösung</a><a class="amazonbtn" href="#amazon-shop">Mein Amazon-Shop</a><a href="#wichtigste">Wichtigste</a><a href="#trading">Trading</a><a href="#malbuecher">Malbücher</a><a href="#spiele">Spiele &amp; Rätsel</a><a href="#ausbilder">Ausbilder (AEVO)</a><a href="#kanaele">Shops &amp; Kanäle</a></nav>
 
+<div class="massreihe" id="massreihe">
 <section class="mass" id="massgeschneiderte-loesung">
   <h2>Maßgeschneiderte Lösung<a class="hoch" href="#top">↑ nach oben</a></h2>
   <div class="massarbeit">
@@ -108,6 +117,19 @@
     </div>
   </div>
 </section>
+
+<section class="mass" id="amazon-shop">
+  <h2>Mein Amazon-Shop<a class="hoch" href="#top">↑ nach oben</a></h2>
+  <div class="massarbeit amazon">
+    <div class="sym"><svg viewBox="0 0 32 32" fill="none" stroke="#0b141e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11h18l-1.6 15H8.6z"/><path d="M12 14V9a4 4 0 0 1 8 0v5"/></svg></div>
+    <div>
+      <p>Alles an einem Ort: meine Bücher, Geschenkideen und die Fundstücke aus den Videos, sortiert in Listen.</p>
+      <a class="knopf" href="https://www.amazon.de/shop/trustedpro05f" rel="sponsored noopener" target="_blank">Zum Amazon-Shop</a>
+      <p class="klein">Werbung · Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</p>
+    </div>
+  </div>
+</section>
+</div>
 
 <section class="gruppe" id="wichtigste">
   <h2>Die wichtigsten Produkte<a class="hoch" href="#top">↑ nach oben</a></h2>
@@ -234,6 +256,10 @@
 <section class="gruppe" id="kanaele">
   <h2>Shops, Videos &amp; Ideen<a class="hoch" href="#top">↑ nach oben</a></h2>
   <div class="karten">
+    <div class="produkt" data-suche="mein amazon-shop bücher geschenkideen fundstücke aus den videos listen werbung shops, videos &amp; ideen amazon shop storefront">
+      <div class="bild"><img class="logo" src="hw_logo.png" alt="" width="64" height="80"></div>
+      <div class="text"><div class="name">Mein Amazon-Shop</div><div class="info">Bücher, Geschenkideen und Fundstücke aus den Videos (Werbung)</div><div class="wege"><a href="https://www.amazon.de/shop/trustedpro05f" rel="sponsored noopener" target="_blank" aria-label="Mein Amazon-Shop: Zum Amazon-Shop">Zum Amazon-Shop</a></div></div>
+    </div>
     <div class="produkt" data-suche="etsy-shop: druckvorlagen und digitale produkte malbücher, haushaltsbuch, rätselbuch, mt5-werkzeuge als download shops, videos &amp; ideen zum etsy-shop hexwerk shop download">
       <div class="bild"><img class="logo" src="bilder/etsy.jpg" alt="" width="64" height="80"></div>
       <div class="text"><div class="name">Etsy-Shop: Druckvorlagen und digitale Produkte</div><div class="info">Malbücher, Haushaltsbuch, Rätselbuch, MT5-Werkzeuge als Download</div><div class="wege"><a href="https://hexwerk.etsy.com" aria-label="Etsy-Shop: Druckvorlagen und digitale Produkte: Zum Etsy-Shop">Zum Etsy-Shop</a></div></div>
@@ -293,6 +319,7 @@
     gruppen.forEach(function (g) { g.hidden = !g.querySelector('.produkt:not([hidden])'); });
     if (inhalt) inhalt.hidden = !!q;
     var mass = document.getElementById('massgeschneiderte-loesung'); if (mass) mass.hidden = !!q;
+    var amz = document.getElementById('amazon-shop'); if (amz) amz.hidden = !!q;
     meld.textContent = !q ? '' : n ? n + ' Treffer' : 'Nichts gefunden. Probier zum Beispiel „Malbuch“, „Trading“ oder „Etsy“.';
   }
   feld.addEventListener('input', filtern);
