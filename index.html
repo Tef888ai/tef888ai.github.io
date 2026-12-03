@@ -41,6 +41,19 @@
   .inhalt a { background: var(--karte); border: 1px solid var(--blau); border-radius: 999px; padding: 7px 14px; color: var(--hell);
               font-size: 14px; text-decoration: none; }
   .inhalt a.alle { background: var(--gruen); border-color: var(--gruen); color: var(--navy); font-weight: 700; }
+  /* Abschnitt Maßgeschneiderte Lösung (03.12.2026) */
+  .inhalt a.massbtn { background: var(--blau); border-color: var(--blau); color: #fff; font-weight: 700; }
+  section.mass { scroll-margin-top: 12px; }
+  .massarbeit { display: flex; align-items: flex-start; gap: 14px; background: var(--karte); border: 1px solid var(--blau);
+                border-radius: 14px; padding: 16px; margin-bottom: 10px; max-width: 860px; }
+  .massarbeit .sym { flex: 0 0 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, var(--blau), var(--gruen));
+                     display: flex; align-items: center; justify-content: center; }
+  .massarbeit .sym svg { width: 28px; height: 28px; }
+  .massarbeit p { font-size: 15px; line-height: 1.55; margin-bottom: 14px; overflow-wrap: anywhere; }
+  .massarbeit p a { color: var(--gruen); }
+  .massarbeit .knopf { display: inline-block; background: var(--gruen); color: var(--navy); font-weight: 800; font-size: 16px;
+                       border-radius: 999px; padding: 11px 22px; text-decoration: none; }
+  .massarbeit .knopf:active { transform: scale(0.98); }
   section.gruppe { scroll-margin-top: 12px; }
   h2 { font-size: 15px; color: var(--gruen); letter-spacing: 1px; text-transform: uppercase; margin: 26px 0 10px; }
   h2 .hoch { float: right; color: var(--grau); font-size: 12px; font-weight: 400; letter-spacing: 0; text-transform: none; text-decoration: none; }
@@ -83,7 +96,18 @@
   <div class="treffer" id="treffer" role="status" aria-live="polite"></div>
 </div>
 
-<nav id="inhalt" class="inhalt" aria-label="Inhalt"><a class="alle" href="https://tef888ai.github.io/hexwerk/">Fundstücke &amp; Empfehlungen →</a><a href="#wichtigste">Wichtigste</a><a href="#trading">Trading</a><a href="#malbuecher">Malbücher</a><a href="#spiele">Spiele &amp; Rätsel</a><a href="#ausbilder">Ausbilder (AEVO)</a><a href="#kanaele">Shops &amp; Kanäle</a></nav>
+<nav id="inhalt" class="inhalt" aria-label="Inhalt"><a class="alle" href="https://tef888ai.github.io/hexwerk/">Fundstücke &amp; Empfehlungen →</a><a class="massbtn" href="#massgeschneiderte-loesung">Maßgeschneiderte Lösung</a><a href="#wichtigste">Wichtigste</a><a href="#trading">Trading</a><a href="#malbuecher">Malbücher</a><a href="#spiele">Spiele &amp; Rätsel</a><a href="#ausbilder">Ausbilder (AEVO)</a><a href="#kanaele">Shops &amp; Kanäle</a></nav>
+
+<section class="mass" id="massgeschneiderte-loesung">
+  <h2>Maßgeschneiderte Lösung<a class="hoch" href="#top">↑ nach oben</a></h2>
+  <div class="massarbeit">
+    <div class="sym"><svg viewBox="0 0 32 32" fill="none" stroke="#0b141e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 9 4 16l7 7"/><path d="M21 9l7 7-7 7"/><path d="M18 6l-4 20"/></svg></div>
+    <div>
+      <p>Maßgeschneidert für dich: HexWerk entwickelt Programme, Excel-Lösungen, Trading-Bots (EAs), Indikatoren und Automatisierungen genau nach deinen Wünschen. Sag, was du brauchst: <a href="mailto:hexwerk.shop@proton.me?subject=Anfrage%20ma%C3%9Fgeschneiderte%20L%C3%B6sung">hexwerk.shop@proton.me</a></p>
+      <a class="knopf" href="mailto:hexwerk.shop@proton.me?subject=Anfrage%20ma%C3%9Fgeschneiderte%20L%C3%B6sung">Anfrage schreiben</a>
+    </div>
+  </div>
+</section>
 
 <section class="gruppe" id="wichtigste">
   <h2>Die wichtigsten Produkte<a class="hoch" href="#top">↑ nach oben</a></h2>
@@ -268,6 +292,7 @@
     });
     gruppen.forEach(function (g) { g.hidden = !g.querySelector('.produkt:not([hidden])'); });
     if (inhalt) inhalt.hidden = !!q;
+    var mass = document.getElementById('massgeschneiderte-loesung'); if (mass) mass.hidden = !!q;
     meld.textContent = !q ? '' : n ? n + ' Treffer' : 'Nichts gefunden. Probier zum Beispiel „Malbuch“, „Trading“ oder „Etsy“.';
   }
   feld.addEventListener('input', filtern);
