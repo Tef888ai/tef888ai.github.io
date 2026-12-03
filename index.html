@@ -120,6 +120,13 @@
   }
   @media (min-width: 1000px) { .karten { grid-template-columns: repeat(3, minmax(0, 1fr)); } .az { columns: 3; } }
   @media (min-width: 700px) and (max-width: 999px) { .az { columns: 2; } }
+
+/* Alex 03.12. 15:4x: beide Knöpfe gleich hoch und ganz links */
+.massreihe .massarbeit { display: grid; grid-template-columns: 44px 1fr; grid-template-rows: 1fr auto; column-gap: 14px; row-gap: 0; align-items: start; }
+.massreihe .massarbeit > div:not(.sym) { display: contents; }
+.massreihe .massarbeit .sym { grid-column: 1; grid-row: 1; }
+.massreihe .massarbeit p { grid-column: 2; grid-row: 1; }
+.massreihe .massarbeit .knopf { grid-column: 1 / -1; grid-row: 2; justify-self: start; align-self: end; }
 </style>
 </head>
 <body>
