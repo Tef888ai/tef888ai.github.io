@@ -401,9 +401,9 @@
   <h2>QM-Vorlagen für Betriebe<a class="hoch" href="#inhalt">↑ Übersicht</a></h2>
   <p class="abschnitt-info">Pareto, Regelkarte, FMEA und mehr als Excel-Vorlage</p>
   <div class="karten">
-    <div class="produkt" id="p-qm-vorlagen-11-tabellen-fuer-qualitaetsmanagement" data-suche="qm-vorlagen: 11 tabellen für qualitätsmanagement pareto, regelkarte, fmea und mehr · 11 arbeitsblätter in einer datei qm-vorlagen für betriebe bei etsy bei digistore24 etsy digistore24 digistore digistore24 qm vorlagen excel vorlagen qualitaetsmanagement fmea pareto regelkarte betrieb betriebe firma nr qm">
+    <div class="produkt" id="p-qm-vorlagen-11-tabellen-fuer-qualitaetsmanagement" data-suche="qm-vorlagen: 11 tabellen für qualitätsmanagement pareto, regelkarte, fmea und mehr · 11 arbeitsblätter in einer datei qm-vorlagen für betriebe bei etsy ansehen und kaufen etsy digistore digistore24 qm vorlagen excel vorlagen qualitaetsmanagement fmea pareto regelkarte betrieb betriebe firma nr qm">
       <div class="bild"><img src="bilder/4628233003.jpg" alt="Titelbild: QM-Vorlagen: 11 Tabellen für Qualitätsmanagement" width="64" height="80"></div>
-      <div class="text"><div class="nrn"><span class="nr" title="Nr. QM">QM</span><span class="eigen">HexWerk</span></div><div class="name">QM-Vorlagen: 11 Tabellen für Qualitätsmanagement</div><div class="info">Pareto, Regelkarte, FMEA und mehr · 11 Arbeitsblätter in einer Datei</div><div class="wege"><a href="https://www.etsy.com/de/listing/4628233003" rel="noopener" target="_blank" aria-label="QM-Vorlagen: 11 Tabellen für Qualitätsmanagement: Bei Etsy">Bei Etsy</a><a href="https://www.digistore24.com/product/781801" rel="noopener" target="_blank" aria-label="QM-Vorlagen: 11 Tabellen für Qualitätsmanagement: Bei Digistore24">Bei Digistore24</a></div></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. QM">QM</span><span class="eigen">HexWerk</span></div><div class="name">QM-Vorlagen: 11 Tabellen für Qualitätsmanagement</div><div class="info">Pareto, Regelkarte, FMEA und mehr · 11 Arbeitsblätter in einer Datei</div><div class="wege"><a href="https://www.etsy.com/de/listing/4628233003" rel="noopener" target="_blank" aria-label="QM-Vorlagen: 11 Tabellen für Qualitätsmanagement: Bei Etsy">Bei Etsy</a><a href="/qm-vorlagen/" aria-label="QM-Vorlagen: 11 Tabellen für Qualitätsmanagement: Ansehen und kaufen">Ansehen und kaufen</a></div></div>
     </div>
   </div>
 </section>
@@ -477,6 +477,10 @@
     <div class="produkt" id="p-animal-coloring-book-for-kids" data-suche="animal coloring book for kids paperback · 42 cute animals english books amazon.com amazon english nr en9">
       <div class="bild"><img src="bilder/B0HMG8KCV4.jpg" alt="Cover: Animal Coloring Book for Kids" width="64" height="80"></div>
       <div class="text"><div class="nrn"><span class="nr" title="Nr. EN9">EN9</span><span class="eigen">HexWerk</span></div><div class="name">Animal Coloring Book for Kids</div><div class="info">Paperback · 42 cute animals</div><div class="wege"><a href="https://www.amazon.com/dp/B0HMG8KCV4" rel="noopener" target="_blank" aria-label="Animal Coloring Book for Kids: Amazon.com">Amazon.com</a></div></div>
+    </div>
+    <div class="produkt" id="p-qm-templates" data-suche="qm templates pareto, control chart, fmea and more · 11 worksheets in one file english books view and buy english nr en10">
+      <div class="bild"><img src="bilder/qm-templates.jpg" alt="Cover: QM Templates" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. EN10">EN10</span><span class="eigen">HexWerk</span></div><div class="name">QM Templates</div><div class="info">Pareto, control chart, FMEA and more · 11 worksheets in one file</div><div class="wege"><a href="/en/qm-templates/" aria-label="QM Templates: View and buy">View and buy</a></div></div>
     </div>
   </div>
 </section>
@@ -568,6 +572,7 @@
     <a href="#fuer-lehrer" data-nrs="34">PERSEN smart Creator<span class="aznr">34</span></a>
     <a href="#p-phase-10" data-nrs="4">Phase 10<span class="aznr">4</span></a>
     <h3>Q</h3>
+    <a href="#p-qm-templates" data-nrs="EN10">QM Templates<span class="aznr">EN10</span></a>
     <a href="#p-qm-vorlagen-11-tabellen-fuer-qualitaetsmanagement" data-nrs="QM">QM-Vorlagen: 11 Tabellen für Qualitätsmanagement<span class="aznr">QM</span></a>
     <h3>R</h3>
     <a href="#raetseln-statt-scrollen" data-nrs="20">Rätselbuch – Brain Games<span class="aznr">20</span></a>
@@ -631,7 +636,9 @@
   function passt(k, x) {
     // Zahl: als Nummer aus den Videos („nr 37“) ODER als normales Wort im Text („Phase 10“, „33 Motive“, „25.000“)
     if (/^\d+$/.test(x)) return k._s.indexOf(' nr ' + x + ' ') > -1 || k._t.indexOf(' ' + x + ' ') > -1;
-    return k._s.indexOf(x) > -1 || (/\d/.test(x) && k._t.indexOf(' ' + trenn(x) + ' ') > -1);
+    // Kürzel mit Ziffer („EN1“, „gta6“) nur als ganzes Wort, sonst findet „EN1“ auch „EN10“ (Punkt 97)
+    if (/\d/.test(x)) return k._s.indexOf(' ' + x + ' ') > -1 || k._t.indexOf(' ' + trenn(x) + ' ') > -1;
+    return k._s.indexOf(x) > -1;
   }
   function filtern() {
     var q = norm(feld.value).trim(), w = q ? q.split(/\s+/) : [], n = 0;
