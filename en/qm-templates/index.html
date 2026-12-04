@@ -69,7 +69,10 @@
   .schluss .stext { flex: 1 1 260px; }
   .schluss .stitel { font-weight: 700; font-size: 18px; }
   .schluss .knoepfe { flex: 1 1 260px; }
-  footer { margin-top: 40px; border-top: 1px solid var(--linie); padding-top: 18px; font-size: 13px; color: var(--grau); }
+  .frist-offen { background: #4a3a10; color: var(--gelb); border: 1px dashed var(--gelb); border-radius: 6px; padding: 0 6px; }
+  .ds24 { margin-top: 34px; }
+  .ds24-platzhalter { border: 2px dashed var(--gelb); border-radius: 14px; padding: 16px; color: var(--gelb); font-size: 14px; text-align: center; }
+  footer { margin-top: 24px; border-top: 1px solid var(--linie); padding-top: 18px; font-size: 13px; color: var(--grau); }
   footer .fusslinks { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 14px; }
   footer h3 { color: var(--hell); font-size: 14px; margin-bottom: 6px; scroll-margin-top: 12px; }
   footer p { margin-bottom: 10px; max-width: 760px; }
@@ -105,7 +108,7 @@
       <div class="preis">12.99 €</div>
       <p class="preiszeile">one-off, final price, no subscription</p>
       <div class="knoepfe"><a class="kaufen" href="https://www.digistore24.com/product/781802" target="_blank" rel="noopener">Buy now</a><a class="zweit" href="#erklaervideo">Watch the explainer</a></div>
-      <p class="kasse">Payment and download via Digistore24</p>
+      <p class="kasse">Payment and download via Digistore24 · 60-day return period</p>
     </div>
   </div>
 
@@ -164,6 +167,7 @@
       <h2>Good to know</h2>
       <ul class="gut">
     <li><b>What you get:</b> two spreadsheet files as a download, one empty for your own work and one filled with made-up example data.</li>
+    <li><b>Returns:</b> 60-day return period. Returns are handled by Digistore24, the reseller of this product.</li>
     <li><b>Requirements:</b> Excel or LibreOffice Calc (files in .xlsx format). They were tested with LibreOffice Calc. The sheets are in English.</li>
     <li><b>Tip:</b> Please do not insert rows. For another characteristic, save the file under a new name.</li>
     <li><b>Limits:</b> The rating limits are common guideline values. Your company's and your customers' requirements take precedence.</li>
@@ -177,13 +181,19 @@
     <div class="knoepfe"><a class="kaufen" href="https://www.digistore24.com/product/781802" target="_blank" rel="noopener">Buy now</a></div>
   </div>
 
+  <section class="ds24" id="digistore24" aria-label="Digistore24">
+    <!-- Begin of Digistore24 Trusted Badge Code -->
+<script type="text/javascript" src="https://www.digistore24.com/trusted-badge/50011/GMuLCSzvkgrEeeX/salespage"></script>
+<!-- End of Digistore24 Trusted Badge Code -->
+  </section>
+
   <footer>
     <div class="fusslinks"><a href="../../">Home page</a><a href="#impressum">Legal notice (Impressum)</a><a href="#datenschutz">Privacy</a></div>
     <h3 id="impressum">Legal notice (Impressum)</h3>
     <p>HexWerk<br>Owner: Alexander Henzel<br>c/o Autorenglück #55815<br>Albert-Einstein-Str. 47<br>02977 Hoyerswerda<br>Germany</p>
     <p>E-mail for contact and cooperation: <a href="mailto:hexwerk.shop@proton.me">hexwerk.shop@proton.me</a><br>Small business under Section 19 of the German VAT Act (UStG) – no VAT is shown.</p>
     <h3 id="datenschutz">Privacy</h3>
-    <p>This page sets no cookies. It is hosted on GitHub Pages (GitHub Inc., USA); when you open it, GitHub processes technically necessary data such as your IP address. The explainer video is only loaded when you tap “Play video”; YouTube&#x27;s (Google&#x27;s) privacy policy then applies. The “Buy now” button opens the Digistore24 order page; their privacy policy applies there.</p>
+    <p>This page itself sets no cookies. It is hosted on GitHub Pages (GitHub Inc., USA); when you open it, GitHub processes technically necessary data such as your IP address. The explainer video is only loaded when you tap “Play video”; YouTube&#x27;s (Google&#x27;s) privacy policy then applies. The Digistore24 badge at the bottom of the page is loaded from Digistore24, which receives technically necessary data such as your IP address. The “Buy now” button opens the Digistore24 order page; their privacy policy applies there.</p>
   </footer>
 </main>
 
