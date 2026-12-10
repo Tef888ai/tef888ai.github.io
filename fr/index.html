@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HexWerk en français | Votre premier robot de trading</title>
+<title>HexWerk en français | Votre premier robot de trading et outils pour MetaTrader 5</title>
 <meta name="description" content="HexWerk en français : le livre « Votre premier robot de trading » et des outils pour MetaTrader 5.">
 <link rel="canonical" href="https://tef888ai.github.io/fr/">
 <link rel="icon" href="/hw_logo.png">
-<meta property="og:title" content="HexWerk en français | Votre premier robot de trading">
+<meta property="og:title" content="HexWerk en français | Votre premier robot de trading et outils pour MetaTrader 5">
 <meta property="og:description" content="HexWerk en français : le livre « Votre premier robot de trading » et des outils pour MetaTrader 5.">
 <meta property="og:image" content="https://tef888ai.github.io/hw_logo.png">
 <meta property="og:type" content="website">
@@ -128,6 +128,10 @@
 .massreihe .massarbeit p { grid-column: 2; grid-row: 1; }
 .massreihe .massarbeit .knopf { grid-column: 1 / -1; grid-row: 2; justify-self: start; align-self: end; }
   .hinweis a { color: var(--gruen); }  /* Links zu den anderen Sprachen (sonst Standard-Blau, schlecht lesbar) */
+  .mehrsprache { color: var(--grau); font-size: 14px; margin: -6px 0 16px; max-width: 760px; }
+  .mehrsprache a { color: var(--gruen); font-weight: 600; white-space: nowrap; }
+  .sprachmarke { color: var(--grau); border: 1px solid var(--linie); border-radius: 7px; font-size: 12px; line-height: 16px; padding: 0 6px; white-space: nowrap; }
+  section.trenner { border-top: 2px solid var(--linie); margin-top: 30px; padding-top: 4px; }
 </style>
 <!-- sprachen:kopf -->
 <link rel="alternate" hreflang="de" href="https://tef888ai.github.io/">
@@ -166,60 +170,438 @@
 <div class="kopfzeile">
 <header id="top">
   <img src="/hw_logo.png" alt="HexWerk" width="56" height="56">
-  <div><h1>Hex<span>Werk</span></h1></div>
+  <div><h1>Hex<span>Werk</span>-Werkstatt</h1></div>
 </header>
 <details class="sprachwahl" id="sprachwahl"><summary aria-label="Choisir la langue: Français" title="Choisir la langue"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-fr"/></svg><span>Français</span><svg class="pfeil" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><ul aria-label="Langues"><li><a href="/" hreflang="de" lang="de" data-sprache="de"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-de"/></svg><span>Deutsch</span></a></li><li><a href="/en/" hreflang="en" lang="en" data-sprache="en"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-en"/></svg><span>English</span></a></li><li><a href="/es/" hreflang="es" lang="es" data-sprache="es"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-es"/></svg><span>Español</span></a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-sprache="fr" aria-current="page"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-fr"/></svg><span>Français</span><span class="haken" aria-hidden="true">✓</span></a></li><li><a href="/it/" hreflang="it" lang="it" data-sprache="it"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-it"/></svg><span>Italiano</span></a></li></ul></details>
 </div>
 
-<p class="lead">HexWerk crée des livres, des modèles et des outils pour MetaTrader 5. Voici ce qui existe en français. D’autres produits sont disponibles en anglais et en allemand.</p>
+<p class="lead">HexWerk crée des logiciels, des livres et des modèles : par exemple le logiciel de budget HexWerk Finanzen, un guide sur les robots de trading, des outils pour MetaTrader 5, des livres de coloriage et des agendas à imprimer. S’y ajoutent les trouvailles des vidéos et des publications : cadeaux, jouets, high-tech, jeux comme GTA 6 et livres audio.</p>
+<p class="mehrsprache" id="mehrsprache">D’abord les produits en français, plus bas tous les autres. <a href="#weitere">Produits dans d’autres langues →</a></p>
 
 <div class="suche" id="suche" hidden>
   <label class="sr" for="suchfeld">Rechercher des produits</label>
   <input id="suchfeld" type="search" placeholder="Rechercher, p. ex. robot ou MetaTrader" autocomplete="off">
   <div class="treffer" id="treffer" role="status" aria-live="polite"></div>
 </div>
+<p class="tipp" id="tipp"><b>Un numéro ou un code vu dans une vidéo ou une publication</b> (p. ex. 26 ou TV) ? Tapez-le simplement dans le champ de recherche ci-dessus. Tout en un coup d’œil : <a href="#a-z">Tous les produits de A à Z</a>.</p>
 
-<nav id="inhalt" class="inhalt" aria-label="Sommaire"><a href="#livres">Livre</a><a href="#trading">Trading et MetaTrader 5</a></nav>
+<nav id="inhalt" class="inhalt" aria-label="Sommaire"><a class="massbtn" href="#solution-sur-mesure">Solution sur mesure</a><a class="amazonbtn" href="#amazon-shop">Ma boutique Amazon</a><a class="azbtn" href="#a-z">Tous les produits de A à Z</a><a href="#trading">Trading et MetaTrader 5</a><a href="#werkzeuge">Vidéo IA et voix IA</a><a href="#weitere">Autres langues</a><a href="#haushaltsbuch-2027-weitere">Logiciel de budget et agenda</a><a href="#malbuecher-weitere">Livres de coloriage et pour enfants</a><a href="#spiele-weitere">Jeux et énigmes</a><a href="#geschenkideen-weitere">Cadeaux pour adultes</a><a href="#geschenkideen-fuer-kinder-weitere">Jouets et rétro</a><a href="#aktuell-weitere">Jeux vidéo / GTA 6</a><a href="#hoerbuecher-weitere">Livres audio</a><a href="#ausbilder-weitere">Formateurs et enseignants</a><a href="#fuer-betriebe-weitere">Modèles qualité pour entreprises</a><a href="#notfall-ausruestung-weitere">Urgence et coupure de courant</a><a href="#boutiques-et-chaines">Boutiques et chaînes</a></nav>
 
-
-<p class="hinweis" id="werbung"><b>Publicité :</b> Les liens marqués d’un * sont de la publicité (liens d’affiliation). Les liens « HexWerk » mènent à mes propres produits.</p>
-
-<section class="gruppe" id="livres">
-  <h2>Livre<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
-  <p class="abschnitt-info">Le livre sur les robots de trading</p>
-  <div class="karten">
-    <div class="produkt" id="p-votre-premier-robot-de-trading" data-suche="votre premier robot de trading comment créer un système de trading automatisé sur metatrader 5 avec l’ia livre sur amazon.fr amazon livre ebook kindle mt5 metatrader expert advisor ia robot programmer">
-      <div class="bild"><img src="/bilder/B0HPPTT54V.jpg" alt="Couverture : Votre premier robot de trading" width="64" height="80"></div>
-      <div class="text"><div class="nrn"><span class="eigen">HexWerk</span></div><div class="name">Votre premier robot de trading</div><div class="info">Comment créer un système de trading automatisé sur MetaTrader 5 avec l’IA</div><div class="wege"><a href="https://www.amazon.fr/dp/B0HPPTT54V" rel="noopener" target="_blank" aria-label="Votre premier robot de trading: Sur Amazon.fr">Sur Amazon.fr</a></div></div>
+<div class="massreihe" id="massreihe">
+<section class="mass" id="solution-sur-mesure">
+  <h2>Solution sur mesure<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <div class="massarbeit">
+    <div class="sym"><svg viewBox="0 0 32 32" fill="none" stroke="#0b141e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 9 4 16l7 7"/><path d="M21 9l7 7-7 7"/><path d="M18 6l-4 20"/></svg></div>
+    <div>
+      <p>Sur mesure pour vous : HexWerk développe des logiciels, des solutions Excel, des robots de trading (Expert Advisors), des indicateurs et des automatisations exactement selon vos besoins. Dites-moi ce dont vous avez besoin : <a href="mailto:hexwerk.shop@proton.me?subject=Demande%20solution%20sur%20mesure">hexwerk.shop@proton.me</a></p>
+      <a class="knopf" href="mailto:hexwerk.shop@proton.me?subject=Demande%20solution%20sur%20mesure">Envoyer une demande</a>
     </div>
   </div>
 </section>
+
+<section class="mass" id="amazon-shop">
+  <h2>Ma boutique Amazon<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <div class="massarbeit amazon">
+    <div class="sym"><svg viewBox="0 0 32 32" fill="none" stroke="#0b141e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11h18l-1.6 15H8.6z"/><path d="M12 14V9a4 4 0 0 1 8 0v5"/></svg></div>
+    <div>
+      <p>Tout au même endroit : mes livres, des idées cadeaux et des trouvailles des vidéos et de Pinterest, classés en listes. Boutique allemande (amazon.de).</p>
+      <a class="knopf" href="https://www.amazon.de/shop/trustedpro05f" rel="sponsored noopener" target="_blank">Vers la boutique Amazon*</a>
+    </div>
+  </div>
+</section>
+</div>
+
+<p class="hinweis" id="werbung"><b>Publicité :</b> Les liens marqués d’un * sont de la publicité (liens d’affiliation). <b>En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</b> Les liens « HexWerk » mènent à mes propres produits.</p>
 
 <section class="gruppe" id="trading">
   <h2>Trading et MetaTrader 5<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
-  <p class="abschnitt-info">Outil maison pour MetaTrader 5 et graphiques avec TradingView</p>
+  <p class="abschnitt-info">Livre sur les robots de trading, journal de trading, indicateurs et panneaux pour MetaTrader 5, graphiques avec TradingView</p>
   <div class="karten">
-    <div class="produkt" id="p-zone-commander" data-suche="zone commander gestionnaire de trades pour metatrader 5 · chaque trade avec son propre numéro et sa couleur trading et metatrader 5 sur mql5 mql5 metatrader mt5 gestionnaire trades outil trading nr 26">
+    <div class="produkt" id="p-dein-erster-trading-bot" data-suche="votre premier robot de trading comment créer un système de trading automatisé sur metatrader 5 avec l’ia · livre et ebook en 5 langues trading et metatrader 5 français english deutsch kindle (anglais) español italiano amazon amazon amazon amazon amazon amazon your first trading bot paperback buch ratgeber ebook kindle expert advisor ea mt5 metatrader programmieren trading bot dein erster trading-bot mit ki einen metatrader-5-bot bauen · taschenbuch und ebook in 5 sprachen nr 11 nr en1 nr en2">
+      <div class="bild"><img src="/bilder/B0HPPTT54V.jpg" alt="Couverture : Votre premier robot de trading" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 11">11</span><span class="nr" title="Nr. EN1">EN1</span><span class="nr" title="Nr. EN2">EN2</span><span class="eigen">HexWerk</span></div><div class="name">Votre premier robot de trading</div><div class="info">Comment créer un système de trading automatisé sur MetaTrader 5 avec l’IA · livre et eBook en 5 langues</div><div class="wege"><a href="https://www.amazon.fr/dp/B0HPPTT54V" rel="noopener" target="_blank" aria-label="Votre premier robot de trading: Français">Français</a><a href="https://www.amazon.com/dp/B0HH4JPGPT" rel="noopener" target="_blank" aria-label="Votre premier robot de trading: English">English</a><a href="https://www.amazon.de/dp/B0HH2Z5NS8?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Votre premier robot de trading: Deutsch*">Deutsch*</a><a href="https://www.amazon.com/dp/B0HGYD7GL3" rel="noopener" target="_blank" aria-label="Votre premier robot de trading: Kindle (anglais)">Kindle (anglais)</a><a href="https://www.amazon.es/dp/B0HHRLV6C9" rel="noopener" target="_blank" aria-label="Votre premier robot de trading: Español">Español</a><a href="https://www.amazon.it/dp/B0HPQBFMKH" rel="noopener" target="_blank" aria-label="Votre premier robot de trading: Italiano">Italiano</a></div></div>
+    </div>
+    <div class="produkt" id="p-zone-commander" data-suche="zone commander gestionnaire de trades pour metatrader 5 · chaque trade avec son propre numéro et sa couleur trading et metatrader 5 sur mql5 mql5 metatrader mt5 trade manager expert advisor tool trading zone commander mt5-trade-manager · jeder trade mit eigener nummer und farbe nr 26">
       <div class="bild"><img src="/bilder/zone-commander.png" alt="Couverture : Zone Commander" width="64" height="80"></div>
       <div class="text"><div class="nrn"><span class="nr" title="Nr. 26">26</span><span class="eigen">HexWerk</span></div><div class="name">Zone Commander</div><div class="info">Gestionnaire de trades pour MetaTrader 5 · chaque trade avec son propre numéro et sa couleur</div><div class="wege"><a href="https://www.mql5.com/fr/market/product/204411" rel="noopener" target="_blank" aria-label="Zone Commander: Sur MQL5">Sur MQL5</a></div></div>
     </div>
-    <div class="produkt" id="p-tradingview" data-suche="tradingview graphiques, alertes de prix et trading simulé dans le navigateur trading et metatrader 5 vers tradingview tradingview charts trading graficos graphiques grafici nr tv">
+    <div class="produkt" id="aus-den-trading-videos" data-suche="tradingview graphiques, alertes de prix et trading simulé dans le navigateur · des vidéos de trading trading et metatrader 5 vers tradingview tradingview charts trading videos browser tradingview charts, preisalarme und papierhandel im browser · aus den trading-videos nr tv">
       <div class="bild"><img class="logo" src="/bilder/logo_tradingview.svg" alt="" width="64" height="80"></div>
-      <div class="text"><div class="nrn"><span class="nr" title="Nr. TV">TV</span></div><div class="name">TradingView</div><div class="info">Graphiques, alertes de prix et trading simulé dans le navigateur</div><div class="wege"><a href="https://fr.tradingview.com/pricing/?aff_id=1173396&amp;aff_sub=linkseite" rel="sponsored noopener" target="_blank" aria-label="TradingView: Vers TradingView*">Vers TradingView*</a></div></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. TV">TV</span></div><div class="name">TradingView</div><div class="info">Graphiques, alertes de prix et trading simulé dans le navigateur · des vidéos de trading</div><div class="wege"><a href="https://fr.tradingview.com/pricing/?aff_id=1173396&amp;aff_sub=linkseite" rel="sponsored noopener" target="_blank" aria-label="TradingView: Vers TradingView*">Vers TradingView*</a></div></div>
     </div>
   </div>
 </section>
 
-<p class="hinweis" id="mehr">Plus de produits : <a href="/en/" hreflang="en" lang="en">English</a> · <a href="/" hreflang="de" lang="de">Deutsch</a></p>
+<section class="gruppe" id="werkzeuge">
+  <h2>Vidéo IA et voix IA<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Higgsfield pour les vidéos IA, ElevenLabs pour les voix IA</p>
+  <div class="karten">
+    <div class="produkt" id="p-ki-videos-erstellen-higgsfield" data-suche="créer des vidéos ia : higgsfield vidéos ia à partir d’images et de texte · dans le navigateur vidéo ia et voix ia vers higgsfield higgsfield ki video werkzeuge ki-videos erstellen: higgsfield ki-videos aus bildern und text erstellen · im browser nr ki">
+      <div class="bild"><img class="logo" src="/bilder/logo_higgsfield.png" alt="" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. KI">KI</span></div><div class="name">Créer des vidéos IA : Higgsfield</div><div class="info">Vidéos IA à partir d’images et de texte · dans le navigateur</div><div class="wege"><a href="https://higgsfield.ai?fpr=alexander-81b091" rel="sponsored noopener" target="_blank" aria-label="Créer des vidéos IA : Higgsfield: Vers Higgsfield*">Vers Higgsfield*</a></div></div>
+    </div>
+    <div class="produkt" id="p-ki-stimmen-erstellen-elevenlabs" data-suche="créer des voix ia : elevenlabs des voix ia naturelles pour vos textes · dans le navigateur vidéo ia et voix ia vers elevenlabs elevenlabs ki stimme stimmen vertonen werkzeuge ki-stimmen erstellen: elevenlabs texte mit natürlichen ki-stimmen vertonen · im browser nr el">
+      <div class="bild"><img class="logo weiss" src="/bilder/logo_elevenlabs.svg" alt="" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. EL">EL</span></div><div class="name">Créer des voix IA : ElevenLabs</div><div class="info">Des voix IA naturelles pour vos textes · dans le navigateur</div><div class="wege"><a href="https://try.elevenlabs.io/c0zo1h4fdc42" rel="sponsored noopener" target="_blank" aria-label="Créer des voix IA : ElevenLabs: Vers ElevenLabs*">Vers ElevenLabs*</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe trenner" id="weitere">
+  <h2>Autres langues<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="hinweis"><b>Plus de produits dans d’autres langues :</b> livres en allemand et en anglais, trouvailles de boutiques allemandes et plus. La petite étiquette sur chaque fiche indique la langue.</p>
+</section>
+
+<section class="gruppe" id="trading-weitere">
+  <h2>Trading et MetaTrader 5<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-trading-journal" data-suche="trading journal – 100 trades plan and review 100 trades · paperback and pdf trading et metatrader 5 english deutsch pdf sur etsy amazon amazon etsy tagebuch handelstagebuch notizbuch trader 100 trades trading journal 100 trades planen und auswerten · taschenbuch und pdf nr 9 nr 10 nr en4">
+      <div class="bild"><img src="/bilder/B0HH2T78SJ.jpg" alt="Couverture : Trading Journal – 100 Trades" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 9">9</span><span class="nr" title="Nr. 10">10</span><span class="nr" title="Nr. EN4">EN4</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Trading Journal – 100 Trades</div><div class="info">Plan and review 100 trades · paperback and PDF</div><div class="wege"><a href="https://www.amazon.com/dp/B0HH2T78SJ" rel="noopener" target="_blank" aria-label="Trading Journal – 100 Trades: English">English</a><a href="https://www.amazon.de/dp/B0H8J8FC18?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Trading Journal – 100 Trades: Deutsch*">Deutsch*</a><a href="https://www.etsy.com/listing/4601761601" rel="noopener" target="_blank" aria-label="Trading Journal – 100 Trades: PDF sur Etsy">PDF sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-volume-bubble-pro" data-suche="volume bubble pro indicator for metatrader 5 · volume as bubbles on the chart trading et metatrader 5 sur etsy etsy metatrader mt5 indikator indicator download volume bubble pro mt5-indikator · volumen als blasen im chart nr 21">
+      <div class="bild"><img src="/bilder/4602737062.jpg" alt="Couverture : Volume Bubble Pro" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 21">21</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Volume Bubble Pro</div><div class="info">Indicator for MetaTrader 5 · volume as bubbles on the chart</div><div class="wege"><a href="https://www.etsy.com/listing/4602737062" rel="noopener" target="_blank" aria-label="Volume Bubble Pro: Sur Etsy">Sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-liquidity-sniper-pro" data-suche="liquidity sniper pro indicator for metatrader 5 · candle delta and sniper signals trading et metatrader 5 sur etsy etsy metatrader mt5 indikator indicator download liquidity sniper pro mt5-indikator · kerzen-delta und sniper-signale nr 22">
+      <div class="bild"><img src="/bilder/4602747494.jpg" alt="Couverture : Liquidity Sniper Pro" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 22">22</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Liquidity Sniper Pro</div><div class="info">Indicator for MetaTrader 5 · candle delta and sniper signals</div><div class="wege"><a href="https://www.etsy.com/listing/4602747494" rel="noopener" target="_blank" aria-label="Liquidity Sniper Pro: Sur Etsy">Sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-risk-regime-cockpit" data-suche="risk &amp; regime cockpit indicator for metatrader 5 · lot size from your risk trading et metatrader 5 sur etsy etsy metatrader mt5 indikator indicator download lot risiko risk &amp; regime cockpit mt5-indikator · lotgröße aus deinem risiko nr 23">
+      <div class="bild"><img src="/bilder/4602820491.jpg" alt="Couverture : Risk &amp; Regime Cockpit" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 23">23</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Risk &amp; Regime Cockpit</div><div class="info">Indicator for MetaTrader 5 · lot size from your risk</div><div class="wege"><a href="https://www.etsy.com/listing/4602820491" rel="noopener" target="_blank" aria-label="Risk &amp; Regime Cockpit: Sur Etsy">Sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-orderflow-sniper-pro" data-suche="orderflow sniper pro indicator for metatrader 5 · turning points without repaint trading et metatrader 5 sur etsy etsy metatrader mt5 indikator indicator download orderflow sniper pro mt5-indikator · wendepunkte ohne repaint nr 24">
+      <div class="bild"><img src="/bilder/4602849078.jpg" alt="Couverture : OrderFlow Sniper Pro" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 24">24</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">OrderFlow Sniper Pro</div><div class="info">Indicator for MetaTrader 5 · turning points without repaint</div><div class="wege"><a href="https://www.etsy.com/listing/4602849078" rel="noopener" target="_blank" aria-label="OrderFlow Sniper Pro: Sur Etsy">Sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-easy-trade-zone" data-suche="easy trade zone trade panel for metatrader 5 · drag stop and targets on the chart trading et metatrader 5 sur etsy etsy metatrader mt5 panel trade manager download easy trade zone mt5-trade-panel · stop und ziele im chart ziehen nr 25">
+      <div class="bild"><img src="/bilder/4602827763.jpg" alt="Couverture : Easy Trade Zone" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 25">25</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Easy Trade Zone</div><div class="info">Trade panel for MetaTrader 5 · drag stop and targets on the chart</div><div class="wege"><a href="https://www.etsy.com/listing/4602827763" rel="noopener" target="_blank" aria-label="Easy Trade Zone: Sur Etsy">Sur Etsy</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="haushaltsbuch-2027-weitere">
+  <h2>Logiciel de budget et agenda<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">HexWerk Finanzen, le logiciel de budget pour PC · agenda budgétaire 2027 en livre, PDF et Excel</p>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-hexwerk-finanzen-haushaltsbuch-fuer-den-pc" data-suche="hexwerk finanzen – budget software for the pc windows program in german · overview, cash flow, bank statement import · your data stays on your pc logiciel de budget et agenda sur etsy etsy software programm windows budget finanzen kontoauszug hexwerk finanzen – haushaltsbuch für den pc windows-programm · übersicht, geldfluss, kontoauszug-import · deine daten bleiben auf deinem pc nr fin">
+      <div class="bild"><img src="/bilder/4606328622.jpg" alt="Couverture : HexWerk Finanzen – budget software for the PC" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. FIN">FIN</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch</span></div><div class="name">HexWerk Finanzen – budget software for the PC</div><div class="info">Windows program in German · overview, cash flow, bank statement import · your data stays on your PC</div><div class="wege"><a href="https://www.etsy.com/listing/4606328622" rel="noopener" target="_blank" aria-label="HexWerk Finanzen – budget software for the PC: Sur Etsy">Sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-haushaltsbuch-2027" data-suche="2027 budget planner income and expenses, month by month · paperback (color, 94 pages), pdf and excel logiciel de budget et agenda english deutsch español pdf sur etsy excel sur etsy amazon amazon amazon etsy etsy 2027 budget planner agenda de gastos finanzen planer ausgaben einnahmen excel vorlage kontoauszug haushaltsbuch 2027 einnahmen und ausgaben, monat für monat · taschenbuch (farbig, 94 seiten), pdf und excel nr 12 nr 13 nr 14 nr en3 nr es1">
+      <div class="bild"><img src="/bilder/B0HNH9VZ31.jpg" alt="Couverture : 2027 Budget Planner" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 12">12</span><span class="nr" title="Nr. 13">13</span><span class="nr" title="Nr. 14">14</span><span class="nr" title="Nr. EN3">EN3</span><span class="nr" title="Nr. ES1">ES1</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English · Español</span></div><div class="name">2027 Budget Planner</div><div class="info">Income and expenses, month by month · paperback (color, 94 pages), PDF and Excel</div><div class="wege"><a href="https://www.amazon.com/dp/B0HNH9VZ31" rel="noopener" target="_blank" aria-label="2027 Budget Planner: English">English</a><a href="https://www.amazon.de/dp/B0HNGW56W7?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="2027 Budget Planner: Deutsch*">Deutsch*</a><a href="https://www.amazon.es/dp/B0HP8MR4VN" rel="noopener" target="_blank" aria-label="2027 Budget Planner: Español">Español</a><a href="https://www.etsy.com/listing/4601787646" rel="noopener" target="_blank" aria-label="2027 Budget Planner: PDF sur Etsy">PDF sur Etsy</a><a href="https://www.etsy.com/listing/4601567596" rel="noopener" target="_blank" aria-label="2027 Budget Planner: Excel sur Etsy">Excel sur Etsy</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="malbuecher-weitere">
+  <h2>Livres de coloriage et pour enfants<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Livres de coloriage dès 1 an, Noël, animaux, l’album « Knopf », mandalas pour adultes</p>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-weihnachts-malbuch" data-suche="christmas coloring book 33 pictures · ages 3+ · paperback on amazon, pdf to print on etsy livres de coloriage et pour enfants english deutsch pdf sur etsy amazon amazon etsy christmas coloring book ausmalbuch ausmalbilder kinder geschenk weihnachten weihnachts-malbuch 33 motive · ab 3 jahren · taschenbuch bei amazon, pdf zum ausdrucken bei etsy nr 32 nr en8">
+      <div class="bild"><img src="/bilder/B0HN4MQ8ZQ.jpg" alt="Couverture : Christmas Coloring Book" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 32">32</span><span class="nr" title="Nr. EN8">EN8</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Christmas Coloring Book</div><div class="info">33 pictures · ages 3+ · paperback on Amazon, PDF to print on Etsy</div><div class="wege"><a href="https://www.amazon.com/dp/B0HN4MQ8ZQ" rel="noopener" target="_blank" aria-label="Christmas Coloring Book: English">English</a><a href="https://www.amazon.de/dp/B0HN4P7JT8?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Christmas Coloring Book: Deutsch*">Deutsch*</a><a href="https://www.etsy.com/listing/4601756881" rel="noopener" target="_blank" aria-label="Christmas Coloring Book: PDF sur Etsy">PDF sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-tiere-malbuch" data-suche="animal coloring book 42 animals · ages 3+ · paperback and pdf livres de coloriage et pour enfants english deutsch pdf sur etsy amazon amazon etsy animal coloring book for kids ausmalbuch ausmalbilder kinder tiere-ausmalbilder malen statt bildschirm tiere-malbuch 42 tiere · ab 3 jahren · taschenbuch und pdf nr 7 nr 8 nr en9">
+      <div class="bild"><img src="/bilder/B0HMG8KCV4.jpg" alt="Couverture : Animal Coloring Book" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 7">7</span><span class="nr" title="Nr. 8">8</span><span class="nr" title="Nr. EN9">EN9</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Animal Coloring Book</div><div class="info">42 animals · ages 3+ · paperback and PDF</div><div class="wege"><a href="https://www.amazon.com/dp/B0HMG8KCV4" rel="noopener" target="_blank" aria-label="Animal Coloring Book: English">English</a><a href="https://www.amazon.de/dp/B0HMG7FSGT?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Animal Coloring Book: Deutsch*">Deutsch*</a><a href="https://www.etsy.com/listing/4601759427" rel="noopener" target="_blank" aria-label="Animal Coloring Book: PDF sur Etsy">PDF sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-mein-allererstes-malbuch" data-suche="my very first coloring book 50 big pictures · ages 1+ · paperback and pdf livres de coloriage et pour enfants english (etsy) deutsch pdf sur etsy etsy amazon etsy my very first coloring book ausmalbuch ausmalbilder kleinkind erstes kinder mein allererstes malbuch 50 große ausmalbilder · ab 1 jahr · taschenbuch und pdf nr 36 nr en6">
+      <div class="bild"><img src="/bilder/4616564650.jpg" alt="Couverture : My Very First Coloring Book" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 36">36</span><span class="nr" title="Nr. EN6">EN6</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">My Very First Coloring Book</div><div class="info">50 big pictures · ages 1+ · paperback and PDF</div><div class="wege"><a href="https://www.etsy.com/listing/4616564650" rel="noopener" target="_blank" aria-label="My Very First Coloring Book: English (Etsy)">English (Etsy)</a><a href="https://www.amazon.de/dp/B0HRNYGCN2?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="My Very First Coloring Book: Deutsch*">Deutsch*</a><a href="https://www.etsy.com/listing/4616284847" rel="noopener" target="_blank" aria-label="My Very First Coloring Book: PDF sur Etsy">PDF sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-knopf-will-zum-nordpol-bilderbuch" data-suche="button&#x27;s journey to the north pole – picture book winter story to read aloud · 17 color pictures · ages 3+ livres de coloriage et pour enfants english (etsy) deutsch pdf sur etsy etsy amazon etsy button&#x27;s journey to the north pole picture book vorlesen geschichte schneemann winter weihnachten kinder geschenk knopf will zum nordpol – bilderbuch wintergeschichte zum vorlesen · 17 farbige bilder · ab 3 jahren nr 29 nr en5">
+      <div class="bild"><img src="/bilder/4616298214.jpg" alt="Couverture : Button&#x27;s Journey to the North Pole – Picture Book" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 29">29</span><span class="nr" title="Nr. EN5">EN5</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Button&#x27;s Journey to the North Pole – Picture Book</div><div class="info">Winter story to read aloud · 17 color pictures · ages 3+</div><div class="wege"><a href="https://www.etsy.com/listing/4616298214" rel="noopener" target="_blank" aria-label="Button&#x27;s Journey to the North Pole – Picture Book: English (Etsy)">English (Etsy)</a><a href="https://www.amazon.de/dp/B0HPZZ5QS4?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Button&#x27;s Journey to the North Pole – Picture Book: Deutsch*">Deutsch*</a><a href="https://www.etsy.com/listing/4606353580" rel="noopener" target="_blank" aria-label="Button&#x27;s Journey to the North Pole – Picture Book: PDF sur Etsy">PDF sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-knopf-will-zum-nordpol-malbuch" data-suche="button&#x27;s journey – coloring book the story to color · 17 pictures · ages 3+ livres de coloriage et pour enfants english (etsy) deutsch pdf sur etsy etsy amazon etsy button&#x27;s journey coloring book ausmalbuch ausmalbilder schneemann winter weihnachten kinder geschenk knopf will zum nordpol – malbuch die geschichte zum ausmalen · 17 ausmalbilder · ab 3 jahren nr 30 nr en7">
+      <div class="bild"><img src="/bilder/4616573798.jpg" alt="Couverture : Button&#x27;s Journey – Coloring Book" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 30">30</span><span class="nr" title="Nr. EN7">EN7</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Button&#x27;s Journey – Coloring Book</div><div class="info">The story to color · 17 pictures · ages 3+</div><div class="wege"><a href="https://www.etsy.com/listing/4616573798" rel="noopener" target="_blank" aria-label="Button&#x27;s Journey – Coloring Book: English (Etsy)">English (Etsy)</a><a href="https://www.amazon.de/dp/B0HPZWZ6MB?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Button&#x27;s Journey – Coloring Book: Deutsch*">Deutsch*</a><a href="https://www.etsy.com/listing/4606332575" rel="noopener" target="_blank" aria-label="Button&#x27;s Journey – Coloring Book: PDF sur Etsy">PDF sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="abschalten-ohne-handy" data-suche="mandala bliss 30 mandalas to color · paperback and pdf livres de coloriage et pour enfants amazon.com amazon.de pdf sur etsy amazon amazon etsy ausmalbuch mandalas entspannung erwachsene coloring book abschalten ohne handy mandala bliss 30 mandalas zum ausmalen · taschenbuch (titel auf englisch) und pdf nr 19">
+      <div class="bild"><img src="/bilder/B0HCJN61J5.jpg" alt="Couverture : Mandala Bliss" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 19">19</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Mandala Bliss</div><div class="info">30 mandalas to color · paperback and PDF</div><div class="wege"><a href="https://www.amazon.com/dp/B0HCJN61J5" rel="noopener" target="_blank" aria-label="Mandala Bliss: Amazon.com">Amazon.com</a><a href="https://www.amazon.de/dp/B0HCJN61J5?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Mandala Bliss: Amazon.de*">Amazon.de*</a><a href="https://www.etsy.com/listing/4601760369" rel="noopener" target="_blank" aria-label="Mandala Bliss: PDF sur Etsy">PDF sur Etsy</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="spiele-weitere">
+  <h2>Jeux et énigmes<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Stadt, Land, Fluss en bloc de jeu et à imprimer, livre d’énigmes</p>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-stadt-land-fluss-der-spielblock" data-suche="stadt, land, fluss – game pad german word game · 66 game sheets · ages 8+ · with letter cards and certificate jeux et énigmes sur amazon amazon spiel familie kinder block taschenbuch geschenk stadt, land, fluss – der spielblock 66 spielblätter · ab 8 jahren · mit buchstabenkarten und urkunde nr 28">
+      <div class="bild"><img src="/bilder/B0HPTKXYMN.jpg" alt="Couverture : Stadt, Land, Fluss – Game Pad" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 28">28</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch</span></div><div class="name">Stadt, Land, Fluss – Game Pad</div><div class="info">German word game · 66 game sheets · ages 8+ · with letter cards and certificate</div><div class="wege"><a href="https://www.amazon.de/dp/B0HPTKXYMN?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Stadt, Land, Fluss – Game Pad: Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-stadt-land-fluss-kinder-edition" data-suche="stadt, land, fluss – kids edition german word game · pdf to print · ages 8+ jeux et énigmes sur etsy etsy spiel familie kinder ausdrucken geschenk stadt, land, fluss – kinder-edition pdf zum ausdrucken · ab 8 jahren · mit buchstabenkarten und urkunde nr 27">
+      <div class="bild"><img src="/bilder/4602222401.jpg" alt="Couverture : Stadt, Land, Fluss – Kids Edition" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 27">27</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch</span></div><div class="name">Stadt, Land, Fluss – Kids Edition</div><div class="info">German word game · PDF to print · ages 8+</div><div class="wege"><a href="https://www.etsy.com/listing/4602222401" rel="noopener" target="_blank" aria-label="Stadt, Land, Fluss – Kids Edition: Sur Etsy">Sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-stadt-land-fluss-weihnachts-edition" data-suche="stadt, land, fluss – christmas edition german word game · pdf to print · ages 8+ jeux et énigmes sur etsy etsy spiel familie kinder ausdrucken weihnachten geschenk stadt, land, fluss – weihnachts-edition pdf zum ausdrucken · ab 8 jahren · mit buchstabenkarten und urkunde nr 31">
+      <div class="bild"><img src="/bilder/4602242766.jpg" alt="Couverture : Stadt, Land, Fluss – Christmas Edition" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 31">31</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch</span></div><div class="name">Stadt, Land, Fluss – Christmas Edition</div><div class="info">German word game · PDF to print · ages 8+</div><div class="wege"><a href="https://www.etsy.com/listing/4602242766" rel="noopener" target="_blank" aria-label="Stadt, Land, Fluss – Christmas Edition: Sur Etsy">Sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="raetseln-statt-scrollen" data-suche="brain games – puzzle book 45 puzzles with solutions · paperback (english) and pdf (german) jeux et énigmes amazon.com amazon.de pdf sur etsy amazon amazon etsy raetsel puzzle denksport raetseln statt scrollen rätselbuch – brain games 45 rätsel mit lösungen · taschenbuch (englisch) und pdf (deutsch) nr 20">
+      <div class="bild"><img src="/bilder/B0H4J73QCM.jpg" alt="Couverture : Brain Games – Puzzle Book" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 20">20</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">Brain Games – Puzzle Book</div><div class="info">45 puzzles with solutions · paperback (English) and PDF (German)</div><div class="wege"><a href="https://www.amazon.com/dp/B0H4J73QCM" rel="noopener" target="_blank" aria-label="Brain Games – Puzzle Book: Amazon.com">Amazon.com</a><a href="https://www.amazon.de/dp/B0H4J73QCM?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Brain Games – Puzzle Book: Amazon.de*">Amazon.de*</a><a href="https://www.etsy.com/listing/4601786550" rel="noopener" target="_blank" aria-label="Brain Games – Puzzle Book: PDF sur Etsy">PDF sur Etsy</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="geschenkideen-weitere">
+  <h2>Cadeaux pour adultes<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Peignoir, plaid, verres à vin, portefeuille, écouteurs, gants chauffants, bouteille isotherme</p>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-bruno-banani-unisex-bademantel" data-suche="bruno banani unisex bathrobe for sauna and wellness · for her and him cadeaux pour adultes sur otto otto geschenk otto bademantel sauna bruno banani unisex-bademantel für sauna und wellness · für sie und ihn nr 37">
+      <div class="bild"><img src="/bilder/g_bademantel.svg" alt="Couverture : Bruno Banani unisex bathrobe" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 37">37</span><span class="sprachmarke">Deutsch</span></div><div class="name">Bruno Banani unisex bathrobe</div><div class="info">For sauna and wellness · for her and him</div><div class="wege"><a href="https://www.awin1.com/cread.php?awinmid=14336&amp;awinaffid=3136140&amp;clickref=linkseite-geschenk-bademantel-bruno-banani&amp;ued=https%3A%2F%2Fwww.otto.de%2Fp%2Fbruno-banani-unisex-bademantel-robby-ideal-fuer-sauna-spa-standard-premium-und-ueberlaenge-langform-walkfrottee-kapuze-guertel-damen-herren-bademaentel-baumwolle-mit-taschen-sauna-xs-3xl-617159452%2F" rel="sponsored noopener" target="_blank" aria-label="Bruno Banani unisex bathrobe: Sur OTTO*">Sur OTTO*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-goezze-wohndecke-cashmere-feeling" data-suche="gözze throw blanket cashmere feeling for cuddle fans and sofa evenings cadeaux pour adultes sur otto otto geschenk otto decke kuscheldecke goezze gözze wohndecke cashmere feeling für kuschelfans und sofa-abende nr 38">
+      <div class="bild"><img src="/bilder/g_decke.svg" alt="Couverture : Gözze throw blanket Cashmere Feeling" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 38">38</span><span class="sprachmarke">Deutsch</span></div><div class="name">Gözze throw blanket Cashmere Feeling</div><div class="info">For cuddle fans and sofa evenings</div><div class="wege"><a href="https://www.awin1.com/cread.php?awinmid=14336&amp;awinaffid=3136140&amp;clickref=linkseite-geschenk-wohndecke-goezze&amp;ued=https%3A%2F%2Fwww.otto.de%2Fp%2Fwohndecke-goezze-wohndecke-cashmere-taupe-bl-180x220-cm-braun-decke-kuscheldecke-goezze-C643715445%2F" rel="sponsored noopener" target="_blank" aria-label="Gözze throw blanket Cashmere Feeling: Sur OTTO*">Sur OTTO*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-leonardo-weissweinglaeser-puccini" data-suche="leonardo puccini white wine glasses 6 glasses with polishing cloth · for hosts and wine lovers cadeaux pour adultes sur otto otto geschenk otto glaeser wein leonardo weißweingläser puccini 6 gläser mit poliertuch · für gastgeber und weinfreunde nr 39">
+      <div class="bild"><img src="/bilder/g_weinglaeser.svg" alt="Couverture : LEONARDO Puccini white wine glasses" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 39">39</span><span class="sprachmarke">Deutsch</span></div><div class="name">LEONARDO Puccini white wine glasses</div><div class="info">6 glasses with polishing cloth · for hosts and wine lovers</div><div class="wege"><a href="https://www.awin1.com/cread.php?awinmid=14336&amp;awinaffid=3136140&amp;clickref=linkseite-geschenk-weinglaeser-leonardo&amp;ued=https%3A%2F%2Fwww.otto.de%2Fp%2Fleonardo-weissweinglas-glaeser-set-puccini-plus-poliertuch-7-teilig-7-tlg-kristallglas-6-weisswein-glaeser-560-ml-mit-poliertuch-C1942066054%2F" rel="sponsored noopener" target="_blank" aria-label="LEONARDO Puccini white wine glasses: Sur OTTO*">Sur OTTO*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-tom-tailor-geldboerse-lary" data-suche="tom tailor wallet lary leather with rfid protection · a small gift for men cadeaux pour adultes sur otto otto geschenk otto geldboerse portemonnaie maenner tom tailor geldbörse lary leder mit rfid-schutz · ein kleines geschenk für männer nr 40">
+      <div class="bild"><img src="/bilder/g_geldboerse.svg" alt="Couverture : TOM TAILOR wallet LARY" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 40">40</span><span class="sprachmarke">Deutsch</span></div><div class="name">TOM TAILOR wallet LARY</div><div class="info">Leather with RFID protection · a small gift for men</div><div class="wege"><a href="https://www.awin1.com/cread.php?awinmid=14336&amp;awinaffid=3136140&amp;clickref=linkseite-geschenk-geldboerse-tom-tailor&amp;ued=https%3A%2F%2Fwww.otto.de%2Fp%2Ftom-tailor-geldboerse-leather-wallet-aus-echtem-leder-mit-rfid-blocker-schutz-C632816121%2F" rel="sponsored noopener" target="_blank" aria-label="TOM TAILOR wallet LARY: Sur OTTO*">Sur OTTO*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-soundcore-v20i-open-ear-kopfhoerer" data-suche="soundcore v20i open-ear headphones for music during sports cadeaux pour adultes sur anker anker geschenk anker kopfhoerer sport soundcore v20i open-ear-kopfhörer für musik beim sport nr 41">
+      <div class="bild"><img src="/bilder/g_kopfhoerer.svg" alt="Couverture : soundcore V20i open-ear headphones" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 41">41</span><span class="sprachmarke">Deutsch</span></div><div class="name">soundcore V20i open-ear headphones</div><div class="info">For music during sports</div><div class="wege"><a href="https://www.awin1.com/cread.php?awinmid=30691&amp;awinaffid=3136140&amp;clickref=linkseite-geschenk-soundcore-v20i&amp;ued=https%3A%2F%2Fwww.anker.com%2Fde%2Fproducts%2Fa3876-v20i-open-ear-earbuds" rel="sponsored noopener" target="_blank" aria-label="soundcore V20i open-ear headphones: Sur Anker*">Sur Anker*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-rockbros-beheizbare-usb-handschuhe" data-suche="rockbros heated usb gloves for cyclists and anyone who feels the cold cadeaux pour adultes sur rockbros rockbros geschenk handschuhe fahrrad winter rockbros beheizbare usb-handschuhe für radfahrer und frostbeulen nr 42">
+      <div class="bild"><img src="/bilder/g_handschuhe.svg" alt="Couverture : ROCKBROS heated USB gloves" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 42">42</span><span class="sprachmarke">Deutsch</span></div><div class="name">ROCKBROS heated USB gloves</div><div class="info">For cyclists and anyone who feels the cold</div><div class="wege"><a href="https://www.awin1.com/cread.php?awinmid=122456&amp;awinaffid=3136140&amp;clickref=linkseite-geschenk-rockbros-usb-handschuhe&amp;ued=https%3A%2F%2Frockbrosbike.de%2Fproducts%2Ffahrradhandschuhe-uber-usb-reflektierend-und-stossdampfend-winterhandschuhe-mit-touchfunktion" rel="sponsored noopener" target="_blank" aria-label="ROCKBROS heated USB gloves: Sur ROCKBROS*">Sur ROCKBROS*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-stanley-classic-thermosflasche" data-suche="stanley classic vacuum bottle for hikers and commuters cadeaux pour adultes sur amazon amazon geschenk thermosflasche wandern stanley classic thermosflasche für wanderer und pendler nr 43">
+      <div class="bild"><img src="/bilder/g_thermosflasche.svg" alt="Couverture : Stanley Classic vacuum bottle" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 43">43</span><span class="sprachmarke">Deutsch</span></div><div class="name">Stanley Classic vacuum bottle</div><div class="info">For hikers and commuters</div><div class="wege"><a href="https://www.amazon.de/dp/B0FQVHHNX7?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Stanley Classic vacuum bottle: Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="geschenkideen-fuer-kinder-weitere">
+  <h2>Jouets et rétro<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">tiptoi, LEGO, UNO, Phase 10, Tamagotchi et ma liste Amazon de cadeaux de Noël pour enfants</p>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-weihnachtsgeschenke-fuer-kinder" data-suche="christmas gifts for kids my amazon list · 12 ideas: lego and duplo, games, advent calendars, cuddly toy jouets et rétro liste amazon amazon geschenk geschenke weihnachten kinder liste spielzeug weihnachtsgeschenke für kinder meine amazon-liste · 12 ideen: lego und duplo, spiele, adventskalender, kuscheltier nr xmas">
+      <div class="bild"><img src="/bilder/z_geschenk.svg" alt="Couverture : Christmas gifts for kids" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. XMAS">XMAS</span><span class="sprachmarke">Deutsch</span></div><div class="name">Christmas gifts for kids</div><div class="info">My Amazon list · 12 ideas: LEGO and DUPLO, games, Advent calendars, cuddly toy</div><div class="wege"><a href="https://www.amazon.de/shop/trustedpro05f/list/1XUR0VCYKLX9L" rel="sponsored noopener" target="_blank" aria-label="Christmas gifts for kids: Liste Amazon*">Liste Amazon*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-tiptoi-stift" data-suche="tiptoi pen learning toy from age 2 · for tiptoi books and games (sold separately) jouets et rétro sur amazon amazon geschenk kinder lernspielzeug ravensburger tiptoi stift lernspielzeug ab 2 · für tiptoi-bücher und -spiele (separat) nr 1">
+      <div class="bild"><img src="/bilder/z_stift.svg" alt="Couverture : tiptoi pen" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 1">1</span><span class="sprachmarke">Deutsch</span></div><div class="name">tiptoi pen</div><div class="info">Learning toy from age 2 · for tiptoi books and games (sold separately)</div><div class="wege"><a href="https://www.amazon.de/dp/B09TPRRSW7?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="tiptoi pen: Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-lego-classic-bausteine-box" data-suche="lego classic brick box ages 4+ · 484 pieces jouets et rétro sur amazon amazon geschenk kinder lego bausteine lego classic bausteine-box ab 4 · 484 teile nr 2">
+      <div class="bild"><img src="/bilder/z_steine.svg" alt="Couverture : LEGO Classic brick box" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 2">2</span><span class="sprachmarke">Deutsch</span></div><div class="name">LEGO Classic brick box</div><div class="info">Ages 4+ · 484 pieces</div><div class="wege"><a href="https://www.amazon.de/dp/B00NVDP3ZU?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="LEGO Classic brick box: Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-uno-flip" data-suche="uno flip! card game · ages 7+ · 2–10 players jouets et rétro sur amazon amazon geschenk kinder spiel kartenspiel uno flip! kartenspiel ab 7 · 2–10 spieler nr 3">
+      <div class="bild"><img src="/bilder/z_karten.svg" alt="Couverture : UNO Flip!" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 3">3</span><span class="sprachmarke">Deutsch</span></div><div class="name">UNO Flip!</div><div class="info">Card game · ages 7+ · 2–10 players</div><div class="wege"><a href="https://www.amazon.de/dp/B07JKB2H59?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="UNO Flip!: Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-phase-10" data-suche="phase 10 card game · ages 7+ · 2–6 players jouets et rétro sur amazon amazon geschenk kinder spiel kartenspiel phase 10 kartenspiel ab 7 · 2–6 spieler nr 4">
+      <div class="bild"><img src="/bilder/z_zehn.svg" alt="Couverture : Phase 10" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 4">4</span><span class="sprachmarke">Deutsch</span></div><div class="name">Phase 10</div><div class="info">Card game · ages 7+ · 2–6 players</div><div class="wege"><a href="https://www.amazon.de/dp/B077HYWCLV?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Phase 10: Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-tamagotchi-original-bandai" data-suche="tamagotchi original (bandai) for retro fans jouets et rétro sur amazon amazon geschenk retro spielzeug tamagotchi original (bandai) für retro-fans nr 44">
+      <div class="bild"><img src="/bilder/g_tamagotchi.svg" alt="Couverture : Tamagotchi Original (Bandai)" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 44">44</span><span class="sprachmarke">Deutsch</span></div><div class="name">Tamagotchi Original (Bandai)</div><div class="info">For retro fans</div><div class="wege"><a href="https://www.amazon.de/dp/B0BN8FBGY4?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Tamagotchi Original (Bandai): Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="aktuell-weitere">
+  <h2>Jeux vidéo / GTA 6<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">GTA 6 pour PS5 et Xbox</p>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-gta-6-fuer-ps5" data-suche="gta 6 for ps5 available since 19 nov 2026 · box with download code jeux vidéo / gta 6 sur amazon amazon spiel playstation ps5 grand theft auto gta6 games gta 6 für ps5 seit 19.11.2026 erhältlich · box mit code zum herunterladen nr gta">
+      <div class="bild"><img src="/bilder/z_spiel.svg" alt="Couverture : GTA 6 for PS5" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. GTA">GTA</span><span class="sprachmarke">Deutsch</span></div><div class="name">GTA 6 for PS5</div><div class="info">Available since 19 Nov 2026 · box with download code</div><div class="wege"><a href="https://www.amazon.de/dp/B0GZHLKPGL?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="GTA 6 for PS5: Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-gta-6-fuer-xbox-series-x-s" data-suche="gta 6 for xbox series x|s box with download code jeux vidéo / gta 6 sur amazon amazon spiel xbox series x s microsoft grand theft auto gta6 games gta 6 für xbox series x|s box mit code zum herunterladen nr gtax">
+      <div class="bild"><img src="/bilder/z_spiel.svg" alt="Couverture : GTA 6 for Xbox Series X|S" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. GTAX">GTAX</span><span class="sprachmarke">Deutsch</span></div><div class="name">GTA 6 for Xbox Series X|S</div><div class="info">Box with download code</div><div class="wege"><a href="https://www.amazon.de/dp/B0GZW3NP7R?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="GTA 6 for Xbox Series X|S: Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="hoerbuecher-weitere">
+  <h2>Livres audio<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Livres audio conseillés dans les vidéos, sur Audible</p>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-hoerbuecher-bei-audible" data-suche="audiobooks on audible audiobook tips from the videos · 1 audiobook every month livres audio vers audible amazon hoerbuch hoerbuecher audible amazon hörbücher bei audible hörbuch-tipps aus den videos · jeden monat 1 hörbuch nr hör">
+      <div class="bild"><img src="/bilder/z_hoeren.svg" alt="Couverture : Audiobooks on Audible" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. HÖR">HÖR</span><span class="sprachmarke">Deutsch</span></div><div class="name">Audiobooks on Audible</div><div class="info">Audiobook tips from the videos · 1 audiobook every month</div><div class="wege"><a href="https://www.amazon.de/hz/audible/mlp?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Audiobooks on Audible: Vers Audible*">Vers Audible*</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="ausbilder-weitere">
+  <h2>Formateurs et enseignants<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Entraînement et fiches pour l’examen allemand de formateur (AEVO) · fiches pour enseignants</p>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-aevo-pruefungstrainer" data-suche="aevo exam trainer for the german trainer qualification · 240 questions with explained answers · 3 practice exams · paperback formateurs et enseignants sur amazon amazon ausbildereignung pruefung vorbereitung ausbilder schein aevo prüfungstrainer 240 fragen mit erklärten lösungen · 3 probeprüfungen · taschenbuch nr 33">
+      <div class="bild"><img src="/bilder/B0HQX5THNC.jpg" alt="Couverture : AEVO exam trainer" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 33">33</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch</span></div><div class="name">AEVO exam trainer</div><div class="info">For the German trainer qualification · 240 questions with explained answers · 3 practice exams · paperback</div><div class="wege"><a href="https://www.amazon.de/dp/B0HQX5THNC?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="AEVO exam trainer: Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-aevo-lernkarten" data-suche="aevo flashcards 180 cards for the german trainer qualification · kindle ebook and pdf formateurs et enseignants kindle sur amazon pdf sur etsy amazon etsy ausbildereignung pruefung karteikarten lernen ausbilder aevo-lernkarten 180 karten zur ausbildereignung · kindle-e-book und pdf nr 35">
+      <div class="bild"><img src="/bilder/B0HRHWNQLJ.jpg" alt="Couverture : AEVO flashcards" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 35">35</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch</span></div><div class="name">AEVO flashcards</div><div class="info">180 cards for the German trainer qualification · Kindle eBook and PDF</div><div class="wege"><a href="https://www.amazon.de/dp/B0HRHWNQLJ?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="AEVO flashcards: Kindle sur Amazon*">Kindle sur Amazon*</a><a href="https://www.etsy.com/listing/4615705426" rel="noopener" target="_blank" aria-label="AEVO flashcards: PDF sur Etsy">PDF sur Etsy</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="fuer-lehrer" data-suche="persen smart creator over 4,000 reviewed worksheets for german schools · german, maths, english, science · try for free formateurs et enseignants vers persen persen lehrer schule arbeitsblaetter unterricht persen smart creator über 4.000 geprüfte arbeitsblätter · deutsch, mathe, englisch, sachunterricht · grundschule und sek i · kostenlos ausprobieren nr 34">
+      <div class="bild"><img src="/bilder/z_blatt.svg" alt="Couverture : PERSEN smart Creator" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 34">34</span><span class="sprachmarke">Deutsch</span></div><div class="name">PERSEN smart Creator</div><div class="info">Over 4,000 reviewed worksheets for German schools · German, maths, English, science · try for free</div><div class="wege"><a href="https://www.awin1.com/cread.php?awinmid=130797&amp;awinaffid=3136140&amp;ued=https%3A%2F%2Fcreator.persen.de%2Fsmart%2Fcreator" rel="sponsored noopener" target="_blank" aria-label="PERSEN smart Creator: Vers PERSEN*">Vers PERSEN*</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="fuer-betriebe-weitere">
+  <h2>Modèles qualité pour entreprises<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Pareto, carte de contrôle, AMDEC et plus en modèle de tableur</p>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-qm-vorlagen-11-tabellen-fuer-qualitaetsmanagement" data-suche="qm templates pareto, control chart, fmea and more · 11 worksheets in one file modèles qualité pour entreprises english sur etsy deutsch etsy digistore digistore24 qm vorlagen excel vorlagen qualitaetsmanagement fmea pareto regelkarte betrieb betriebe firma qm-vorlagen: 11 tabellen für qualitätsmanagement pareto, regelkarte, fmea und mehr · 11 arbeitsblätter in einer datei nr qm nr en10">
+      <div class="bild"><img src="/bilder/qm-templates.jpg" alt="Couverture : QM Templates" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. QM">QM</span><span class="nr" title="Nr. EN10">EN10</span><span class="eigen">HexWerk</span><span class="sprachmarke">Deutsch · English</span></div><div class="name">QM Templates</div><div class="info">Pareto, control chart, FMEA and more · 11 worksheets in one file</div><div class="wege"><a href="/en/qm-templates/" aria-label="QM Templates: English">English</a><a href="https://www.etsy.com/listing/4628233003" rel="noopener" target="_blank" aria-label="QM Templates: Sur Etsy">Sur Etsy</a><a href="/qm-vorlagen/" aria-label="QM Templates: Deutsch">Deutsch</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="notfall-ausruestung-weitere">
+  <h2>Urgence et coupure de courant<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Radio à manivelle avec panneau solaire et batterie externe</p>
+  <div class="karten">
+    <div class="produkt" lang="en" id="p-kurbelradio-mit-solar-und-taschenlampe" data-suche="crank radio with solar and flashlight from the power outage videos · radio without a socket urgence et coupure de courant sur amazon amazon notfall stromausfall blackout radio kurbelradio mit solar und taschenlampe aus den stromausfall-videos · radio ohne steckdose nr n1">
+      <div class="bild"><img src="/bilder/z_radio.svg" alt="Couverture : Crank radio with solar and flashlight" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. N1">N1</span><span class="sprachmarke">Deutsch</span></div><div class="name">Crank radio with solar and flashlight</div><div class="info">From the power outage videos · radio without a socket</div><div class="wege"><a href="https://www.amazon.de/dp/B08V17BPBC?tag=hexwerkinsta-21" rel="sponsored noopener" target="_blank" aria-label="Crank radio with solar and flashlight: Sur Amazon*">Sur Amazon*</a></div></div>
+    </div>
+    <div class="produkt" lang="en" id="p-anker-powerbank-25-000-mah" data-suche="anker power bank 25,000 mah from the power outage videos · charge your phone even when the power is out urgence et coupure de courant sur anker anker notfall stromausfall blackout akku powerbank anker powerbank 25.000 mah aus den stromausfall-videos · handy laden, auch wenn der strom weg ist nr n2">
+      <div class="bild"><img src="/bilder/z_akku.svg" alt="Couverture : Anker power bank 25,000 mAh" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. N2">N2</span><span class="sprachmarke">Deutsch</span></div><div class="name">Anker power bank 25,000 mAh</div><div class="info">From the power outage videos · charge your phone even when the power is out</div><div class="wege"><a href="https://www.awin1.com/cread.php?awinmid=30691&amp;awinaffid=3136140&amp;ued=https%3A%2F%2Fwww.anker.com%2Fde%2Fproducts%2Fa1695-anker-powerbank-25000mah-165w" rel="sponsored noopener" target="_blank" aria-label="Anker power bank 25,000 mAh: Sur Anker*">Sur Anker*</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="boutiques-et-chaines">
+  <h2>Boutiques et chaînes<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Boutique Amazon, Etsy, MQL5 Market, YouTube, TikTok, Instagram, Pinterest</p>
+  <div class="karten">
+    <div class="produkt" id="p-ma-boutique-amazon" data-suche="ma boutique amazon livres, idées cadeaux et trouvailles des vidéos et de pinterest (boutique allemande, amazon.de) boutiques et chaînes vers la boutique amazon amazon amazon shop nr shop">
+      <div class="bild"><img class="logo" src="/hw_logo.png" alt="" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. SHOP">SHOP</span></div><div class="name">Ma boutique Amazon</div><div class="info">Livres, idées cadeaux et trouvailles des vidéos et de Pinterest (boutique allemande, amazon.de)</div><div class="wege"><a href="https://www.amazon.de/shop/trustedpro05f" rel="sponsored noopener" target="_blank" aria-label="Ma boutique Amazon: Vers la boutique Amazon*">Vers la boutique Amazon*</a></div></div>
+    </div>
+    <div class="produkt" id="p-boutique-etsy-produits-num-riques" data-suche="boutique etsy : produits numériques livres de coloriage, agendas et outils pour metatrader 5 à télécharger (en allemand et en anglais) boutiques et chaînes vers etsy etsy etsy shop download">
+      <div class="bild"><img class="logo" src="/bilder/etsy.jpg" alt="" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="eigen">HexWerk</span></div><div class="name">Boutique Etsy : produits numériques</div><div class="info">Livres de coloriage, agendas et outils pour MetaTrader 5 à télécharger (en allemand et en anglais)</div><div class="wege"><a href="https://hexwerk.etsy.com" rel="noopener" target="_blank" aria-label="Boutique Etsy : produits numériques: Vers Etsy">Vers Etsy</a></div></div>
+    </div>
+    <div class="produkt" id="p-mql5-market-outils-pour-metatrader-5" data-suche="mql5 market : outils pour metatrader 5 indicateurs et panneaux, par exemple le risk &amp; regime cockpit boutiques et chaînes vers mql5 mql5 mql5 metatrader mt5 market">
+      <div class="bild"><img class="logo" src="/bilder/mql5.jpg" alt="" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="eigen">HexWerk</span></div><div class="name">MQL5 Market : outils pour MetaTrader 5</div><div class="info">Indicateurs et panneaux, par exemple le Risk &amp; Regime Cockpit</div><div class="wege"><a href="https://www.mql5.com/fr/users/tefla" rel="noopener" target="_blank" aria-label="MQL5 Market : outils pour MetaTrader 5: Vers MQL5">Vers MQL5</a></div></div>
+    </div>
+    <div class="produkt" id="p-youtube-hexwerk" data-suche="youtube : hexwerk outils de trading expliqués, tradingview, metatrader 5 · vidéos en allemand et en anglais boutiques et chaînes vers la chaîne youtube youtube video videos nr yt">
+      <div class="bild"><img class="logo" src="/hw_logo.png" alt="" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. YT">YT</span><span class="eigen">HexWerk</span></div><div class="name">YouTube : HexWerk</div><div class="info">Outils de trading expliqués, TradingView, MetaTrader 5 · vidéos en allemand et en anglais</div><div class="wege"><a href="https://www.youtube.com/@HexWerk" rel="noopener" target="_blank" aria-label="YouTube : HexWerk: Vers la chaîne">Vers la chaîne</a></div></div>
+    </div>
+    <div class="produkt" id="p-tiktok-hexwerk-official" data-suche="tiktok : hexwerk_official courts clips sur le trading et les outils boutiques et chaînes vers tiktok tiktok tiktok video clips">
+      <div class="bild"><img class="logo" src="/hw_logo.png" alt="" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="eigen">HexWerk</span></div><div class="name">TikTok : hexwerk_official</div><div class="info">Courts clips sur le trading et les outils</div><div class="wege"><a href="https://www.tiktok.com/@hexwerk_official" rel="noopener" target="_blank" aria-label="TikTok : hexwerk_official: Vers TikTok">Vers TikTok</a></div></div>
+    </div>
+    <div class="produkt" id="p-instagram-hexwerk" data-suche="instagram : hexwerk_ reels et publications sur les livres et les outils boutiques et chaînes vers instagram instagram instagram reels">
+      <div class="bild"><img class="logo" src="/hw_logo.png" alt="" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="eigen">HexWerk</span></div><div class="name">Instagram : hexwerk_</div><div class="info">Reels et publications sur les livres et les outils</div><div class="wege"><a href="https://www.instagram.com/hexwerk_/" rel="noopener" target="_blank" aria-label="Instagram : hexwerk_: Vers Instagram">Vers Instagram</a></div></div>
+    </div>
+    <div class="produkt" id="p-pinterest-hexwerkshop" data-suche="pinterest : hexwerkshop idées cadeaux et trouvailles pour la famille, la maison et les loisirs (publicité : liens d’affiliation) boutiques et chaînes vers pinterest pinterest pinterest pins">
+      <div class="bild"><img class="logo" src="/hw_logo.png" alt="" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="eigen">HexWerk</span></div><div class="name">Pinterest : HexWerkShop</div><div class="info">Idées cadeaux et trouvailles pour la famille, la maison et les loisirs (publicité : liens d’affiliation)</div><div class="wege"><a href="https://www.pinterest.com/hexwerkshop/" rel="noopener" target="_blank" aria-label="Pinterest : HexWerkShop: Vers Pinterest">Vers Pinterest</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="a-z">
+  <h2>Tous les produits de A à Z<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Touchez pour aller à la fiche. Le petit code est le numéro des vidéos et des publications.</p>
+  <nav class="az" aria-label="Tous les produits de A à Z">
+    <h3>#</h3>
+    <a href="#p-haushaltsbuch-2027" data-nrs="12 13 14 EN3 ES1">2027 Budget Planner<span class="aznr">12 · 13 · 14 · EN3 · ES1</span></a>
+    <h3>A</h3>
+    <a href="#p-aevo-pruefungstrainer" data-nrs="33">AEVO exam trainer<span class="aznr">33</span></a>
+    <a href="#p-aevo-lernkarten" data-nrs="35">AEVO flashcards<span class="aznr">35</span></a>
+    <a href="#p-tiere-malbuch" data-nrs="7 8 EN9">Animal Coloring Book<span class="aznr">7 · 8 · EN9</span></a>
+    <a href="#p-anker-powerbank-25-000-mah" data-nrs="N2">Anker power bank 25,000 mAh<span class="aznr">N2</span></a>
+    <a href="#p-hoerbuecher-bei-audible" data-nrs="HÖR">Audiobooks on Audible<span class="aznr">HÖR</span></a>
+    <h3>B</h3>
+    <a href="#raetseln-statt-scrollen" data-nrs="20">Brain Games – Puzzle Book<span class="aznr">20</span></a>
+    <a href="#p-bruno-banani-unisex-bademantel" data-nrs="37">Bruno Banani unisex bathrobe<span class="aznr">37</span></a>
+    <a href="#p-knopf-will-zum-nordpol-malbuch" data-nrs="30 EN7">Button&#x27;s Journey – Coloring Book<span class="aznr">30 · EN7</span></a>
+    <a href="#p-knopf-will-zum-nordpol-bilderbuch" data-nrs="29 EN5">Button&#x27;s Journey to the North Pole – Picture Book<span class="aznr">29 · EN5</span></a>
+    <h3>C</h3>
+    <a href="#p-weihnachts-malbuch" data-nrs="32 EN8">Christmas Coloring Book<span class="aznr">32 · EN8</span></a>
+    <a href="#p-weihnachtsgeschenke-fuer-kinder" data-nrs="XMAS">Christmas gifts for kids<span class="aznr">XMAS</span></a>
+    <a href="#p-kurbelradio-mit-solar-und-taschenlampe" data-nrs="N1">Crank radio with solar and flashlight<span class="aznr">N1</span></a>
+    <a href="#p-ki-videos-erstellen-higgsfield" data-nrs="KI">Créer des vidéos IA : Higgsfield<span class="aznr">KI</span></a>
+    <a href="#p-ki-stimmen-erstellen-elevenlabs" data-nrs="EL">Créer des voix IA : ElevenLabs<span class="aznr">EL</span></a>
+    <h3>E</h3>
+    <a href="#p-easy-trade-zone" data-nrs="25">Easy Trade Zone<span class="aznr">25</span></a>
+    <h3>G</h3>
+    <a href="#p-goezze-wohndecke-cashmere-feeling" data-nrs="38">Gözze throw blanket Cashmere Feeling<span class="aznr">38</span></a>
+    <a href="#p-gta-6-fuer-ps5" data-nrs="GTA">GTA 6 for PS5<span class="aznr">GTA</span></a>
+    <a href="#p-gta-6-fuer-xbox-series-x-s" data-nrs="GTAX">GTA 6 for Xbox Series X|S<span class="aznr">GTAX</span></a>
+    <h3>H</h3>
+    <a href="#p-hexwerk-finanzen-haushaltsbuch-fuer-den-pc" data-nrs="FIN">HexWerk Finanzen – budget software for the PC<span class="aznr">FIN</span></a>
+    <h3>L</h3>
+    <a href="#p-lego-classic-bausteine-box" data-nrs="2">LEGO Classic brick box<span class="aznr">2</span></a>
+    <a href="#p-leonardo-weissweinglaeser-puccini" data-nrs="39">LEONARDO Puccini white wine glasses<span class="aznr">39</span></a>
+    <a href="#p-liquidity-sniper-pro" data-nrs="22">Liquidity Sniper Pro<span class="aznr">22</span></a>
+    <h3>M</h3>
+    <a href="#abschalten-ohne-handy" data-nrs="19">Mandala Bliss<span class="aznr">19</span></a>
+    <a href="#p-mein-allererstes-malbuch" data-nrs="36 EN6">My Very First Coloring Book<span class="aznr">36 · EN6</span></a>
+    <h3>O</h3>
+    <a href="#p-orderflow-sniper-pro" data-nrs="24">OrderFlow Sniper Pro<span class="aznr">24</span></a>
+    <h3>P</h3>
+    <a href="#fuer-lehrer" data-nrs="34">PERSEN smart Creator<span class="aznr">34</span></a>
+    <a href="#p-phase-10" data-nrs="4">Phase 10<span class="aznr">4</span></a>
+    <h3>Q</h3>
+    <a href="#p-qm-vorlagen-11-tabellen-fuer-qualitaetsmanagement" data-nrs="QM EN10">QM Templates<span class="aznr">QM · EN10</span></a>
+    <h3>R</h3>
+    <a href="#p-risk-regime-cockpit" data-nrs="23">Risk &amp; Regime Cockpit<span class="aznr">23</span></a>
+    <a href="#p-rockbros-beheizbare-usb-handschuhe" data-nrs="42">ROCKBROS heated USB gloves<span class="aznr">42</span></a>
+    <h3>S</h3>
+    <a href="#p-soundcore-v20i-open-ear-kopfhoerer" data-nrs="41">soundcore V20i open-ear headphones<span class="aznr">41</span></a>
+    <a href="#p-stadt-land-fluss-weihnachts-edition" data-nrs="31">Stadt, Land, Fluss – Christmas Edition<span class="aznr">31</span></a>
+    <a href="#p-stadt-land-fluss-der-spielblock" data-nrs="28">Stadt, Land, Fluss – Game Pad<span class="aznr">28</span></a>
+    <a href="#p-stadt-land-fluss-kinder-edition" data-nrs="27">Stadt, Land, Fluss – Kids Edition<span class="aznr">27</span></a>
+    <a href="#p-stanley-classic-thermosflasche" data-nrs="43">Stanley Classic vacuum bottle<span class="aznr">43</span></a>
+    <h3>T</h3>
+    <a href="#p-tamagotchi-original-bandai" data-nrs="44">Tamagotchi Original (Bandai)<span class="aznr">44</span></a>
+    <a href="#p-tiptoi-stift" data-nrs="1">tiptoi pen<span class="aznr">1</span></a>
+    <a href="#p-tom-tailor-geldboerse-lary" data-nrs="40">TOM TAILOR wallet LARY<span class="aznr">40</span></a>
+    <a href="#p-trading-journal" data-nrs="9 10 EN4">Trading Journal – 100 Trades<span class="aznr">9 · 10 · EN4</span></a>
+    <a href="#aus-den-trading-videos" data-nrs="TV">TradingView<span class="aznr">TV</span></a>
+    <h3>U</h3>
+    <a href="#p-uno-flip" data-nrs="3">UNO Flip!<span class="aznr">3</span></a>
+    <h3>V</h3>
+    <a href="#p-volume-bubble-pro" data-nrs="21">Volume Bubble Pro<span class="aznr">21</span></a>
+    <a href="#p-dein-erster-trading-bot" data-nrs="11 EN1 EN2">Votre premier robot de trading<span class="aznr">11 · EN1 · EN2</span></a>
+    <h3>Z</h3>
+    <a href="#p-zone-commander" data-nrs="26">Zone Commander<span class="aznr">26</span></a>
+  </nav>
+</section>
+
   <footer id="impressum">
     <h3>Mentions légales (Impressum)</h3>
     <p>HexWerk<br>Inhaber: Alexander Henzel<br>c/o Autorenglück #55815<br>Albert-Einstein-Str. 47<br>02977 Hoyerswerda<br>Deutschland</p>
     <p>E-Mail für Kontakt und Kooperationen: <a href="mailto:hexwerk.shop@proton.me">hexwerk.shop@proton.me</a><br>Kleinunternehmer gemäß § 19 UStG – es wird keine Umsatzsteuer ausgewiesen.</p>
     <h3>Protection des données</h3>
-    <p>Cette page n’utilise pas de cookies et ne charge aucun contenu d’autres sites. La recherche fonctionne uniquement dans votre navigateur ; ce que vous tapez n’est envoyé nulle part. La page est hébergée sur GitHub Pages (GitHub Inc., États-Unis) ; lorsque vous l’ouvrez, GitHub traite les données techniquement nécessaires, comme votre adresse IP. Ce n’est qu’en touchant un lien que la page concernée s’ouvre (Amazon, MQL5 ou TradingView) ; sa politique de confidentialité s’y applique.</p>
+    <p>Cette page n’utilise pas de cookies et ne charge aucun contenu d’autres sites. La recherche fonctionne uniquement dans votre navigateur ; ce que vous tapez n’est envoyé nulle part. La page est hébergée sur GitHub Pages (GitHub Inc., États-Unis) ; lorsque vous l’ouvrez, GitHub traite les données techniquement nécessaires, comme votre adresse IP. Ce n’est qu’en touchant un lien que la page concernée s’ouvre (Amazon avec Audible, Etsy, MQL5, TradingView, YouTube, TikTok, Instagram, Pinterest, OTTO, Anker, ROCKBROS, PERSEN, Higgsfield, ElevenLabs ou Digistore24) ; sa politique de confidentialité s’y applique. Les liens vers OTTO, Anker, ROCKBROS et PERSEN passent par le service d’affiliation Awin, qui transmet la visite.</p>
   <!-- sprachen:ds --><p class="sprachhinweis">Langue : si vous choisissez une langue en haut à droite, votre navigateur s’en souvient (dans la mémoire du navigateur, pas de cookie). Ce choix n’est envoyé nulle part.</p><!-- /sprachen:ds --></footer>
 </main>
-<div class="leiste" id="leiste" hidden><div class="leiste-innen"><a class="haupt" id="uebersicht" href="#inhalt">☰ Sommaire</a><a id="zursuche" href="#suche">Rechercher</a></div></div>
+<div class="leiste" id="leiste" hidden><div class="leiste-innen"><a class="haupt" id="uebersicht" href="#inhalt">☰ Sommaire</a><a href="#a-z">A–Z</a><a id="zursuche" href="#suche">Rechercher</a></div></div>
 <script>
 (function () {
   var box = document.getElementById('suche'), feld = document.getElementById('suchfeld'), meld = document.getElementById('treffer');
