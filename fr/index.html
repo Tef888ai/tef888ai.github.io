@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HexWerk en français | Votre premier robot de trading</title>
+<meta name="description" content="HexWerk en français : le livre « Votre premier robot de trading » et des outils pour MetaTrader 5.">
+<link rel="canonical" href="https://tef888ai.github.io/fr/">
+<link rel="icon" href="/hw_logo.png">
+<meta property="og:title" content="HexWerk en français | Votre premier robot de trading">
+<meta property="og:description" content="HexWerk en français : le livre « Votre premier robot de trading » et des outils pour MetaTrader 5.">
+<meta property="og:image" content="https://tef888ai.github.io/hw_logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<style>
+  :root { --navy: #0b141e; --karte: #172536; --linie: #26384d; --hell: #f2f4f5; --grau: #9db0c3; --blau: #3987e5; --gruen: #2fd39a; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--navy); color: var(--hell); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+         line-height: 1.5; padding: 24px 16px 48px; }
+  main { max-width: 560px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  header img { width: 56px; height: 56px; border-radius: 14px; }
+  h1 { font-size: 24px; letter-spacing: -0.5px; line-height: 1.2; }
+  h1 span { background: linear-gradient(90deg, var(--blau), var(--gruen)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lead { color: var(--hell); font-size: 15px; margin-bottom: 16px; max-width: 760px; }
+  .suche { margin-bottom: 14px; max-width: 560px; }
+  .sr { position: absolute; left: -9999px; }
+  .suche input { width: 100%; background: var(--karte); border: 1px solid var(--blau); border-radius: 12px; padding: 12px 14px;
+                 color: var(--hell); font-size: 16px; font-family: inherit; }
+  .suche input::placeholder { color: var(--grau); }
+  .suche input:focus { outline: 2px solid var(--gruen); outline-offset: 1px; }
+  .treffer { color: var(--grau); font-size: 13px; margin-top: 6px; min-height: 1px; }
+  .inhalt { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+  .inhalt a { background: var(--karte); border: 1px solid var(--blau); border-radius: 999px; padding: 7px 14px; color: var(--hell);
+              font-size: 14px; text-decoration: none; }
+  .inhalt a.massbtn { background: var(--blau); border-color: var(--blau); color: #fff; font-weight: 700; }
+  .inhalt a.azbtn { border: 2px solid var(--gruen); color: var(--gruen); font-weight: 700; }
+  .tipp { color: var(--grau); font-size: 13px; margin: -6px 0 12px; max-width: 760px; }
+  .tipp b { color: var(--hell); }
+  .tipp a { color: var(--gruen); }
+  .abschnitt-info { color: var(--grau); font-size: 13px; margin: -6px 0 10px; }
+  .anker { display: block; }
+  body.sucht { padding-top: 74px; }  /* während der Suche bleibt die Leiste oben stehen */
+  /* Leiste oben: erscheint erst, wenn die Knopfzeile aus dem Bild ist (Alex 03.12.: am Handy immer erreichbar) */
+  .leiste { position: fixed; top: 0; left: 0; right: 0; z-index: 20; background: var(--navy);
+            border-bottom: 1px solid var(--linie); padding: calc(7px + env(safe-area-inset-top)) 12px 7px; }
+  .leiste-innen { max-width: 1200px; margin: 0 auto; display: flex; gap: 8px; }
+  .leiste a { font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 999px; padding: 6px 12px; white-space: nowrap;
+              border: 1px solid var(--blau); color: var(--hell); background: var(--karte); }
+  .leiste a.haupt { background: var(--blau); color: #fff; }
+  .az { columns: 1; column-gap: 28px; background: var(--karte); border: 1px solid var(--linie); border-radius: 14px; padding: 6px 16px 12px; }
+  .az h3 { color: var(--gruen); font-size: 14px; margin: 10px 0 2px; break-after: avoid; }
+  .az a { display: block; color: var(--hell); text-decoration: none; font-size: 15px; line-height: 1.35; padding: 10px 0; min-height: 40px; break-inside: avoid; }
+  .az .azen { color: var(--grau); }
+  .az a:hover, .az a:focus-visible { color: var(--gruen); }
+  .az .aznr { color: var(--grau); font-size: 12px; margin-left: 8px; white-space: nowrap; }
+  .inhalt a.amazonbtn { background: #ff9900; border-color: #ff9900; color: var(--navy); font-weight: 700; }
+  section.mass, section.gruppe, h2, .produkt, .anker { scroll-margin-top: 58px; }  /* Platz für die Leiste oben */
+  #inhalt, #top, #suche { scroll-margin-top: 12px; }
+  .massarbeit { display: flex; align-items: flex-start; gap: 14px; background: var(--karte); border: 1px solid var(--blau);
+                border-radius: 14px; padding: 16px; margin-bottom: 10px; }
+  .massarbeit .sym { flex: 0 0 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, var(--blau), var(--gruen));
+                     display: flex; align-items: center; justify-content: center; }
+  .massarbeit .sym svg { width: 28px; height: 28px; }
+  .massarbeit p { font-size: 15px; line-height: 1.55; margin-bottom: 14px; overflow-wrap: anywhere; }
+  .massarbeit p a { color: var(--gruen); }
+  .massarbeit .knopf { display: inline-block; background: var(--gruen); color: var(--navy); font-weight: 800; font-size: 16px;
+                       border-radius: 999px; padding: 11px 22px; text-decoration: none; }
+  .massarbeit .knopf:active { transform: scale(0.98); }
+  .massarbeit.amazon { border-color: #ff9900; }
+  .massarbeit.amazon .sym { background: linear-gradient(135deg, #ff9900, #ffc266); }
+  .massarbeit.amazon .knopf { background: #ff9900; }
+  .massreihe { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 16px; }
+  .massreihe section { display: flex; flex-direction: column; }
+  .massreihe .massarbeit { flex: 1; }
+  .hinweis { background: var(--karte); border: 1px solid var(--linie); border-radius: 12px; padding: 12px 14px; font-size: 13px;
+             color: var(--grau); margin: 8px 0 4px; }
+  .hinweis b { color: var(--hell); }
+  h2 { font-size: 15px; color: var(--gruen); letter-spacing: 1px; text-transform: uppercase; margin: 26px 0 10px; }
+  h2 .hoch { float: right; color: var(--grau); font-size: 12px; font-weight: 400; letter-spacing: 0; text-transform: none; text-decoration: none; }
+  .karten { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .produkt { display: flex; align-items: flex-start; gap: 14px; background: var(--karte); border: 1px solid var(--linie);
+             border-radius: 14px; padding: 14px; min-width: 0; }
+  .produkt:target, .zeile:target { border-color: var(--gruen); box-shadow: 0 0 0 2px var(--gruen); }
+  .bild { flex: 0 0 64px; height: 80px; border-radius: 10px; background: #0f1a26; }
+  .bild img { width: 64px; height: 80px; object-fit: contain; border-radius: 10px; display: block; }
+  .bild img.logo { height: 64px; margin-top: 8px; border-radius: 12px; }
+  .bild img.logo.weiss { background: #fff; }
+  .text { min-width: 0; flex: 1; }
+  .nrn { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 4px; }
+  .nr { background: linear-gradient(135deg, var(--blau), var(--gruen)); color: var(--navy); font-weight: 800; font-size: 12px;
+        line-height: 18px; border-radius: 7px; padding: 0 7px; white-space: nowrap; }
+  .eigen { color: #f2b134; font-size: 12px; font-weight: 600; line-height: 18px; }
+  .name { font-weight: 650; font-size: 16px; line-height: 1.3; }
+  .info { color: var(--grau); font-size: 13px; margin-top: 2px; }
+  .wege { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .wege a { font-size: 13px; color: var(--hell); border: 1px solid var(--blau); border-radius: 999px; padding: 5px 12px;
+            text-decoration: none; }
+  .wege a:hover, .wege a:focus-visible { background: var(--blau); }
+  .sprachtext { color: var(--grau); font-size: 14px; margin-bottom: 10px; }
+  a.zeile { display: flex; align-items: center; gap: 12px; background: var(--karte); border: 1px solid var(--linie); border-radius: 14px;
+            padding: 12px 14px; color: var(--hell); text-decoration: none; min-width: 0; }
+  a.zeile .nr { flex: 0 0 auto; font-size: 13px; line-height: 22px; padding: 0 8px; }
+  a.zeile .ztext { min-width: 0; display: flex; flex-direction: column; }
+  a.zeile .name { font-size: 15px; }
+  a.zeile .pfeil { margin-left: auto; color: var(--grau); font-size: 20px; }
+  footer { margin-top: 36px; border-top: 1px solid var(--linie); padding-top: 18px; font-size: 13px; color: var(--grau); }
+  footer h3 { color: var(--hell); font-size: 14px; margin-bottom: 6px; }
+  footer p { margin-bottom: 10px; max-width: 760px; }
+  footer a { color: var(--grau); }
+  @media (min-width: 700px) {
+    main { max-width: 1200px; }
+    .karten { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1000px) { .karten { grid-template-columns: repeat(3, minmax(0, 1fr)); } .az { columns: 3; } }
+  @media (min-width: 700px) and (max-width: 999px) { .az { columns: 2; } }
+  /* Sprachumschalter oben rechts (Alex 07.12.): passt er nicht neben den Namen, steht er darüber rechts */
+  .kopfzeile { display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 10px 14px; margin-bottom: 14px; }
+  .kopfzeile header { margin-bottom: 0; flex: 0 0 auto; }
+  .kopfzeile h1 { white-space: nowrap; }
+
+/* Alex 03.12. 15:4x: beide Knöpfe gleich hoch und ganz links */
+.massreihe .massarbeit { display: grid; grid-template-columns: 44px 1fr; grid-template-rows: 1fr auto; column-gap: 14px; row-gap: 0; align-items: start; }
+.massreihe .massarbeit > div:not(.sym) { display: contents; }
+.massreihe .massarbeit .sym { grid-column: 1; grid-row: 1; }
+.massreihe .massarbeit p { grid-column: 2; grid-row: 1; }
+.massreihe .massarbeit .knopf { grid-column: 1 / -1; grid-row: 2; justify-self: start; align-self: end; }
+  .hinweis a { color: var(--gruen); }  /* Links zu den anderen Sprachen (sonst Standard-Blau, schlecht lesbar) */
+</style>
+<!-- sprachen:kopf -->
+<link rel="alternate" hreflang="de" href="https://tef888ai.github.io/">
+<link rel="alternate" hreflang="en" href="https://tef888ai.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://tef888ai.github.io/es/">
+<link rel="alternate" hreflang="fr" href="https://tef888ai.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://tef888ai.github.io/it/">
+<link rel="alternate" hreflang="x-default" href="https://tef888ai.github.io/">
+<style>
+.sprachwahl { position: relative; margin-left: auto; flex: 0 0 auto; z-index: 30; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+.sprachwahl summary { list-style: none; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px 0 10px; box-sizing: border-box;
+  border: 1px solid var(--blau, #3987e5); border-radius: 999px; background: var(--karte, #172536); color: var(--hell, #f2f4f5);
+  font-size: 14px; font-weight: 600; line-height: 1; cursor: pointer; user-select: none; -webkit-user-select: none; white-space: nowrap; }
+.sprachwahl summary::-webkit-details-marker { display: none; }
+.sprachwahl summary::marker { content: ""; }
+.sprachwahl summary:hover { border-color: var(--gruen, #2fd39a); }
+.sprachwahl summary:focus-visible { outline: 2px solid var(--gruen, #2fd39a); outline-offset: 2px; }
+.sprachwahl .flagge { width: 24px; height: 16px; flex: 0 0 24px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .28); }
+.sprachwahl .pfeil { width: 10px; height: 10px; flex: 0 0 10px; transition: transform .15s; }
+.sprachwahl[open] .pfeil { transform: rotate(180deg); }
+.sprachwahl ul { position: absolute; right: 0; top: calc(100% + 6px); min-width: 190px; list-style: none; margin: 0; padding: 6px;
+  background: var(--karte, #172536); border: 1px solid var(--linie, #26384d); border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+.sprachwahl li { margin: 0; padding: 0; }
+.sprachwahl li a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px; border-radius: 8px;
+  color: var(--hell, #f2f4f5); text-decoration: none; font-size: 15px; font-weight: 500; }
+.sprachwahl li a:hover, .sprachwahl li a:focus-visible { background: var(--blau, #3987e5); outline: none; }
+.sprachwahl li a[aria-current] { font-weight: 700; }
+.sprachwahl .haken { margin-left: auto; padding-left: 12px; color: var(--gruen, #2fd39a); font-weight: 800; }
+.sprachwahl li a:hover .haken, .sprachwahl li a:focus-visible .haken { color: #fff; }
+</style>
+<script>(function(){try{var s=localStorage.getItem("hexwerk-sprache"),z={"de":"/","en":"/en/","es":"/es/","it":"/it/"};if(!s||!z[s])return;var r=document.referrer||'';if(r&&r.indexOf(location.protocol+'//'+location.host+'/')===0)return;location.replace(z[s]+location.search);}catch(e){}})();</script>
+<!-- /sprachen:kopf -->
+</head>
+<body>
+<main>
+<div class="kopfzeile">
+<header id="top">
+  <img src="/hw_logo.png" alt="HexWerk" width="56" height="56">
+  <div><h1>Hex<span>Werk</span></h1></div>
+</header>
+<details class="sprachwahl" id="sprachwahl"><summary aria-label="Choisir la langue: Français" title="Choisir la langue"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-fr"/></svg><span>Français</span><svg class="pfeil" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><ul aria-label="Langues"><li><a href="/" hreflang="de" lang="de" data-sprache="de"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-de"/></svg><span>Deutsch</span></a></li><li><a href="/en/" hreflang="en" lang="en" data-sprache="en"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-en"/></svg><span>English</span></a></li><li><a href="/es/" hreflang="es" lang="es" data-sprache="es"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-es"/></svg><span>Español</span></a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-sprache="fr" aria-current="page"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-fr"/></svg><span>Français</span><span class="haken" aria-hidden="true">✓</span></a></li><li><a href="/it/" hreflang="it" lang="it" data-sprache="it"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-it"/></svg><span>Italiano</span></a></li></ul></details>
+</div>
+
+<p class="lead">HexWerk crée des livres, des modèles et des outils pour MetaTrader 5. Voici ce qui existe en français. D’autres produits sont disponibles en anglais et en allemand.</p>
+
+<div class="suche" id="suche" hidden>
+  <label class="sr" for="suchfeld">Rechercher des produits</label>
+  <input id="suchfeld" type="search" placeholder="Rechercher, p. ex. robot ou MetaTrader" autocomplete="off">
+  <div class="treffer" id="treffer" role="status" aria-live="polite"></div>
+</div>
+
+<nav id="inhalt" class="inhalt" aria-label="Sommaire"><a href="#livres">Livre</a><a href="#trading">Trading et MetaTrader 5</a></nav>
+
+
+<p class="hinweis" id="werbung"><b>Publicité :</b> Les liens marqués d’un * sont de la publicité (liens d’affiliation). Les liens « HexWerk » mènent à mes propres produits.</p>
+
+<section class="gruppe" id="livres">
+  <h2>Livre<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Le livre sur les robots de trading</p>
+  <div class="karten">
+    <div class="produkt" id="p-votre-premier-robot-de-trading" data-suche="votre premier robot de trading comment créer un système de trading automatisé sur metatrader 5 avec l’ia livre sur amazon.fr amazon livre ebook kindle mt5 metatrader expert advisor ia robot programmer">
+      <div class="bild"><img src="/bilder/B0HPPTT54V.jpg" alt="Couverture : Votre premier robot de trading" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="eigen">HexWerk</span></div><div class="name">Votre premier robot de trading</div><div class="info">Comment créer un système de trading automatisé sur MetaTrader 5 avec l’IA</div><div class="wege"><a href="https://www.amazon.fr/dp/B0HPPTT54V" rel="noopener" target="_blank" aria-label="Votre premier robot de trading: Sur Amazon.fr">Sur Amazon.fr</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gruppe" id="trading">
+  <h2>Trading et MetaTrader 5<a class="hoch" href="#inhalt">↑ Sommaire</a></h2>
+  <p class="abschnitt-info">Outil maison pour MetaTrader 5 et graphiques avec TradingView</p>
+  <div class="karten">
+    <div class="produkt" id="p-zone-commander" data-suche="zone commander gestionnaire de trades pour metatrader 5 · chaque trade avec son propre numéro et sa couleur trading et metatrader 5 sur mql5 mql5 metatrader mt5 gestionnaire trades outil trading nr 26">
+      <div class="bild"><img src="/bilder/zone-commander.png" alt="Couverture : Zone Commander" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. 26">26</span><span class="eigen">HexWerk</span></div><div class="name">Zone Commander</div><div class="info">Gestionnaire de trades pour MetaTrader 5 · chaque trade avec son propre numéro et sa couleur</div><div class="wege"><a href="https://www.mql5.com/fr/market/product/204411" rel="noopener" target="_blank" aria-label="Zone Commander: Sur MQL5">Sur MQL5</a></div></div>
+    </div>
+    <div class="produkt" id="p-tradingview" data-suche="tradingview graphiques, alertes de prix et trading simulé dans le navigateur trading et metatrader 5 vers tradingview tradingview charts trading graficos graphiques grafici nr tv">
+      <div class="bild"><img class="logo" src="/bilder/logo_tradingview.svg" alt="" width="64" height="80"></div>
+      <div class="text"><div class="nrn"><span class="nr" title="Nr. TV">TV</span></div><div class="name">TradingView</div><div class="info">Graphiques, alertes de prix et trading simulé dans le navigateur</div><div class="wege"><a href="https://fr.tradingview.com/pricing/?aff_id=1173396&amp;aff_sub=linkseite" rel="sponsored noopener" target="_blank" aria-label="TradingView: Vers TradingView*">Vers TradingView*</a></div></div>
+    </div>
+  </div>
+</section>
+
+<p class="hinweis" id="mehr">Plus de produits : <a href="/en/" hreflang="en" lang="en">English</a> · <a href="/" hreflang="de" lang="de">Deutsch</a></p>
+  <footer id="impressum">
+    <h3>Mentions légales (Impressum)</h3>
+    <p>HexWerk<br>Inhaber: Alexander Henzel<br>c/o Autorenglück #55815<br>Albert-Einstein-Str. 47<br>02977 Hoyerswerda<br>Deutschland</p>
+    <p>E-Mail für Kontakt und Kooperationen: <a href="mailto:hexwerk.shop@proton.me">hexwerk.shop@proton.me</a><br>Kleinunternehmer gemäß § 19 UStG – es wird keine Umsatzsteuer ausgewiesen.</p>
+    <h3>Protection des données</h3>
+    <p>Cette page n’utilise pas de cookies et ne charge aucun contenu d’autres sites. La recherche fonctionne uniquement dans votre navigateur ; ce que vous tapez n’est envoyé nulle part. La page est hébergée sur GitHub Pages (GitHub Inc., États-Unis) ; lorsque vous l’ouvrez, GitHub traite les données techniquement nécessaires, comme votre adresse IP. Ce n’est qu’en touchant un lien que la page concernée s’ouvre (Amazon, MQL5 ou TradingView) ; sa politique de confidentialité s’y applique.</p>
+  <!-- sprachen:ds --><p class="sprachhinweis">Langue : si vous choisissez une langue en haut à droite, votre navigateur s’en souvient (dans la mémoire du navigateur, pas de cookie). Ce choix n’est envoyé nulle part.</p><!-- /sprachen:ds --></footer>
+</main>
+<div class="leiste" id="leiste" hidden><div class="leiste-innen"><a class="haupt" id="uebersicht" href="#inhalt">☰ Sommaire</a><a id="zursuche" href="#suche">Rechercher</a></div></div>
+<script>
+(function () {
+  var box = document.getElementById('suche'), feld = document.getElementById('suchfeld'), meld = document.getElementById('treffer');
+  var leiste = document.getElementById('leiste'), nav = document.getElementById('inhalt');
+  var navSichtbar = true;
+  function leisteZeigen() { if (leiste) leiste.hidden = !(document.body.classList.contains('sucht') || !navSichtbar); }
+  if (leiste && nav && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) {
+      var r = e[0].boundingClientRect;
+      navSichtbar = e[0].isIntersecting || r.height === 0 || r.top > 0;
+      leisteZeigen();
+    }).observe(nav);
+  }
+  if (!box || !feld) return;
+  box.hidden = false;
+  function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, ' '); }
+  function trenn(s) { return s.replace(/([a-z])(\d)/g, '$1 $2').replace(/(\d)([a-z])/g, '$1 $2'); }  // „gta6“ = „gta 6“
+  var karten = [].slice.call(document.querySelectorAll('.produkt'));
+  var gruppen = [].slice.call(document.querySelectorAll('section.gruppe'));
+  var weg = ['inhalt', 'massreihe', 'tipp'].map(function (i) { return document.getElementById(i); });
+  karten.forEach(function (k) { k._s = ' ' + norm(k.getAttribute('data-suche') || '') + ' '; k._t = ' ' + trenn(k._s.trim()) + ' '; });
+  function passt(k, x) {
+    // Zahl: als Nummer aus den Videos („nr 37“) ODER als normales Wort im Text („Phase 10“, „33 Motive“, „25.000“)
+    if (/^\d+$/.test(x)) return k._s.indexOf(' nr ' + x + ' ') > -1 || k._t.indexOf(' ' + x + ' ') > -1;
+    // Kürzel mit Ziffer („EN1“, „gta6“) nur als ganzes Wort, sonst findet „EN1“ auch „EN10“ (Punkt 97)
+    if (/\d/.test(x)) return k._s.indexOf(' ' + x + ' ') > -1 || k._t.indexOf(' ' + trenn(x) + ' ') > -1;
+    return k._s.indexOf(x) > -1;
+  }
+  function filtern() {
+    var q = norm(feld.value).trim(), w = q ? q.split(/\s+/) : [], n = 0;
+    karten.forEach(function (k) {
+      var ok = w.every(function (x) { return passt(k, x); });
+      k.hidden = !ok;
+      if (ok) n++;
+    });
+    gruppen.forEach(function (g) { g.hidden = !!q && !g.querySelector('.produkt:not([hidden])'); });
+    weg.forEach(function (el) { if (el) el.hidden = !!q; });
+    document.body.classList.toggle('sucht', !!q);
+    leisteZeigen();
+    meld.textContent = !q ? '' : n ? (n === 1 ? "1 résultat" : n + ' ' + "résultats") : "Aucun résultat. Essayez « robot » ou « MetaTrader ».";
+  }
+  feld.addEventListener('input', filtern);
+  feld.addEventListener('keydown', function (e) { if (e.key === 'Escape') { feld.value = ''; filtern(); } });
+  // Während einer Suche: jeder Sprunglink (Übersicht, A–Z, ↑ Übersicht) leert erst die Suche, dann wird gesprungen
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a || !feld.value || a.getAttribute('href') === '#suche') return;
+    feld.value = ''; filtern();
+  }, true);
+  var zs = document.getElementById('zursuche');
+  if (zs) zs.addEventListener('click', function () { setTimeout(function () { feld.focus(); }, 350); });
+})();
+</script>
+<!-- sprachen:fuss -->
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><symbol id="fl-de" viewBox="0 0 5 3" preserveAspectRatio="xMidYMid slice"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#DD0000"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="fl-en" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></symbol><symbol id="fl-es" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="fl-fr" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="fl-it" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol></svg>
+<script>(function(){var d=document.getElementById('sprachwahl');document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[data-sprache]'):null;if(a){try{localStorage.setItem("hexwerk-sprache",a.getAttribute('data-sprache'));}catch(x){}}if(d&&d.open&&!d.contains(e.target))d.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d&&d.open){d.open=false;d.querySelector('summary').focus();}});})();</script>
+<!-- /sprachen:fuss -->
+</body>
+</html>
