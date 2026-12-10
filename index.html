@@ -120,6 +120,10 @@
   }
   @media (min-width: 1000px) { .karten { grid-template-columns: repeat(3, minmax(0, 1fr)); } .az { columns: 3; } }
   @media (min-width: 700px) and (max-width: 999px) { .az { columns: 2; } }
+  /* Sprachumschalter oben rechts (Alex 07.12.): passt er nicht neben den Namen, steht er darüber rechts */
+  .kopfzeile { display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 10px 14px; margin-bottom: 14px; }
+  .kopfzeile header { margin-bottom: 0; flex: 0 0 auto; }
+  .kopfzeile h1 { white-space: nowrap; }
 
 /* Alex 03.12. 15:4x: beide Knöpfe gleich hoch und ganz links */
 .massreihe .massarbeit { display: grid; grid-template-columns: 44px 1fr; grid-template-rows: 1fr auto; column-gap: 14px; row-gap: 0; align-items: start; }
@@ -128,13 +132,47 @@
 .massreihe .massarbeit p { grid-column: 2; grid-row: 1; }
 .massreihe .massarbeit .knopf { grid-column: 1 / -1; grid-row: 2; justify-self: start; align-self: end; }
 </style>
+<!-- sprachen:kopf -->
+<link rel="alternate" hreflang="de" href="https://tef888ai.github.io/">
+<link rel="alternate" hreflang="en" href="https://tef888ai.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://tef888ai.github.io/es/">
+<link rel="alternate" hreflang="fr" href="https://tef888ai.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://tef888ai.github.io/it/">
+<link rel="alternate" hreflang="x-default" href="https://tef888ai.github.io/">
+<style>
+.sprachwahl { position: relative; margin-left: auto; flex: 0 0 auto; z-index: 30; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+.sprachwahl summary { list-style: none; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px 0 10px; box-sizing: border-box;
+  border: 1px solid var(--blau, #3987e5); border-radius: 999px; background: var(--karte, #172536); color: var(--hell, #f2f4f5);
+  font-size: 14px; font-weight: 600; line-height: 1; cursor: pointer; user-select: none; -webkit-user-select: none; white-space: nowrap; }
+.sprachwahl summary::-webkit-details-marker { display: none; }
+.sprachwahl summary::marker { content: ""; }
+.sprachwahl summary:hover { border-color: var(--gruen, #2fd39a); }
+.sprachwahl summary:focus-visible { outline: 2px solid var(--gruen, #2fd39a); outline-offset: 2px; }
+.sprachwahl .flagge { width: 24px; height: 16px; flex: 0 0 24px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .28); }
+.sprachwahl .pfeil { width: 10px; height: 10px; flex: 0 0 10px; transition: transform .15s; }
+.sprachwahl[open] .pfeil { transform: rotate(180deg); }
+.sprachwahl ul { position: absolute; right: 0; top: calc(100% + 6px); min-width: 190px; list-style: none; margin: 0; padding: 6px;
+  background: var(--karte, #172536); border: 1px solid var(--linie, #26384d); border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+.sprachwahl li { margin: 0; padding: 0; }
+.sprachwahl li a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px; border-radius: 8px;
+  color: var(--hell, #f2f4f5); text-decoration: none; font-size: 15px; font-weight: 500; }
+.sprachwahl li a:hover, .sprachwahl li a:focus-visible { background: var(--blau, #3987e5); outline: none; }
+.sprachwahl li a[aria-current] { font-weight: 700; }
+.sprachwahl .haken { margin-left: auto; padding-left: 12px; color: var(--gruen, #2fd39a); font-weight: 800; }
+.sprachwahl li a:hover .haken, .sprachwahl li a:focus-visible .haken { color: #fff; }
+</style>
+<script>(function(){try{var s=localStorage.getItem("hexwerk-sprache"),z={"en":"/en/","es":"/es/","fr":"/fr/","it":"/it/"};if(!s||!z[s])return;var r=document.referrer||'';if(r&&r.indexOf(location.protocol+'//'+location.host+'/')===0)return;location.replace(z[s]+location.search);}catch(e){}})();</script>
+<!-- /sprachen:kopf -->
 </head>
 <body>
 <main>
+<div class="kopfzeile">
 <header id="top">
   <img src="hw_logo.png" alt="HexWerk-Logo" width="56" height="56">
   <div><h1>Hex<span>Werk</span>-Werkstatt</h1></div>
 </header>
+<details class="sprachwahl" id="sprachwahl"><summary aria-label="Sprache wählen: Deutsch" title="Sprache wählen"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-de"/></svg><span>Deutsch</span><svg class="pfeil" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><ul aria-label="Sprachen"><li><a href="/" hreflang="de" lang="de" data-sprache="de" aria-current="page"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-de"/></svg><span>Deutsch</span><span class="haken" aria-hidden="true">✓</span></a></li><li><a href="/en/" hreflang="en" lang="en" data-sprache="en"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-en"/></svg><span>English</span></a></li><li><a href="/es/" hreflang="es" lang="es" data-sprache="es"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-es"/></svg><span>Español</span></a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-sprache="fr"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-fr"/></svg><span>Français</span></a></li><li><a href="/it/" hreflang="it" lang="it" data-sprache="it"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-it"/></svg><span>Italiano</span></a></li></ul></details>
+</div>
 
 <p class="lead">HexWerk macht Programme, Bücher und Vorlagen: zum Beispiel die Finanz-Software HexWerk Finanzen, einen Trading-Bot-Ratgeber, MetaTrader-5-Werkzeuge, Malbücher und Planer zum Ausdrucken. Dazu kommen die Fundstücke aus den Videos und Beiträgen: Geschenke, Spielzeug, Technik, Games wie GTA 6 und Hörbücher.</p>
 
@@ -609,7 +647,7 @@
     <p>E-Mail für Kontakt und Kooperationen: <a href="mailto:hexwerk.shop@proton.me">hexwerk.shop@proton.me</a><br>Kleinunternehmer gemäß § 19 UStG – es wird keine Umsatzsteuer ausgewiesen.</p>
     <h3>Datenschutz</h3>
     <p>Diese Seite setzt keine Cookies und lädt keine fremden Inhalte. Die Suche läuft nur in deinem Browser, deine Eingabe wird nirgends hingeschickt. Sie liegt bei GitHub Pages (GitHub Inc., USA); GitHub verarbeitet beim Aufruf technisch nötige Daten wie deine IP-Adresse. Erst wenn du einen Link antippst, öffnet sich die jeweilige Seite (Amazon mit Audible, Etsy, MQL5, TradingView, YouTube, TikTok, Instagram, Pinterest, OTTO, Anker, ROCKBROS, PERSEN, Higgsfield, ElevenLabs oder Digistore24) – dort gelten deren Datenschutzhinweise. Die Links zu OTTO, Anker, ROCKBROS und PERSEN laufen über den Partnerdienst Awin, der den Aufruf weiterleitet.</p>
-  </footer>
+  <!-- sprachen:ds --><p class="sprachhinweis">Sprachwahl: Wählst du oben rechts eine Sprache, merkt sich dein Browser diese Wahl (im Browser-Speicher, kein Cookie). Sie wird nirgends hingeschickt.</p><!-- /sprachen:ds --></footer>
 </main>
 <div class="leiste" id="leiste" hidden><div class="leiste-innen"><a class="haupt" id="uebersicht" href="#inhalt">☰ Übersicht</a><a href="#a-z">A–Z</a><a id="zursuche" href="#suche">Suchen</a></div></div>
 <script>
@@ -665,5 +703,9 @@
   if (zs) zs.addEventListener('click', function () { setTimeout(function () { feld.focus(); }, 350); });
 })();
 </script>
+<!-- sprachen:fuss -->
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><symbol id="fl-de" viewBox="0 0 5 3" preserveAspectRatio="xMidYMid slice"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#DD0000"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="fl-en" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></symbol><symbol id="fl-es" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="fl-fr" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="fl-it" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol></svg>
+<script>(function(){var d=document.getElementById('sprachwahl');document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[data-sprache]'):null;if(a){try{localStorage.setItem("hexwerk-sprache",a.getAttribute('data-sprache'));}catch(x){}}if(d&&d.open&&!d.contains(e.target))d.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d&&d.open){d.open=false;d.querySelector('summary').focus();}});})();</script>
+<!-- /sprachen:fuss -->
 </body>
 </html>
