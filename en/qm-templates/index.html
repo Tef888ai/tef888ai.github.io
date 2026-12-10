@@ -6,8 +6,6 @@
 <title>QM Templates – Worksheets for Quality and Process Improvement | HexWerk</title>
 <meta name="description" content="Eleven templates from FMEA to control chart as a ready-made spreadsheet file: fill in the yellow cells, numbers and charts appear by themselves. 12.99 € one-off.">
 <link rel="canonical" href="https://tef888ai.github.io/en/qm-templates/">
-<link rel="alternate" hreflang="en" href="https://tef888ai.github.io/en/qm-templates/">
-<link rel="alternate" hreflang="de" href="https://tef888ai.github.io/qm-vorlagen/">
 <link rel="icon" href="../../hw_logo.png">
 <meta property="og:title" content="QM Templates – Worksheets for Quality and Process Improvement | HexWerk">
 <meta property="og:description" content="Eleven templates from FMEA to control chart as a ready-made spreadsheet file: fill in the yellow cells, numbers and charts appear by themselves. 12.99 € one-off.">
@@ -90,12 +88,40 @@
     .unten2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 28px; }
   }
 </style>
+<!-- sprachen:kopf -->
+<link rel="alternate" hreflang="de" href="https://tef888ai.github.io/qm-vorlagen/">
+<link rel="alternate" hreflang="en" href="https://tef888ai.github.io/en/qm-templates/">
+<link rel="alternate" hreflang="x-default" href="https://tef888ai.github.io/qm-vorlagen/">
+<style>
+.sprachwahl { position: relative; margin-left: auto; flex: 0 0 auto; z-index: 30; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+.sprachwahl summary { list-style: none; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px 0 10px; box-sizing: border-box;
+  border: 1px solid var(--blau, #3987e5); border-radius: 999px; background: var(--karte, #172536); color: var(--hell, #f2f4f5);
+  font-size: 14px; font-weight: 600; line-height: 1; cursor: pointer; user-select: none; -webkit-user-select: none; white-space: nowrap; }
+.sprachwahl summary::-webkit-details-marker { display: none; }
+.sprachwahl summary::marker { content: ""; }
+.sprachwahl summary:hover { border-color: var(--gruen, #2fd39a); }
+.sprachwahl summary:focus-visible { outline: 2px solid var(--gruen, #2fd39a); outline-offset: 2px; }
+.sprachwahl .flagge { width: 24px; height: 16px; flex: 0 0 24px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .28); }
+.sprachwahl .pfeil { width: 10px; height: 10px; flex: 0 0 10px; transition: transform .15s; }
+.sprachwahl[open] .pfeil { transform: rotate(180deg); }
+.sprachwahl ul { position: absolute; right: 0; top: calc(100% + 6px); min-width: 190px; list-style: none; margin: 0; padding: 6px;
+  background: var(--karte, #172536); border: 1px solid var(--linie, #26384d); border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+.sprachwahl li { margin: 0; padding: 0; }
+.sprachwahl li a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px; border-radius: 8px;
+  color: var(--hell, #f2f4f5); text-decoration: none; font-size: 15px; font-weight: 500; }
+.sprachwahl li a:hover, .sprachwahl li a:focus-visible { background: var(--blau, #3987e5); outline: none; }
+.sprachwahl li a[aria-current] { font-weight: 700; }
+.sprachwahl .haken { margin-left: auto; padding-left: 12px; color: var(--gruen, #2fd39a); font-weight: 800; }
+.sprachwahl li a:hover .haken, .sprachwahl li a:focus-visible .haken { color: #fff; }
+</style>
+<script>(function(){try{var s=localStorage.getItem("hexwerk-sprache"),z={"de":"/qm-vorlagen/"};if(!s||!z[s])return;var r=document.referrer||'';if(r&&r.indexOf(location.protocol+'//'+location.host+'/')===0)return;location.replace(z[s]+location.search);}catch(e){}})();</script>
+<!-- /sprachen:kopf -->
 </head>
 <body>
 <main>
   <div class="kopf">
     <a class="marke" href="../../"><img src="../../hw_logo.png" alt="" width="40" height="40">HexWerk</a>
-    <a class="sprache" href="../../qm-vorlagen/" hreflang="de" lang="de">Deutsch</a>
+    <details class="sprachwahl" id="sprachwahl"><summary aria-label="Choose language: English" title="Choose language"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-en"/></svg><span>English</span><svg class="pfeil" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><ul aria-label="Languages"><li><a href="/qm-vorlagen/" hreflang="de" lang="de" data-sprache="de"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-de"/></svg><span>Deutsch</span></a></li><li><a href="/en/qm-templates/" hreflang="en" lang="en" data-sprache="en" aria-current="page"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-en"/></svg><span>English</span><span class="haken" aria-hidden="true">✓</span></a></li><li><a href="/es/" hreflang="es" lang="es" data-sprache="es"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-es"/></svg><span>Español</span></a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-sprache="fr"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-fr"/></svg><span>Français</span></a></li><li><a href="/it/" hreflang="it" lang="it" data-sprache="it"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-it"/></svg><span>Italiano</span></a></li></ul></details>
   </div>
 
   <div class="oben">
@@ -194,7 +220,7 @@
     <p>E-mail for contact and cooperation: <a href="mailto:hexwerk.shop@proton.me">hexwerk.shop@proton.me</a><br>Small business under Section 19 of the German VAT Act (UStG) – no VAT is shown.</p>
     <h3 id="datenschutz">Privacy</h3>
     <p>It is hosted on GitHub Pages (GitHub Inc., USA); when you open it, GitHub processes technically necessary data such as your IP address. The explainer video is only loaded when you tap “Play video”; YouTube&#x27;s (Google&#x27;s) privacy policy then applies. The Digistore24 badge at the bottom of the page is loaded from Digistore24, which receives technically necessary data such as your IP address. The page also loads a script from Digistore24. Until you close your browser, it stores (in a cookie and in browser storage) which recommendation link you came from, so that a purchase is credited to the recommending partner. This does not change the price. The “Buy now” button opens the Digistore24 order page; their privacy policy applies there.</p>
-  </footer>
+  <!-- sprachen:ds --><p class="sprachhinweis">Language choice: if you pick a language at the top right, your browser remembers it (in browser storage, not a cookie). It is not sent anywhere.</p><!-- /sprachen:ds --></footer>
 </main>
 <script src="https://www.digistore24-scripts.com/service/digistore.js"></script>
 <script type="text/javascript">
@@ -218,5 +244,9 @@ digistorePromocode( { "product_id": 781802, "adjust_domain": true } );
 })();
 </script>
 
+<!-- sprachen:fuss -->
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><symbol id="fl-de" viewBox="0 0 5 3" preserveAspectRatio="xMidYMid slice"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#DD0000"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="fl-en" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></symbol><symbol id="fl-es" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="fl-fr" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="fl-it" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol></svg>
+<script>(function(){var d=document.getElementById('sprachwahl');document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[data-sprache]'):null;if(a){try{localStorage.setItem("hexwerk-sprache",a.getAttribute('data-sprache'));}catch(x){}}if(d&&d.open&&!d.contains(e.target))d.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d&&d.open){d.open=false;d.querySelector('summary').focus();}});})();</script>
+<!-- /sprachen:fuss -->
 </body>
 </html>
