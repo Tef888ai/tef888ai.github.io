@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stammbaum drucken lassen: Poster und Familienbuch | HexWerk</title>
+<meta name="description" content="So laden Sie die Druckdatei aus HexWerk Stammbaum bei einer Druckerei hoch: Schritt für Schritt für Poster und Familienbuch, mit Bildern.">
+<link rel="canonical" href="https://tef888ai.github.io/drucken/">
+<link rel="icon" href="/hw_logo.png">
+<meta property="og:title" content="Stammbaum drucken lassen: Poster und Familienbuch">
+<meta property="og:description" content="Die Druckdatei aus HexWerk Stammbaum bei einer Druckerei hochladen, Schritt für Schritt.">
+<meta property="og:image" content="https://tef888ai.github.io/hw_logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<style>
+  /* Farben und Karten wie auf der HexWerk-Startseite */
+  :root { --navy: #0b141e; --karte: #172536; --linie: #26384d; --hell: #f2f4f5; --grau: #a9bacb; --blau: #3987e5; --gruen: #2fd39a; --rot: #ff4d4d; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--navy); color: var(--hell); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.55; padding: 24px 16px 48px; }
+  main { max-width: 1040px; margin: 0 auto; }
+  a { color: var(--gruen); }
+  .marke { display: inline-flex; align-items: center; gap: 14px; margin-bottom: 26px; color: var(--hell); text-decoration: none; }
+  .marke img { width: 56px; height: 56px; border-radius: 14px; }
+  .marke b { font-size: 22px; letter-spacing: -.4px; }
+  .marke span, h1 span { background: linear-gradient(90deg, var(--blau), var(--gruen)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  h1 { font-size: clamp(30px, 5.2vw, 44px); line-height: 1.15; letter-spacing: -.8px; margin-bottom: 14px; }
+  .lead { font-size: 19px; max-width: 780px; margin-bottom: 26px; }
+  .wahl { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-bottom: 18px; }
+  .wahl a { display: flex; align-items: center; gap: 18px; background: var(--karte); border: 2px solid var(--blau); border-radius: 16px; padding: 18px 20px; color: var(--hell); text-decoration: none; }
+  .wahl a:hover, .wahl a:focus-visible { border-color: var(--gruen); outline: none; }
+  .wahl svg { flex: 0 0 64px; width: 64px; height: 64px; }
+  .wahl b { display: block; font-size: 21px; line-height: 1.25; }
+  .wahl small { display: block; font-size: 16px; color: var(--grau); margin-top: 3px; }
+  h2 { font-size: 29px; line-height: 1.2; letter-spacing: -.4px; margin: 52px 0 8px; scroll-margin-top: 16px; }
+  h2 + p { color: var(--grau); margin-bottom: 20px; max-width: 780px; }
+  ol.schritte { list-style: none; counter-reset: s; display: grid; gap: 14px; }
+  ol.schritte > li { counter-increment: s; position: relative; background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; padding: 20px 22px 20px 82px; }
+  ol.schritte > li::before { content: counter(s); position: absolute; left: 20px; top: 18px; width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--blau), var(--gruen)); color: var(--navy); font-weight: 800; font-size: 21px; display: flex; align-items: center; justify-content: center; }
+  h3 { font-size: 20px; line-height: 1.3; margin-bottom: 5px; }
+  li p + p { margin-top: 9px; }
+  .woerter { margin: 10px 0 0 20px; display: grid; gap: 6px; } .woerter b { color: var(--gruen); }
+  .wo { display: inline-block; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 2px 11px; margin-bottom: 8px; border: 1px solid var(--blau); color: #a9cdf7; }
+  .wo.dr { border-color: var(--gruen); color: var(--gruen); }
+  .bild { display: block; width: 100%; height: auto; border-radius: 10px; margin-top: 16px; background: #fff; border: 1px solid var(--linie); }
+  .bild.schmal { max-width: 620px; border: 0; border-radius: 3.6% / 4.7%; }
+  .bild.fenster { max-width: 620px; border: 0; border-radius: 0; background: none; }
+  .zeichnung { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; margin-top: 18px; }
+  .zeich { display: block; flex: 0 1 290px; width: 100%; max-width: 290px; height: auto; }
+  .breit .zeich { flex-basis: 480px; max-width: 480px; }
+  .legende { list-style: none; display: grid; gap: 14px; flex: 1 1 240px; }
+  .legende li { display: flex; gap: 12px; align-items: flex-start; color: var(--grau); line-height: 1.4; }
+  .legende i { flex: 0 0 26px; height: 20px; margin-top: 3px; border: 4px solid; border-radius: 4px; }
+  .legende b { display: block; color: var(--hell); }
+  .tipp { background: rgba(47, 211, 154, .09); border: 1px solid rgba(47, 211, 154, .45); border-radius: 14px; padding: 16px 20px; margin-top: 16px; }
+  .tipp b:first-child { color: var(--gruen); }
+  .gitter { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-top: 18px; }
+  .karte { background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; padding: 20px 22px; }
+  .karte p { color: var(--grau); }
+  .karte p b { color: var(--hell); }
+  .druckereien a.knopf { display: inline-block; background: var(--gruen); color: var(--navy); font-weight: 800; border-radius: 999px; padding: 11px 22px; text-decoration: none; margin-top: 14px; }
+  .werb { font-size: 13px; color: var(--grau); margin-top: 12px; }
+  footer { margin-top: 56px; border-top: 1px solid var(--linie); padding-top: 20px; font-size: 14px; color: var(--grau); }
+  footer h3 { color: var(--hell); font-size: 15px; margin-bottom: 6px; }
+  footer p { margin-bottom: 12px; max-width: 780px; }
+  footer a { color: var(--grau); }
+  @media (min-width: 760px) { .wahl { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gitter { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { ol.schritte > li { padding: 72px 18px 18px; } ol.schritte > li::before { left: 18px; } .wo { position: absolute; right: 18px; top: 26px; margin: 0; } h2 { font-size: 25px; margin-top: 42px; } }
+</style>
+</head>
+<body>
+<main>
+<a class="marke" href="/"><img src="/hw_logo.png" alt="HexWerk-Logo" width="56" height="56"><b>Hex<span>Werk</span></b></a>
+
+<h1>Ihren Stammbaum <span>drucken lassen</span></h1>
+<p class="lead">HexWerk Stammbaum speichert Ihnen eigene Dateien für die Druckerei. Diese laden Sie bei einer Druckerei Ihrer Wahl hoch und bekommen Ihr Poster oder Ihr Familienbuch nach Hause geliefert. So geht es, Schritt für Schritt.</p>
+
+<nav class="wahl" aria-label="Was möchten Sie drucken lassen?">
+  <a href="#poster"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="9" y="4" width="46" height="56" rx="3" fill="#0b141e" stroke="#2fd39a" stroke-width="3"/><g fill="#3987e5"><rect x="25" y="11" width="14" height="8" rx="2"/><rect x="16" y="28" width="14" height="8" rx="2"/><rect x="34" y="28" width="14" height="8" rx="2"/></g><g fill="#2fd39a"><rect x="13" y="45" width="10" height="8" rx="2"/><rect x="27" y="45" width="10" height="8" rx="2"/><rect x="41" y="45" width="10" height="8" rx="2"/></g><path d="M32 19v4M23 28v-5h18v5M23 36v4M41 36v4M18 45v-5h28v5M32 40v5" fill="none" stroke="#a9bacb" stroke-width="1.6"/></svg><span><b>Poster</b><small>ein großer Stammbaum für die Wand</small></span></a>
+  <a href="#buch"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 8h36a4 4 0 0 1 4 4v40H16a4 4 0 0 0-4 4z" fill="#0b141e" stroke="#2fd39a" stroke-width="3" stroke-linejoin="round"/><path d="M12 56a4 4 0 0 0 4 4h36v-8" fill="none" stroke="#2fd39a" stroke-width="3" stroke-linejoin="round"/><rect x="22" y="17" width="20" height="14" rx="2" fill="#3987e5"/><path d="M22 38h20M25 44h14" stroke="#a9bacb" stroke-width="2.4" stroke-linecap="round"/></svg><span><b>Familienbuch</b><small>mit festem Einband oder weichem Umschlag</small></span></a>
+</nav>
+
+<!-- ================= POSTER ================= -->
+<h2 id="poster">Poster drucken lassen</h2>
+<p>Für das Poster gibt es genau eine Datei.</p>
+<ol class="schritte">
+  <li><span class="wo">im Programm</span>
+    <h3>„Datei für die Druckerei speichern“ anklicken</h3>
+    <p>Öffnen Sie „Tafel &amp; Poster“ und stellen Sie Ihren Stammbaum so ein, wie er gedruckt werden soll. Klicken Sie dann oben auf den Knopf.</p>
+    <picture><source media="(max-width: 560px)" srcset="bilder/poster_knopf_handy.png"><img class="bild" src="bilder/poster_knopf.png" alt="HexWerk Stammbaum, Seite Tafel und Poster: Der Knopf „Datei für die Druckerei speichern“ ist rot umrandet" width="1720" height="600" loading="lazy"></picture>
+  </li>
+  <li><span class="wo">im Programm</span>
+    <h3>Größe wählen und speichern</h3>
+    <p>Wählen Sie die Größe des Posters. Darunter steht, wie gut sich die Schrift lesen lässt. Beim Rand zum Abschneiden passen meistens 3 mm. Klicken Sie dann auf „Datei speichern“ und merken Sie sich, wo die Datei liegt.</p>
+    <img class="bild fenster" src="bilder/poster_fenster.png" alt="Fenster „Poster für die Druckerei“ mit Größe, Rand zum Abschneiden und dem Knopf „Datei speichern“" width="930" height="774" loading="lazy">
+  </li>
+  <li><span class="wo dr">bei der Druckerei</span>
+    <h3>Ein Poster in derselben Größe aussuchen</h3>
+    <p>Wählen Sie dort dieselbe Größe (zum Beispiel DIN A2) und dieselbe Richtung, hoch oder quer. Dazu einseitig und farbig bedruckt.</p>
+    <p>Beim Papier haben Sie freie Wahl. Mattes Papier spiegelt weniger als glänzendes.</p>
+  </li>
+  <li><span class="wo dr">bei der Druckerei</span>
+    <h3>Die Datei hochladen</h3>
+    <p>Laden Sie die gespeicherte PDF-Datei so hoch, wie sie ist. Fragt die Druckerei nach dem „Beschnitt“: Das ist der Rand zum Abschneiden, er ist in der Datei schon enthalten.</p>
+    <div class="zeichnung">
+      <svg class="zeich" viewBox="10 6 270 210" role="img" aria-label="Zeichnung: Außen liegt der Rand, der abgeschnitten wird, innen das fertige Poster">
+        <rect x="20" y="16" width="250" height="190" fill="#f3e6c8" stroke="#ff4d4d" stroke-width="4" stroke-dasharray="10 7"/>
+        <rect x="42" y="38" width="206" height="146" fill="#f8efd9" stroke="#2fd39a" stroke-width="5"/>
+        <g fill="#fffdf6" stroke="#8a6a3d" stroke-width="2"><rect x="122" y="56" width="46" height="24" rx="4"/><rect x="82" y="98" width="46" height="24" rx="4"/><rect x="162" y="98" width="46" height="24" rx="4"/><rect x="58" y="142" width="46" height="24" rx="4"/><rect x="122" y="142" width="46" height="24" rx="4"/><rect x="186" y="142" width="46" height="24" rx="4"/></g>
+        <path d="M145 80v9M105 98v-9h80v9M105 122v10M185 122v10M81 142v-10h128v10M145 132v10" fill="none" stroke="#8a6a3d" stroke-width="2"/>
+      </svg>
+      <ul class="legende">
+        <li><i style="border-color:var(--rot);border-style:dashed"></i><span><b>Rand zum Abschneiden</b>Den schneidet die Druckerei weg.</span></li>
+        <li><i style="border-color:var(--gruen)"></i><span><b>Ihr fertiges Poster</b>Namen und Rahmen bleiben ganz.</span></li>
+      </ul>
+    </div>
+  </li>
+  <li><span class="wo dr">bei der Druckerei</span>
+    <h3>Vorschau ansehen und bestellen</h3>
+    <p>Zeigt die Druckerei eine Vorschau, dann prüfen Sie: Ist der Stammbaum ganz zu sehen? Stimmt die Richtung? Dann können Sie bestellen.</p>
+  </li>
+</ol>
+<div class="tipp"><b>Lieber zum Copyshop um die Ecke?</b> Klicken Sie im Programm auf „Größe aussuchen“ und wählen Sie eine Größe unter „Aus einem Stück“. Klicken Sie dann auf „Als PDF speichern“ und nehmen Sie die Datei auf einem USB-Stick mit.</div>
+
+<!-- ================= BUCH ================= -->
+<h2 id="buch">Familienbuch drucken lassen</h2>
+<p>Für das Buch gibt es zwei Dateien: eine für die Seiten innen und eine für den Umschlag.</p>
+<ol class="schritte">
+  <li><span class="wo">im Programm</span>
+    <h3>Das Buch einmal ganz durchblättern</h3>
+    <p>Öffnen Sie „Familienbuch“. Stimmen Titel, Namen und Fotos? Soll es A4 oder A5 werden? Jetzt lässt sich noch alles ändern.</p>
+  </li>
+  <li><span class="wo">im Programm</span>
+    <h3>„Dateien für die Druckerei speichern“ anklicken</h3>
+    <picture><source media="(max-width: 560px)" srcset="bilder/buch_knopf_handy.png"><img class="bild" src="bilder/buch_knopf.png" alt="HexWerk Stammbaum, Seite Familienbuch: Der Knopf „Dateien für die Druckerei speichern“ ist rot umrandet" width="1720" height="578" loading="lazy"></picture>
+  </li>
+  <li><span class="wo">im Programm</span>
+    <h3>Einband und Papier wählen</h3>
+    <p>Wählen Sie im Fenster festen Einband oder weichen Umschlag und das Papier. Eingestellt sind übliche Maße. Fehlen Seiten, füllt das Programm sie auf. Sie sind Platz für eigene Fotos und Erinnerungen.</p>
+    <p>Notieren Sie sich die Zahl neben „Fertiges Buch“ und lassen Sie das Fenster offen. Sie brauchen beides gleich noch einmal.</p>
+    <img class="bild fenster" src="bilder/buch_fenster.png" alt="Fenster „Familienbuch für die Druckerei“ mit Maßen, Einband, Papier, Breite des Buchrückens und der fertigen Seitenzahl" width="1110" height="1125" loading="lazy">
+  </li>
+  <li><span class="wo dr">bei der Druckerei</span>
+    <h3>Ein Buch mit denselben Angaben zusammenstellen</h3>
+    <p>Wählen Sie dort dieselbe Größe (A4 oder A5, Hochformat), dieselbe Seitenzahl und innen farbig. Einband und Papier heißen bei Druckereien oft anders als im Programm:</p>
+    <ul class="woerter">
+      <li><b>Fester Einband</b> heißt dort meist „Hardcover“.</li>
+      <li><b>Weicher Umschlag</b> heißt „Softcover“ oder „Klebebindung“.</li>
+      <li><b>Papier 115 g oder 135 g</b> heißt „Bilderdruck matt“. Die Zahl ist das Gewicht: Mehr Gramm heißt dicker.</li>
+    </ul>
+  </li>
+  <li><span class="wo">beides vergleichen</span>
+    <h3>Die Maße der Druckerei prüfen</h3>
+    <p>Jede Druckerei nennt für den Umschlag eigene Maße, meist unter „Druckdaten“. Am wichtigsten ist die Breite des Buchrückens. Das ist der schmale Streifen, den man im Regal sieht. Das Programm rechnet sie vor.</p>
+    <p>Nennt die Druckerei eine andere Breite, dann tragen Sie sie im Feld „Breite des Buchrückens“ ein. Weichen auch andere Zahlen ab, wählen Sie „Maße meiner Druckerei eintragen“. Im selben Fenster steht, wie groß die beiden Dateien werden. Vergleichen Sie das mit den Angaben der Druckerei.</p>
+    <p>Schauen Sie danach noch einmal auf „Fertiges Buch“. Hat sich die Seitenzahl geändert, ändern Sie sie auch bei der Druckerei.</p>
+    <img class="bild fenster" src="bilder/buch_fenster_eigene.png" alt="Dasselbe Fenster mit „Maße meiner Druckerei eintragen“ und den Feldern für die eigenen Zahlen" width="1110" height="1407" loading="lazy">
+    <div class="zeichnung breit">
+      <svg class="zeich" viewBox="14 6 612 202" role="img" aria-label="Zeichnung des Umschlags: links die Rückseite, in der Mitte der Buchrücken, rechts die Vorderseite">
+        <rect x="24" y="14" width="592" height="184" fill="none" stroke="#ff4d4d" stroke-width="4" stroke-dasharray="10 7"/>
+        <rect x="42" y="30" width="250" height="152" fill="#f3e6c8" stroke="#8a6a3d" stroke-width="2"/><rect x="348" y="30" width="250" height="152" fill="#f3e6c8" stroke="#8a6a3d" stroke-width="2"/><rect x="294" y="30" width="52" height="152" fill="#2fd39a" stroke="#17805c" stroke-width="3"/>
+        <text x="167" y="118" fill="#5b4322" font-size="38" font-weight="700" text-anchor="middle">Rückseite</text><text x="473" y="118" fill="#5b4322" font-size="38" font-weight="700" text-anchor="middle">Vorderseite</text>
+        <text fill="#0b141e" font-size="32" font-weight="800" text-anchor="middle" transform="translate(331 106) rotate(-90)">Rücken</text>
+      </svg>
+      <ul class="legende">
+        <li><i style="border-color:var(--gruen);background:var(--gruen)"></i><span><b>Buchrücken</b>Auf seine Breite kommt es an.</span></li>
+        <li><i style="border-color:var(--rot);border-style:dashed"></i><span><b>Äußerer Rand</b>Wird abgeschnitten oder umgeklappt. Er ist in der Datei schon enthalten.</span></li>
+      </ul>
+    </div>
+  </li>
+  <li><span class="wo">im Programm</span>
+    <h3>„Zwei Dateien speichern“ anklicken</h3>
+    <p>Windows fragt einmal, wohin gespeichert werden soll. Danach zeigt das Programm beide Dateien an: „Innenteil“ sind die Seiten, „Umschlag“ ist der Umschlag.</p>
+  </li>
+  <li><span class="wo dr">bei der Druckerei</span>
+    <h3>Beide Dateien hochladen</h3>
+    <p>„Innenteil“ gehört zum Inhalt, „Umschlag“ zum Umschlag oder Einband. Sehen Sie sich die Vorschau an, bevor Sie bestellen.</p>
+    <p>Beim weichen Umschlag hat die Datei „Umschlag“ eine leere zweite Seite. Das ist die Innenseite, sie bleibt weiß. Möchte die Druckerei nur eine Seite, öffnen Sie das Fenster im Programm noch einmal und wählen Sie „Maße meiner Druckerei eintragen“. Schalten Sie dort „Innenseite des Umschlags als leere zweite Seite mitgeben“ aus und speichern Sie beide Dateien neu.</p>
+  </li>
+</ol>
+<div class="tipp"><b>Erst eins, dann mehr:</b> Bestellen Sie zuerst ein einzelnes Buch. Gefällt es Ihnen, bestellen Sie die übrigen zum Verschenken nach.</div>
+<div class="tipp"><b>Unsicher bei den Maßen?</b> Fragen Sie vor dem Bestellen bei der Druckerei nach, ob Ihre beiden Dateien passen.</div>
+
+<!-- ================= FRAGEN ================= -->
+<h2 id="fragen">Häufige Fragen</h2>
+<div class="gitter" style="margin-top:14px">
+  <div class="karte"><h3>Welche Druckerei kann ich nehmen?</h3><p>Für das Poster jede, bei der Sie eine eigene PDF-Datei hochladen können. Beim Buch passt es bei vielen, aber nicht bei jeder. Vergleichen Sie vor dem Bestellen die Größe der Umschlag-Datei mit den Angaben der Druckerei. Stimmt sie trotz Ihrer eingetragenen Maße nicht, fragen Sie dort nach oder nehmen Sie eine andere.</p></div>
+  <div class="karte"><h3>Die Druckerei meldet „RGB“ oder „Farbraum“</h3><p>Das ist bei Dateien aus dem Programm normal. Die meisten Druckereien stellen die Farben selbst auf ihren Druck um. Lehnt Ihre Druckerei die Datei deshalb ab, fragen Sie dort nach. Kleine Abweichungen zum Bildschirm sind möglich.</p></div>
+  <div class="karte"><h3>Die Druckerei sagt, die Größe passt nicht</h3><p>Vergleichen Sie Größe und Richtung. Verlangt die Druckerei einen anderen Rand, dann speichern Sie die Posterdatei mit 2 oder 5 mm noch einmal.</p></div>
+  <div class="karte"><h3>Sollen Daten von Lebenden mit hinein?</h3><p>Das entscheiden Sie. Der Schalter „Bei lebenden Personen nur den Namen zeigen“ lässt Geburtstage, Orte und Fotos der Lebenden weg.</p></div>
+  <div class="karte"><h3>Was kostet der Druck?</h3><p>Den Preis nennt die Druckerei bei der Bestellung. Druck und Versand sind in HexWerk Stammbaum nicht enthalten.</p></div>
+  <div class="karte"><h3>Geht es auch zu Hause?</h3><p>Ja. Wählen Sie unter „Größe aussuchen“ ein Poster aus mehreren A4-Blättern und kleben Sie es zusammen. Das Buch drucken Sie über „Drucken …“.</p></div>
+</div>
+
+<footer id="impressum">
+  <p>Fragen zum Programm? Schreiben Sie an HexWerk, am besten über den Shop, in dem Sie gekauft haben.</p>
+  <h3>Impressum</h3>
+  <p>HexWerk<br>Inhaber: Alexander Henzel<br>c/o Autorenglück #55815<br>Albert-Einstein-Str. 47<br>02977 Hoyerswerda<br>Deutschland</p>
+  <p>E-Mail: <a href="mailto:hexwerk.shop@proton.me">hexwerk.shop@proton.me</a><br>Kleinunternehmer gemäß § 19 UStG – es wird keine Umsatzsteuer ausgewiesen.</p>
+  <h3>Datenschutz</h3>
+  <p>Diese Seite setzt keine Cookies und lädt keine fremden Inhalte. Sie liegt bei GitHub Pages (GitHub Inc., USA). GitHub verarbeitet beim Aufruf technisch nötige Daten wie Ihre IP-Adresse. Ihre Druckdateien laden Sie direkt bei der Druckerei hoch, HexWerk bekommt sie nicht.</p>
+</footer>
+</main>
+</body>
+</html>
