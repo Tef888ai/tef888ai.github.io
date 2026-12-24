@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>So geht’s: HexWerk Stammbaum Schritt für Schritt | HexWerk</title>
+<meta name="description" content="Anleitung zu HexWerk Stammbaum mit Bildern: einrichten, Verwandte eintragen, Fotos und Geschichten festhalten, Poster und Familienbuch drucken, sichern.">
+<link rel="canonical" href="https://tef888ai.github.io/anleitung/stammbaum/">
+<link rel="icon" href="/hw_logo.png">
+<meta property="og:title" content="So geht’s: HexWerk Stammbaum Schritt für Schritt">
+<meta property="og:description" content="Einrichten, Verwandte eintragen, Poster und Familienbuch drucken: die Anleitung mit Bildern.">
+<meta property="og:image" content="https://tef888ai.github.io/hw_logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<!-- Gebaut von Skripte\anleitung_bauen.py. Aussehen kommt aus /drucken/. -->
+<style>
+  /* Farben und Karten wie auf der HexWerk-Startseite */
+  :root { --navy: #0b141e; --karte: #172536; --linie: #26384d; --hell: #f2f4f5; --grau: #a9bacb; --blau: #3987e5; --gruen: #2fd39a; --rot: #ff4d4d; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--navy); color: var(--hell); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.55; padding: 24px 16px 48px; }
+  main { max-width: 1040px; margin: 0 auto; }
+  a { color: var(--gruen); }
+  .marke { display: inline-flex; align-items: center; gap: 14px; margin-bottom: 26px; color: var(--hell); text-decoration: none; }
+  .marke img { width: 56px; height: 56px; border-radius: 14px; }
+  .marke b { font-size: 22px; letter-spacing: -.4px; }
+  .marke span, h1 span { background: linear-gradient(90deg, var(--blau), var(--gruen)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  h1 { font-size: clamp(30px, 5.2vw, 44px); line-height: 1.15; letter-spacing: -.8px; margin-bottom: 14px; }
+  .lead { font-size: 19px; max-width: 780px; margin-bottom: 26px; }
+  .wahl { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-bottom: 18px; }
+  .wahl a { display: flex; align-items: center; gap: 18px; background: var(--karte); border: 2px solid var(--blau); border-radius: 16px; padding: 18px 20px; color: var(--hell); text-decoration: none; }
+  .wahl a:hover, .wahl a:focus-visible { border-color: var(--gruen); outline: none; }
+  .wahl svg { flex: 0 0 64px; width: 64px; height: 64px; }
+  .wahl b { display: block; font-size: 21px; line-height: 1.25; }
+  .wahl small { display: block; font-size: 16px; color: var(--grau); margin-top: 3px; }
+  h2 { font-size: 29px; line-height: 1.2; letter-spacing: -.4px; margin: 52px 0 8px; scroll-margin-top: 16px; }
+  h2 + p { color: var(--grau); margin-bottom: 20px; max-width: 780px; }
+  ol.schritte { list-style: none; counter-reset: s; display: grid; gap: 14px; }
+  ol.schritte > li { counter-increment: s; position: relative; background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; padding: 20px 22px 20px 82px; }
+  ol.schritte > li::before { content: counter(s); position: absolute; left: 20px; top: 18px; width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--blau), var(--gruen)); color: var(--navy); font-weight: 800; font-size: 21px; display: flex; align-items: center; justify-content: center; }
+  h3 { font-size: 20px; line-height: 1.3; margin-bottom: 5px; }
+  li p + p { margin-top: 9px; }
+  .woerter { margin: 10px 0 0 20px; display: grid; gap: 6px; } .woerter b { color: var(--gruen); }
+  .wo { display: inline-block; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 2px 11px; margin-bottom: 8px; border: 1px solid var(--blau); color: #a9cdf7; }
+  .wo.dr { border-color: var(--gruen); color: var(--gruen); }
+  .bild { display: block; width: 100%; height: auto; border-radius: 10px; margin-top: 16px; background: #fff; border: 1px solid var(--linie); }
+  .bild.schmal { max-width: 620px; border: 0; border-radius: 3.6% / 4.7%; }
+  .bild.fenster { max-width: 620px; border: 0; border-radius: 0; background: none; }
+  .zeichnung { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; margin-top: 18px; }
+  .zeich { display: block; flex: 0 1 290px; width: 100%; max-width: 290px; height: auto; }
+  .breit .zeich { flex-basis: 480px; max-width: 480px; }
+  .legende { list-style: none; display: grid; gap: 14px; flex: 1 1 240px; }
+  .legende li { display: flex; gap: 12px; align-items: flex-start; color: var(--grau); line-height: 1.4; }
+  .legende i { flex: 0 0 26px; height: 20px; margin-top: 3px; border: 4px solid; border-radius: 4px; }
+  .legende b { display: block; color: var(--hell); }
+  .tipp { background: rgba(47, 211, 154, .09); border: 1px solid rgba(47, 211, 154, .45); border-radius: 14px; padding: 16px 20px; margin-top: 16px; }
+  .tipp b:first-child { color: var(--gruen); }
+  .gitter { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-top: 18px; }
+  .karte { background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; padding: 20px 22px; }
+  .karte p { color: var(--grau); }
+  .karte p b { color: var(--hell); }
+  .druckereien a.knopf { display: inline-block; background: var(--gruen); color: var(--navy); font-weight: 800; border-radius: 999px; padding: 11px 22px; text-decoration: none; margin-top: 14px; }
+  .werb { font-size: 13px; color: var(--grau); margin-top: 12px; }
+  footer { margin-top: 56px; border-top: 1px solid var(--linie); padding-top: 20px; font-size: 14px; color: var(--grau); }
+  footer h3 { color: var(--hell); font-size: 15px; margin-bottom: 6px; }
+  footer p { margin-bottom: 12px; max-width: 780px; }
+  footer a { color: var(--grau); }
+  @media (min-width: 760px) { .wahl { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gitter { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { ol.schritte > li { padding: 72px 18px 18px; } ol.schritte > li::before { left: 18px; } .wo { position: absolute; right: 18px; top: 26px; margin: 0; } h2 { font-size: 25px; margin-top: 42px; } }
+  .springen { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 10px; }
+  .springen a { background: var(--karte); border: 1px solid var(--blau); border-radius: 999px; padding: 8px 15px; color: var(--hell); font-size: 16px; text-decoration: none; }
+  .springen a:hover, .springen a:focus-visible { border-color: var(--gruen); outline: none; }
+  ol.schritte > li { scroll-margin-top: 16px; } ol.schritte .bild + p { margin-top: 16px; } .bild.klein { max-width: 380px; border: 0; border-radius: 14px; }
+  .film { display: block; position: relative; border: 2px solid var(--blau); border-radius: 16px; overflow: hidden; color: var(--hell); text-decoration: none; } .film img { display: block; width: 100%; height: auto; }
+  .film span { position: absolute; left: 0; right: 0; bottom: 0; background: rgba(11, 20, 30, .88); padding: 13px 20px; font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+<a class="marke" href="/"><img src="/hw_logo.png" alt="HexWerk-Logo" width="56" height="56"><b>Hex<span>Werk</span></b></a>
+
+<h1>So geht’s: <span>HexWerk Stammbaum</span></h1>
+<p class="lead">Vom ersten Namen bis zum fertigen Poster: Hier sehen Sie jeden Schritt mit Bild. Die Familie Mustermann in den Bildern ist erfunden.</p>
+<div class="tipp" id="video-hinweis" style="margin:0 0 22px"><b>Das Erklärvideo kommt in Kürze.</b> Bis dahin zeigt diese Seite jeden Schritt mit Bild.</div>
+<nav class="springen" aria-label="Zu einem Schritt springen">
+  <a href="#anfangen">Anfangen</a><a href="#verwandte">Verwandte</a><a href="#angaben">Fotos und Geschichten</a><a href="#ansehen">Ansehen</a><a href="#luecken">Lücken finden</a><a href="#poster">Poster</a><a href="#buch">Familienbuch</a><a href="#sichern">Sichern</a><a href="#fragen">Fragen</a>
+</nav>
+
+<!-- ================= PLATZ FÜR DAS ERKLÄRVIDEO =================
+     Oben auf der Seite steht der Hinweis „kommt in Kürze“ (id video-hinweis), weil der Knopf „Erklärvideo ansehen“ im Programm hierher führt. Ist das Video online: den Hinweis löschen, beim Abschnitt „hidden“ löschen,
+     VIDEO_ADRESSE eintragen, Titelbild als bilder/video.jpg (1280 x 720) dazulegen.
+     Nur ein Bild mit Verweis, kein eingebetteter Spieler: So lädt die Seite nichts von fremden Servern (steht unten im Datenschutz). -->
+<section id="video" hidden>
+<h2>Das Ganze als Video</h2>
+<p>In Ruhe erklärt, mit derselben Familie.</p>
+<a class="film" href="VIDEO_ADRESSE" target="_blank" rel="noopener"><img src="bilder/video.jpg" alt="Titelbild des Erklärvideos" width="1280" height="720"><span>▶ Video auf YouTube ansehen</span></a>
+</section>
+
+<h2 id="schritte">Schritt für Schritt</h2>
+<p>Sie müssen nicht alles auf einmal machen. Jeder Schritt geht auch später.</p>
+<ol class="schritte">
+  <li id="einrichten">
+    <h3>Einrichten und freischalten</h3>
+    <p>Klicken Sie die heruntergeladene ZIP-Datei mit der rechten Maustaste an und wählen Sie „Alle extrahieren“. Im neuen Ordner öffnen Sie „HexWerk Stammbaum Setup“ mit einem Doppelklick.</p>
+    <p>Zeigt Windows „Der Computer wurde durch Windows geschützt“? Das kommt bei neuen Programmen vor. Klicken Sie auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.</p>
+    <p>Danach klicken Sie zweimal auf „Ja“: einmal zum Einrichten, einmal zum Starten.</p>
+    <p>Beim ersten Start geben Sie einmal Ihre Bestellnummer ein. Sie steht in der Bestätigung Ihres Kaufs. Bei Etsy besteht sie nur aus Ziffern. Bei Digistore24 heißt sie „Bestell-ID“ und besteht aus Buchstaben und Ziffern.</p>
+    <img class="bild schmal" src="bilder/freischalten.png" alt="Feld „Bestellnummer“ und der Knopf „Freischalten“" width="1200" height="363" loading="lazy">
+  </li>
+  <li id="anfangen">
+    <h3>Mit einem Namen anfangen</h3>
+    <p>Zuerst zeigt das Programm eine kurze Übersicht. Klicken Sie dort auf „Los geht’s“, dann auf „Neu anfangen“. Geben Sie Ihrem Stammbaum einen Namen.</p>
+    <img class="bild fenster" src="bilder/neu.png" alt="Fenster „Neuer Stammbaum“ mit dem Namen „Familie Mustermann“ und dem Knopf „Anfangen“" width="1000" height="377" loading="lazy">
+    <p>Danach klicken Sie auf „Erste Person eintragen“. Am einfachsten beginnen Sie mit sich selbst. Name und Geburtstag genügen, alles andere hat Zeit. Wissen Sie ein Datum nicht, lassen Sie es leer.</p>
+    <p>Erst einmal ausprobieren? „Beispielfamilie ansehen“ öffnet die erfundene Familie Mustermann. Dort können Sie nichts kaputt machen.</p>
+  </li>
+  <li id="verwandte">
+    <h3>Eltern, Partner und Kinder dazu</h3>
+    <p>Klicken Sie oben auf „Stammbaum“ und dann auf eine Person, hier auf Jonas. Rechts unter „Verwandte eintragen“ stehen die Knöpfe „+&nbsp;Partner“, „+&nbsp;Kind“ und „+&nbsp;Geschwister“. Fehlen Vater oder Mutter noch, stehen „+&nbsp;Vater“ und „+&nbsp;Mutter“ auch da. Sehen Sie die Knöpfe nicht, rollen Sie rechts mit dem Mausrad nach unten.</p>
+    <img class="bild " src="bilder/verwandte.png" alt="Jonas Mustermann ist im Stammbaum angeklickt, rechts ist der Knopf „+ Kind“ rot umrandet" width="1800" height="1214" loading="lazy">
+    <p>Ein Klick auf „+&nbsp;Kind“ öffnet dieses Fenster. Namen eintragen, „Speichern“, fertig.</p>
+    <img class="bild schmal" src="bilder/kind.png" alt="Fenster „Kind von Jonas Mustermann“ mit Name, Geburtstag und Geburtsort" width="1100" height="1103" loading="lazy">
+  </li>
+  <li id="angaben">
+    <h3>Fotos, Berufe und Geschichten festhalten</h3>
+    <p>Öffnen Sie oben „Personen“, wählen Sie links jemanden aus und klicken Sie auf „Bearbeiten“.</p>
+    <img class="bild " src="bilder/person.png" alt="Seite „Personen“, der Knopf „Bearbeiten“ ist rot umrandet" width="1600" height="810" loading="lazy">
+    <p>Das Fenster hat mehrere Reiter: „Angaben“, „Familie“, „Fotos“, „Geschichten und Notizen“ und „Quellen und Urkunden“. Wissen Sie ein Datum nicht genau, schreiben Sie zum Beispiel „um 1936“ oder „vor 1900“.</p>
+    <img class="bild " src="bilder/bearbeiten.png" alt="Fenster „Person bearbeiten“ mit den Reitern" width="1600" height="888" loading="lazy">
+  </li>
+  <li id="ansehen">
+    <h3>Den Stammbaum ansehen</h3>
+    <p>Oben unter „Stammbaum“ sehen Sie die ganze Familie, nur die Vorfahren, nur die Nachkommen oder beides. Mit dem Mausrad wird das Bild größer oder kleiner, mit gedrückter Maustaste verschieben Sie es.</p>
+    <img class="bild " src="bilder/uebersicht.png" alt="Das ganze Programmfenster mit der Beispielfamilie" width="1600" height="1000" loading="lazy">
+    <p>Unten bei „Familien“ blenden Sie einzelne Familien aus und wieder ein. Was dort ausgeblendet ist, fehlt auch auf dem Poster und im Familienbuch.</p>
+  </li>
+  <li id="luecken">
+    <h3>Lücken finden und Verwandte fragen</h3>
+    <p>„Was fehlt noch?“ unten links zeigt, wo Angaben fehlen.</p>
+    <img class="bild schmal" src="bilder/luecken.png" alt="Fenster „Was fehlt noch?“ mit der Liste der Lücken" width="1240" height="1038" loading="lazy">
+    <p>Über „Fragebogen für Verwandte“ drucken Sie Fragen zum Ausfüllen mit der Hand. Darauf steht nur, was noch fehlt.</p>
+  </li>
+  <li id="poster">
+    <h3>Als Poster drucken</h3>
+    <p>Öffnen Sie „Tafel &amp; Poster“ und wählen Sie links Art und Vorlage. „Größe aussuchen“ zeigt, wie groß das Poster wird und wie gut man die Schrift lesen kann.</p>
+    <img class="bild " src="bilder/poster.png" alt="Fertiges Poster der Familie Mustermann" width="1500" height="1061" loading="lazy">
+    <p>Zu Hause drucken Sie über „Drucken …“. Für die Druckerei gibt es eine eigene Anleitung: <a href="/drucken/#poster">Poster drucken lassen</a>.</p>
+  </li>
+  <li id="buch">
+    <h3>Ein Familienbuch gestalten</h3>
+    <p>Öffnen Sie „Familienbuch“. Das Buch entsteht von selbst aus Ihren Angaben. Links bestimmen Sie Titel, Titelfoto, Vorwort und zusätzliche Seiten.</p>
+    <img class="bild " src="bilder/buch.png" alt="Titelseite und eine Seite aus dem Familienbuch" width="1500" height="1040" loading="lazy">
+    <p>Auch hier geht beides: selbst drucken oder <a href="/drucken/#buch">das Buch drucken lassen</a>.</p>
+  </li>
+  <li id="sichern">
+    <h3>Sicher aufheben</h3>
+    <p>An jedem Tag, an dem Sie etwas eintragen, sichert das Programm von selbst auf diesem PC. Falls der PC einmal kaputtgeht: Speichern Sie ab und zu diesen Stammbaum mit allen Fotos in eine Datei. Klicken Sie oben auf den Namen des Stammbaums und dann auf „Sicherung speichern“.</p>
+    <p>Die Datei liegt unter „Dokumente › HexWerk Stammbaum › Sicherung“. Kopieren Sie sie auf einen USB-Stick. Haben Sie mehrere Stammbäume, sichern Sie bitte jeden einzeln.</p>
+    <img class="bild klein" src="bilder/sicherung.png" alt="Menü am Namen des Stammbaums, „Sicherung speichern“ ist rot umrandet" width="791" height="1224" loading="lazy">
+  </li>
+</ol>
+
+<h2 id="fragen">Häufige Fragen</h2>
+<div class="gitter" style="margin-top:14px">
+  <div class="karte"><h3>Ich habe schon einen Stammbaum in einem anderen Programm</h3><p>Speichern Sie ihn dort als GEDCOM-Datei, sie endet auf „.ged“. Dateien mit der Endung „.ahn“ gehen auch direkt. Klicken Sie dann auf der Startseite von HexWerk Stammbaum auf „Datei einlesen“. Haben Sie schon jemanden eingetragen, finden Sie es oben beim Klick auf den Namen des Stammbaums. Wählen Sie, woher die Datei kommt. Daraus wird ein eigener Stammbaum, Ihre alte Datei bleibt unverändert.</p></div>
+  <div class="karte"><h3>Welche Fotos gehen?</h3><p>JPG und PNG. Fotos vom iPhone sind oft im Format HEIC, das geht nicht. So wird ein JPG daraus: Öffnen Sie das Bild in Windows mit „Fotos“, klicken Sie oben auf die drei Punkte und auf „Speichern unter“, und wählen Sie als Dateityp „JPG“.</p></div>
+  <div class="karte"><h3>Wie trage ich Adoptiv-, Stief- oder Pflegekinder ein?</h3><p>Tragen Sie das Kind ein wie jedes andere. Klicken Sie dann im Stammbaum auf die Ringe zwischen den Eltern, oder auf „Partner“, wenn dort keine Ringe sind. Neben jedem Kind steht eine Auswahl, zum Beispiel „adoptiert“ oder „Stiefkind“.</p></div>
+  <div class="karte"><h3>Ich habe etwas falsch gemacht</h3><p>Klicken Sie oben auf „Rückgängig“ (der Pfeil nach links). Einen älteren Stand holen Sie am Namen des Stammbaums mit „Sicherung zurückholen“ wieder.</p></div>
+  <div class="karte"><h3>Ich bekomme einen neuen PC</h3><p>Klicken Sie auf dem alten PC auf den Namen des Stammbaums, dann auf „Sicherung speichern“. Jeden Stammbaum bitte einzeln. Die Datei liegt unter „Dokumente › HexWerk Stammbaum › Sicherung“, kopieren Sie sie auf einen USB-Stick. Auf dem neuen PC richten Sie das Programm ein und geben dieselbe Bestellnummer ein. Dann klicken Sie auf „Datei einlesen“, „Eigene Sicherung zurückholen“ und „Datei auswählen“. Der alte PC wird abgemeldet: Dort können Sie Ihre Stammbäume noch ansehen, drucken und speichern, aber nicht mehr ändern.</p></div>
+  <div class="karte"><h3>Die Schrift ist mir zu klein</h3><p>Klicken Sie oben auf „Einstellungen“ (das Zahnrad) und dann auf „Schrift“. Dort gibt es fünf Größen.</p></div>
+  <div class="karte"><h3>Wie sind zwei Menschen miteinander verwandt?</h3><p>Öffnen Sie oben „Personen“, wählen Sie links jemanden aus und klicken Sie auf „Wie verwandt mit …?“. Wählen Sie dann die zweite Person aus, und das Programm nennt die Verwandtschaft.</p></div>
+  <div class="karte"><h3>Kann ich mehrere Stammbäume anlegen?</h3><p>Ja. Klicken Sie oben auf den Namen des Stammbaums und dann auf „Neuen Stammbaum anfangen“.</p></div>
+  <div class="karte"><h3>Wer sieht meine Daten?</h3><p>Nur Sie. Alle Angaben und Fotos liegen auf Ihrem PC. Beim Freischalten, kurz bei jedem Start mit Internet, bei „Jetzt holen“ (neue Fassung laden) und beim Entfernen meldet sich das Programm bei HexWerk. So prüft es, ob Ihre Bestellnummer auf diesem PC gilt und ob es eine neue Fassung gibt. Übertragen werden nur die Bestellnummer und eine anonyme Kennung des PCs, niemals Ihre Familiendaten.</p></div>
+</div>
+
+<footer id="impressum">
+  <p>Fragen zum Programm? Schreiben Sie an HexWerk, am besten über den Shop, in dem Sie gekauft haben.</p>
+  <h3>Impressum</h3>
+  <p>HexWerk<br>Inhaber: Alexander Henzel<br>c/o Autorenglück #55815<br>Albert-Einstein-Str. 47<br>02977 Hoyerswerda<br>Deutschland</p>
+  <p>E-Mail: <a href="mailto:hexwerk.shop@proton.me">hexwerk.shop@proton.me</a><br>Kleinunternehmer gemäß § 19 UStG – es wird keine Umsatzsteuer ausgewiesen.</p>
+  <h3>Datenschutz</h3>
+  <p>Diese Seite setzt keine Cookies und lädt keine fremden Inhalte. Sie liegt bei GitHub Pages (GitHub Inc., USA). GitHub verarbeitet beim Aufruf technisch nötige Daten wie Ihre IP-Adresse. Auch das Programm sieht beim Start auf dieser Seite nach, ob es eine neue Fassung gibt. Dabei gilt dasselbe. Ihre Stammbaum-Daten bleiben auf Ihrem PC, diese Seite bekommt sie nicht.</p>
+</footer>
+</main>
+</body>
+</html>
