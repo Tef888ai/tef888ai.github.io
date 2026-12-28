@@ -1,6 +1,6 @@
-/* Waben-Hintergrund für alle Seiten, läuft beim Scrollen mit. Gebaut mit Startseite/Aenderung_Waben_2026-12-28/waben2.py */
-html { background: #0b141e; }
+/* Waben-Hintergrund für alle Seiten, läuft beim Scrollen mit. Gebaut mit Startseite/Aenderung_Waben_2026-12-28/waben3.py */
+html { background: #091019; }
 body { background: transparent; position: relative; min-height: 100vh; min-height: 100lvh; }
-body::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url(/waben_pc_2.svg) top center / 100% auto repeat-y; }
-@media (max-width: 699px) { body::before { background-image: url(/waben_handy_2.svg); } }
+body::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url(/waben_pc_3.svg) top center / 100% auto repeat-y; }
+@media (max-width: 699px) { body::before { background-image: url(/waben_handy_3.svg); } }
 @media print { body::before { display: none; } }
