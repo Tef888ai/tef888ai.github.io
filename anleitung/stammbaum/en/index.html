@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How it works: HexWerk Family Tree step by step | HexWerk</title>
+<meta name="description" content="Step-by-step guide to HexWerk Family Tree with pictures: install it, add relatives, save photos and stories, print posters and a family book, make backups.">
+<link rel="alternate" hreflang="de" href="https://tef888ai.github.io/anleitung/stammbaum/">
+<link rel="alternate" hreflang="en" href="https://tef888ai.github.io/anleitung/stammbaum/en/">
+<link rel="alternate" hreflang="x-default" href="https://tef888ai.github.io/anleitung/stammbaum/">
+<meta property="og:title" content="How it works: HexWerk Family Tree step by step">
+<meta property="og:description" content="Install it, add relatives, print posters and a family book: the guide with pictures.">
+<meta property="og:image" content="https://tef888ai.github.io/hw_logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://tef888ai.github.io/anleitung/stammbaum/en/">
+<link rel="icon" href="/hw_logo.png">
+<style>
+  /* Farben und Karten wie auf der HexWerk-Startseite */
+  :root { --navy: #0b141e; --karte: #172536; --linie: #26384d; --hell: #f2f4f5; --grau: #a9bacb; --blau: #3987e5; --gruen: #2fd39a; --rot: #ff4d4d; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--navy); color: var(--hell); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.55; padding: 24px 16px 48px; }
+  main { max-width: 1040px; margin: 0 auto; }
+  a { color: var(--gruen); }
+  .marke { display: inline-flex; align-items: center; gap: 14px; margin-bottom: 26px; color: var(--hell); text-decoration: none; }
+  .marke img { width: 56px; height: 56px; border-radius: 14px; }
+  .marke b { font-size: 22px; letter-spacing: -.4px; }
+  .marke span, h1 span { background: linear-gradient(90deg, var(--blau), var(--gruen)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  h1 { font-size: clamp(30px, 5.2vw, 44px); line-height: 1.15; letter-spacing: -.8px; margin-bottom: 14px; }
+  .lead { font-size: 19px; max-width: 780px; margin-bottom: 26px; }
+  .wahl { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-bottom: 18px; }
+  .wahl a { display: flex; align-items: center; gap: 18px; background: var(--karte); border: 2px solid var(--blau); border-radius: 16px; padding: 18px 20px; color: var(--hell); text-decoration: none; }
+  .wahl a:hover, .wahl a:focus-visible { border-color: var(--gruen); outline: none; }
+  .wahl svg { flex: 0 0 64px; width: 64px; height: 64px; }
+  .wahl b { display: block; font-size: 21px; line-height: 1.25; }
+  .wahl small { display: block; font-size: 16px; color: var(--grau); margin-top: 3px; }
+  h2 { font-size: 29px; line-height: 1.2; letter-spacing: -.4px; margin: 52px 0 8px; scroll-margin-top: 16px; }
+  h2 + p { color: var(--grau); margin-bottom: 20px; max-width: 780px; }
+  ol.schritte { list-style: none; counter-reset: s; display: grid; gap: 14px; }
+  ol.schritte > li { counter-increment: s; position: relative; background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; padding: 20px 22px 20px 82px; }
+  ol.schritte > li::before { content: counter(s); position: absolute; left: 20px; top: 18px; width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--blau), var(--gruen)); color: var(--navy); font-weight: 800; font-size: 21px; display: flex; align-items: center; justify-content: center; }
+  h3 { font-size: 20px; line-height: 1.3; margin-bottom: 5px; }
+  li p + p { margin-top: 9px; }
+  .woerter { margin: 10px 0 0 20px; display: grid; gap: 6px; } .woerter b { color: var(--gruen); }
+  .wo { display: inline-block; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 2px 11px; margin-bottom: 8px; border: 1px solid var(--blau); color: #a9cdf7; }
+  .wo.dr { border-color: var(--gruen); color: var(--gruen); }
+  .bild { display: block; width: 100%; height: auto; border-radius: 10px; margin-top: 16px; background: #fff; border: 1px solid var(--linie); }
+  .bild.schmal { max-width: 620px; border: 0; border-radius: 3.6% / 4.7%; }
+  .bild.fenster { max-width: 620px; border: 0; border-radius: 0; background: none; }
+  .zeichnung { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; margin-top: 18px; }
+  .zeich { display: block; flex: 0 1 290px; width: 100%; max-width: 290px; height: auto; }
+  .breit .zeich { flex-basis: 480px; max-width: 480px; }
+  .legende { list-style: none; display: grid; gap: 14px; flex: 1 1 240px; }
+  .legende li { display: flex; gap: 12px; align-items: flex-start; color: var(--grau); line-height: 1.4; }
+  .legende i { flex: 0 0 26px; height: 20px; margin-top: 3px; border: 4px solid; border-radius: 4px; }
+  .legende b { display: block; color: var(--hell); }
+  .tipp { background: rgba(47, 211, 154, .09); border: 1px solid rgba(47, 211, 154, .45); border-radius: 14px; padding: 16px 20px; margin-top: 16px; }
+  .tipp b:first-child { color: var(--gruen); }
+  .gitter { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-top: 18px; }
+  .karte { background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; padding: 20px 22px; }
+  .karte p { color: var(--grau); }
+  .karte p b { color: var(--hell); }
+  .druckereien a.knopf { display: inline-block; background: var(--gruen); color: var(--navy); font-weight: 800; border-radius: 999px; padding: 11px 22px; text-decoration: none; margin-top: 14px; }
+  .werb { font-size: 13px; color: var(--grau); margin-top: 12px; }
+  footer { margin-top: 56px; border-top: 1px solid var(--linie); padding-top: 20px; font-size: 14px; color: var(--grau); }
+  footer h3 { color: var(--hell); font-size: 15px; margin-bottom: 6px; }
+  footer p { margin-bottom: 12px; max-width: 780px; }
+  footer a { color: var(--grau); }
+  @media (min-width: 760px) { .wahl { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gitter { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { ol.schritte > li { padding: 72px 18px 18px; } ol.schritte > li::before { left: 18px; } .wo { position: absolute; right: 18px; top: 26px; margin: 0; } h2 { font-size: 25px; margin-top: 42px; } }
+  .springen { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 10px; }
+  .springen a { background: var(--karte); border: 1px solid var(--blau); border-radius: 999px; padding: 8px 15px; color: var(--hell); font-size: 16px; text-decoration: none; }
+  .springen a:hover, .springen a:focus-visible { border-color: var(--gruen); outline: none; }
+  ol.schritte > li { scroll-margin-top: 16px; } ol.schritte .bild + p { margin-top: 16px; } .bild.klein { max-width: 380px; border: 0; border-radius: 14px; }
+  .film { display: block; position: relative; border: 2px solid var(--blau); border-radius: 16px; overflow: hidden; color: var(--hell); text-decoration: none; } .film img { display: block; width: 100%; height: auto; }
+  .film span { position: absolute; left: 0; right: 0; bottom: 0; background: rgba(11, 20, 30, .88); padding: 13px 20px; font-weight: 700; }
+  .kopf { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+  .kopf .marke { margin-bottom: 0; }
+  footer .fusslinks { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 14px; }
+.sprachwahl { position: relative; margin-left: auto; flex: 0 0 auto; z-index: 30; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+.sprachwahl summary { list-style: none; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px 0 10px; box-sizing: border-box;
+  border: 1px solid var(--blau, #3987e5); border-radius: 999px; background: var(--karte, #172536); color: var(--hell, #f2f4f5);
+  font-size: 14px; font-weight: 600; line-height: 1; cursor: pointer; user-select: none; -webkit-user-select: none; white-space: nowrap; }
+.sprachwahl summary::-webkit-details-marker { display: none; }
+.sprachwahl summary::marker { content: ""; }
+.sprachwahl summary:hover { border-color: var(--gruen, #2fd39a); }
+.sprachwahl summary:focus-visible { outline: 2px solid var(--gruen, #2fd39a); outline-offset: 2px; }
+.sprachwahl .flagge { width: 24px; height: 16px; flex: 0 0 24px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .28); }
+.sprachwahl .pfeil { width: 10px; height: 10px; flex: 0 0 10px; transition: transform .15s; }
+.sprachwahl[open] .pfeil { transform: rotate(180deg); }
+.sprachwahl ul { position: absolute; right: 0; top: calc(100% + 6px); min-width: 190px; list-style: none; margin: 0; padding: 6px;
+  background: var(--karte, #172536); border: 1px solid var(--linie, #26384d); border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+.sprachwahl li { margin: 0; padding: 0; }
+.sprachwahl li a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px; border-radius: 8px;
+  color: var(--hell, #f2f4f5); text-decoration: none; font-size: 15px; font-weight: 500; }
+.sprachwahl li a:hover, .sprachwahl li a:focus-visible { background: var(--blau, #3987e5); outline: none; }
+.sprachwahl li a[aria-current] { font-weight: 700; }
+.sprachwahl .haken { margin-left: auto; padding-left: 12px; color: var(--gruen, #2fd39a); font-weight: 800; }
+.sprachwahl li a:hover .haken, .sprachwahl li a:focus-visible .haken { color: #fff; }
+</style>
+<link rel="stylesheet" href="/waben.css?v=2">
+</head>
+<body>
+<main>
+<div class="kopf">
+  <a class="marke" href="/en/"><img src="/hw_logo.png" alt="HexWerk logo" width="56" height="56"><b>Hex<span>Werk</span></b></a>
+  <details class="sprachwahl" id="sprachwahl"><summary aria-label="Choose language: English" title="Choose language"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-en"/></svg><span>English</span><svg class="pfeil" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><ul aria-label="Languages"><li><a href="/anleitung/stammbaum/" hreflang="de" lang="de"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-de"/></svg><span>Deutsch</span></a></li><li><a href="/anleitung/stammbaum/en/" hreflang="en" lang="en" aria-current="page"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-en"/></svg><span>English</span><span class="haken" aria-hidden="true">✓</span></a></li></ul></details>
+</div>
+
+<h1>How it works: <span>HexWerk Family Tree</span></h1>
+<p class="lead">From the first name to the finished poster: here you can see every step with a picture. The pictures show the Mustermann family, the sample family in the program.</p>
+<nav class="springen" aria-label="Jump to a step">
+  <a href="#install">Get started</a><a href="#relatives">Relatives</a><a href="#details">Photos and stories</a><a href="#view">View</a><a href="#gaps">Find the gaps</a><a href="#poster">Poster</a><a href="#book">Family book</a><a href="#backup">Backup</a><a href="#questions">Questions</a>
+</nav>
+
+<h2 id="steps">Step by step</h2>
+<p>You don’t have to do everything at once. You can come back to any step later.</p>
+<ol class="schritte">
+  <li id="install">
+    <h3>Install and activate</h3>
+    <p>The download is a ZIP file called “HexWerk_Family_Tree.zip”. You will usually find it in your “Downloads” folder. Right-click it, choose “Extract All” and then click “Extract”. A new folder opens. In it, double-click “HexWerk Family Tree Setup”. You don’t need administrator rights.</p>
+    <p>Does Windows say “Windows protected your PC”? That can happen with new programs. Click “More info” and then “Run anyway”.</p>
+    <p>If you see the message “Your antivirus program is still checking the setup”, please wait about half a minute. The setup will then start by itself.</p>
+    <p>Then click “Yes” twice: once to install the program and once to start it. When you open the program for the first time, the antivirus message may appear once more.</p>
+    <p>On your desktop and in the Start menu, the program is called “HexWerk Stammbaum”. Stammbaum is the German word for family tree.</p>
+    <p>The first time you start the program, enter your order number once and click “Activate”. You need an internet connection for this step. You will find the order number in your purchase confirmation. On Etsy, it has digits only. On Digistore24, it is called “order ID” and has letters and digits.</p>
+    <img class="bild schmal" src="bilder/freischalten.png" alt="The “Order number” field and the “Activate” button" width="1200" height="356" loading="lazy">
+  </li>
+  <li id="start">
+    <h3>Start with one name</h3>
+    <p>First, the program shows you a short overview. Click “Let’s go”, then “Start a new tree”. Type a name for your family tree and click “Start”.</p>
+    <img class="bild fenster" src="bilder/neu.png" alt="The “New family tree” window with the name “Mustermann family” and the “Start” button" width="1000" height="375" loading="lazy">
+    <p>Then click “Add first person”. It is easiest to begin with yourself. Your name and date of birth are enough. Everything else can wait. If you don’t know a date, just leave it empty. When you are done, click “Save”.</p>
+    <p>Want to try things out first? “Explore the sample family” opens the Mustermann family. You can safely try out everything there.</p>
+  </li>
+  <li id="relatives">
+    <h3>Add parents, partners and children</h3>
+    <p>Click “Family tree” at the top and then click a person, in this picture Jonas. On the right, under “Add relatives”, you will find the buttons “+&nbsp;Partner”, “+&nbsp;Child” and “+&nbsp;Sibling”. If the father or mother is still missing, “+&nbsp;Father” and “+&nbsp;Mother” are there, too. Can’t see the buttons? Scroll down on the right with the mouse wheel.</p>
+    <img class="bild" src="bilder/verwandte.png" alt="Jonas Mustermann is selected in the family tree, and the “+ Child” button on the right has a red outline" width="1800" height="1228" loading="lazy">
+    <p>Click “+&nbsp;Child” to open this window. Enter the name, click “Save”, and you’re done.</p>
+    <img class="bild schmal" src="bilder/kind.png" alt="The “Child of Jonas Mustermann” window with name, date of birth and place of birth" width="1100" height="1107" loading="lazy">
+  </li>
+  <li id="details">
+    <h3>Add photos, jobs and stories</h3>
+    <p>Open “People” at the top, choose someone on the left and click “Edit”.</p>
+    <img class="bild" src="bilder/person.png" alt="The “People” page, the “Edit” button has a red outline" width="1600" height="804" loading="lazy">
+    <p>The window has several tabs: “Details”, “Family”, “Photos”, “Stories and notes” and “Sources and records”. Not sure about a date? Enter “about 1936” or “before 1900”, for example.</p>
+    <img class="bild" src="bilder/bearbeiten.png" alt="The “Edit person” window with its tabs" width="1600" height="861" loading="lazy">
+    <p>To add a picture, open the “Photos” tab and click “+&nbsp;Add photos”. When you are done, click “Save”.</p>
+  </li>
+  <li id="view">
+    <h3>View your family tree</h3>
+    <p>Under “Family tree” at the top, you can see the whole family, only the ancestors, only the descendants or both. Turn the mouse wheel to zoom in or out. To move the picture, hold down the left mouse button and move the mouse.</p>
+    <img class="bild" src="bilder/uebersicht.png" alt="The whole program window with the sample family" width="1600" height="1000" loading="lazy">
+    <p>At the bottom, next to “Families”, click a family to hide it. Click it again to show it. Families you hide there are also left out of the poster and the family book.</p>
+  </li>
+  <li id="gaps">
+    <h3>Find the gaps and ask relatives</h3>
+    <p>“What’s missing?” at the bottom left shows you where details are missing.</p>
+    <img class="bild schmal" src="bilder/luecken.png" alt="The “What’s missing?” window with the list of gaps" width="1240" height="1038" loading="lazy">
+    <p>Click “Questionnaire for relatives&nbsp;…” at the bottom of this window to print questions that can be answered by hand. The questionnaire only asks for what is still missing.</p>
+  </li>
+  <li id="poster">
+    <h3>Print a poster</h3>
+    <p>Open “Charts &amp; posters” and choose a chart and a template on the left. “Choose size” shows you how big the poster will be and how easy the text is to read.</p>
+    <img class="bild" src="bilder/poster.png" alt="Finished poster of the Mustermann family" width="1500" height="1000" loading="lazy">
+    <p>To print at home, click “Print&nbsp;…”. No large printer? “Choose size” also shows posters made of several sheets that you glue together.</p>
+    <p>For a print shop, click “Save file for the print shop”. This file has an extra edge to trim off. Please compare the measurements with your print shop’s before you order.</p>
+  </li>
+  <li id="book">
+    <h3>Make a family book</h3>
+    <p>Open “Family book”. The book builds itself from what you have entered. On the left, you choose the title, the title photo, the foreword and extra pages.</p>
+    <img class="bild" src="bilder/buch.png" alt="Title page and one page from the family book" width="1500" height="955" loading="lazy">
+    <p>You can print it yourself with “Print&nbsp;…”. For a print shop, “Save files for the print shop” gives you two files: one with the inside pages and one with the cover. Here, too, please compare the measurements before you order.</p>
+  </li>
+  <li id="backup">
+    <h3>Keep it safe</h3>
+    <p>Every day you enter something, the program automatically saves a backup on this PC. In case your PC ever breaks down, save your family tree with all its photos to a file from time to time. Click the name of the family tree at the top and then “Save backup”.</p>
+    <p>You will find the file in “Documents › HexWerk Family Tree › Backup”. Copy it to a USB drive. If you have more than one family tree, please back up each one separately.</p>
+    <img class="bild klein" src="bilder/sicherung.png" alt="The menu under the name of the family tree, “Save backup” has a red outline" width="784" height="1283" loading="lazy">
+  </li>
+</ol>
+
+<h2 id="questions">Frequently asked questions</h2>
+<div class="gitter" style="margin-top:14px">
+  <div class="karte"><h3>I already have a family tree in another program</h3><p>Save it there as a GEDCOM file. The file name ends in “.ged”. Files ending in “.ahn” work, too. Then click “Import file” on the start page of HexWerk Family Tree. If you have already added someone, click the name of the family tree at the top. You will find “Import file” there. Choose where the file comes from. This creates a separate family tree, and your old file stays unchanged.</p></div>
+  <div class="karte"><h3>Which photos can I use?</h3><p>JPG and PNG. iPhone photos are often in HEIC format, which does not work. To turn one into a JPG, open the picture with “Photos” in Windows, click the three dots at the top, choose “Save as” and select “JPG” as the file type.</p></div>
+  <div class="karte"><h3>How do I add adopted children, stepchildren or foster children?</h3><p>Add the child like any other. In the family tree, click the rings between the parents, or “Partner” if there are no rings. Next to each child, there is a list to choose from, for example “adopted” or “stepchild”.</p></div>
+  <div class="karte"><h3>I made a mistake</h3><p>Click “Undo” at the top (the arrow pointing left). To go back to an older version, click the name of the family tree, then “Restore backup”, and choose a date.</p></div>
+  <div class="karte"><h3>I’m getting a new PC</h3><p>On the old PC, click the name of the family tree and then “Save backup”. Please do this for each family tree. The file is in “Documents › HexWerk Family Tree › Backup”. Copy it to a USB drive. On the new PC, install the program and enter the same order number. Click “Let’s go”, then “Import file”, “Restore your own backup” and “Choose file&nbsp;…”. Choose the file on your USB drive. The old PC is signed out: you can still view, print and save your family trees there, but you can no longer change them.</p></div>
+  <div class="karte"><h3>The text is too small for me</h3><p>Click “Settings” at the top (the gear) and then “Font”. There are five text sizes.</p></div>
+  <div class="karte"><h3>How are two people related?</h3><p>Open “People” at the top, choose someone on the left and click “Related to&nbsp;…?”. Then choose the second person. The program tells you in one sentence how the two are related and shows the connection, person by person.</p></div>
+  <div class="karte"><h3>Can I make more than one family tree?</h3><p>Yes. Click the name of the family tree at the top and then “+ Start a new family tree”.</p></div>
+  <div class="karte"><h3>Letter or A4?</h3><p>Both work. Click “Settings” at the top and then “Language (Sprache)”. Under “Paper”, choose “US Letter” or “A4”. This applies to posters, the family book and everything else you print.</p></div>
+  <div class="karte"><h3>The program is in German</h3><p>This can happen if the German version was used on this PC before. Click “Einstellungen” at the top (the gear), then “Sprache (Language)” and “English”. Everything you have entered stays as it is.</p></div>
+  <div class="karte"><h3>Who can see my data?</h3><p>Only you. All details and photos are stored on your PC. The program contacts HexWerk when you activate it, briefly each time it starts with an internet connection, when you click “Get it now” to download a new version, and when you uninstall it. This is how it checks that your order number is valid on this PC and whether there is a new version. Only the order number and an anonymous ID for the PC are sent, never your family data.</p></div>
+</div>
+
+<footer>
+  <div class="fusslinks"><a href="/en/">Home page</a><a href="/programme/stammbaum/en/">Get the new version</a><a href="#impressum">Legal notice (Impressum)</a><a href="#datenschutz">Privacy</a></div>
+  <p>Questions about the program? Write to HexWerk, ideally through the shop where you bought it.</p>
+  <h3 id="impressum">Legal notice (Impressum)</h3>
+  <p>HexWerk<br>Owner: Alexander Henzel<br>c/o Autorenglück #55815<br>Albert-Einstein-Str. 47<br>02977 Hoyerswerda<br>Germany</p>
+  <p>E-mail: <a href="mailto:hexwerk.shop@proton.me">hexwerk.shop@proton.me</a><br>Small business under Section 19 of the German VAT Act (UStG) – no VAT is shown.</p>
+  <h3 id="datenschutz">Privacy</h3>
+  <p>This page sets no cookies and loads no content from other sites. It is hosted on GitHub Pages (GitHub Inc., USA). When you open it, GitHub processes technically necessary data such as your IP address. When it starts, the program also checks this website for a new version. The same applies then. Your family tree data stays on your PC and is not sent to this website.</p>
+</footer>
+</main>
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><symbol id="fl-de" viewBox="0 0 5 3" preserveAspectRatio="xMidYMid slice"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#DD0000"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="fl-en" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></symbol></svg>
+<script>(function(){var d=document.getElementById('sprachwahl');document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus();}});})();</script>
+</body>
+</html>
