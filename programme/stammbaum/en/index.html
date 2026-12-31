@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get the new version of HexWerk Family Tree | HexWerk</title>
+<meta name="description" content="Here is how you get the latest version of HexWerk Family Tree. Your family trees and photos will be kept.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://tef888ai.github.io/programme/stammbaum/en/">
+<link rel="icon" href="/hw_logo.png">
+<style>
+  /* Farben und Karten wie auf der HexWerk-Startseite */
+  :root { --navy: #0b141e; --karte: #172536; --linie: #26384d; --hell: #f2f4f5; --grau: #a9bacb; --blau: #3987e5; --gruen: #2fd39a; --rot: #ff4d4d; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--navy); color: var(--hell); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.55; padding: 24px 16px 48px; }
+  main { max-width: 1040px; margin: 0 auto; }
+  a { color: var(--gruen); }
+  .marke { display: inline-flex; align-items: center; gap: 14px; margin-bottom: 26px; color: var(--hell); text-decoration: none; }
+  .marke img { width: 56px; height: 56px; border-radius: 14px; }
+  .marke b { font-size: 22px; letter-spacing: -.4px; }
+  .marke span, h1 span { background: linear-gradient(90deg, var(--blau), var(--gruen)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  h1 { font-size: clamp(30px, 5.2vw, 44px); line-height: 1.15; letter-spacing: -.8px; margin-bottom: 14px; }
+  .lead { font-size: 19px; max-width: 780px; margin-bottom: 26px; }
+  .wahl { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-bottom: 18px; }
+  .wahl a { display: flex; align-items: center; gap: 18px; background: var(--karte); border: 2px solid var(--blau); border-radius: 16px; padding: 18px 20px; color: var(--hell); text-decoration: none; }
+  .wahl a:hover, .wahl a:focus-visible { border-color: var(--gruen); outline: none; }
+  .wahl svg { flex: 0 0 64px; width: 64px; height: 64px; }
+  .wahl b { display: block; font-size: 21px; line-height: 1.25; }
+  .wahl small { display: block; font-size: 16px; color: var(--grau); margin-top: 3px; }
+  h2 { font-size: 29px; line-height: 1.2; letter-spacing: -.4px; margin: 52px 0 8px; scroll-margin-top: 16px; }
+  h2 + p { color: var(--grau); margin-bottom: 20px; max-width: 780px; }
+  ol.schritte { list-style: none; counter-reset: s; display: grid; gap: 14px; }
+  ol.schritte > li { counter-increment: s; position: relative; background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; padding: 20px 22px 20px 82px; }
+  ol.schritte > li::before { content: counter(s); position: absolute; left: 20px; top: 18px; width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--blau), var(--gruen)); color: var(--navy); font-weight: 800; font-size: 21px; display: flex; align-items: center; justify-content: center; }
+  h3 { font-size: 20px; line-height: 1.3; margin-bottom: 5px; }
+  li p + p { margin-top: 9px; }
+  .wo { display: inline-block; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 2px 11px; margin-bottom: 8px; border: 1px solid var(--blau); color: #a9cdf7; }
+  .wo.dr { border-color: var(--gruen); color: var(--gruen); }
+  .bild { display: block; width: 100%; height: auto; border-radius: 10px; margin-top: 16px; background: #fff; border: 1px solid var(--linie); }
+  .bild.schmal { max-width: 620px; border: 0; border-radius: 3.6% / 4.7%; }
+  .zeichnung { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; margin-top: 18px; }
+  .zeich { display: block; flex: 0 1 290px; width: 100%; max-width: 290px; height: auto; }
+  .breit .zeich { flex-basis: 480px; max-width: 480px; }
+  .legende { list-style: none; display: grid; gap: 14px; flex: 1 1 240px; }
+  .legende li { display: flex; gap: 12px; align-items: flex-start; color: var(--grau); line-height: 1.4; }
+  .legende i { flex: 0 0 26px; height: 20px; margin-top: 3px; border: 4px solid; border-radius: 4px; }
+  .legende b { display: block; color: var(--hell); }
+  .tipp { background: rgba(47, 211, 154, .09); border: 1px solid rgba(47, 211, 154, .45); border-radius: 14px; padding: 16px 20px; margin-top: 16px; }
+  .tipp b:first-child { color: var(--gruen); }
+  .gitter { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-top: 18px; }
+  .karte { background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; padding: 20px 22px; }
+  .karte p { color: var(--grau); }
+  .karte p b { color: var(--hell); }
+  .druckereien a.knopf { display: inline-block; background: var(--gruen); color: var(--navy); font-weight: 800; border-radius: 999px; padding: 11px 22px; text-decoration: none; margin-top: 14px; }
+  .werb { font-size: 13px; color: var(--grau); margin-top: 12px; }
+  footer { margin-top: 56px; border-top: 1px solid var(--linie); padding-top: 20px; font-size: 14px; color: var(--grau); }
+  footer h3 { color: var(--hell); font-size: 15px; margin-bottom: 6px; }
+  footer p { margin-bottom: 12px; max-width: 780px; }
+  footer a { color: var(--grau); }
+  @media (min-width: 760px) { .wahl { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gitter { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { ol.schritte > li { padding: 72px 18px 18px; } ol.schritte > li::before { left: 18px; } .wo { position: absolute; right: 18px; top: 26px; margin: 0; } h2 { font-size: 25px; margin-top: 42px; } }
+  .shops { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-top: 6px; }
+  .shops .karte { border: 2px solid var(--blau); }
+  .shops h3 { font-size: 23px; margin-bottom: 8px; }
+  .shops ol { padding-left: 24px; }
+  .shops li { margin-top: 7px; }
+  .shops p { margin-top: 12px; font-size: 16px; }
+  @media (min-width: 760px) { .shops { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .kopf { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+  .kopf .marke { margin-bottom: 0; }
+  footer .fusslinks { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 14px; }
+.sprachwahl { position: relative; margin-left: auto; flex: 0 0 auto; z-index: 30; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+.sprachwahl summary { list-style: none; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px 0 10px; box-sizing: border-box;
+  border: 1px solid var(--blau, #3987e5); border-radius: 999px; background: var(--karte, #172536); color: var(--hell, #f2f4f5);
+  font-size: 14px; font-weight: 600; line-height: 1; cursor: pointer; user-select: none; -webkit-user-select: none; white-space: nowrap; }
+.sprachwahl summary::-webkit-details-marker { display: none; }
+.sprachwahl summary::marker { content: ""; }
+.sprachwahl summary:hover { border-color: var(--gruen, #2fd39a); }
+.sprachwahl summary:focus-visible { outline: 2px solid var(--gruen, #2fd39a); outline-offset: 2px; }
+.sprachwahl .flagge { width: 24px; height: 16px; flex: 0 0 24px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .28); }
+.sprachwahl .pfeil { width: 10px; height: 10px; flex: 0 0 10px; transition: transform .15s; }
+.sprachwahl[open] .pfeil { transform: rotate(180deg); }
+.sprachwahl ul { position: absolute; right: 0; top: calc(100% + 6px); min-width: 190px; list-style: none; margin: 0; padding: 6px;
+  background: var(--karte, #172536); border: 1px solid var(--linie, #26384d); border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+.sprachwahl li { margin: 0; padding: 0; }
+.sprachwahl li a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px; border-radius: 8px;
+  color: var(--hell, #f2f4f5); text-decoration: none; font-size: 15px; font-weight: 500; }
+.sprachwahl li a:hover, .sprachwahl li a:focus-visible { background: var(--blau, #3987e5); outline: none; }
+.sprachwahl li a[aria-current] { font-weight: 700; }
+.sprachwahl .haken { margin-left: auto; padding-left: 12px; color: var(--gruen, #2fd39a); font-weight: 800; }
+.sprachwahl li a:hover .haken, .sprachwahl li a:focus-visible .haken { color: #fff; }
+</style>
+<link rel="stylesheet" href="/waben.css?v=2">
+</head>
+<body>
+<main>
+<div class="kopf">
+  <a class="marke" href="/en/"><img src="/hw_logo.png" alt="HexWerk logo" width="56" height="56"><b>Hex<span>Werk</span></b></a>
+  <details class="sprachwahl" id="sprachwahl"><summary aria-label="Choose language: English" title="Choose language"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-en"/></svg><span>English</span><svg class="pfeil" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><ul aria-label="Languages"><li><a href="/programme/stammbaum/" hreflang="de" lang="de"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-de"/></svg><span>Deutsch</span></a></li><li><a href="/programme/stammbaum/en/" hreflang="en" lang="en" aria-current="page"><svg class="flagge" aria-hidden="true" focusable="false"><use href="#fl-en"/></svg><span>English</span><span class="haken" aria-hidden="true">✓</span></a></li></ul></details>
+</div>
+<h1>Get the <span>new version</span></h1>
+<p class="lead">Here is how you get the latest version of HexWerk Family Tree. Your family trees and photos will be kept.</p>
+<h2 style="margin-top:34px">Where did you buy it?</h2>
+<p>You will find this in your purchase confirmation.</p>
+<div class="shops">
+  <section class="karte"><h3>Digistore24</h3><ol><li>Open the email with your purchase confirmation from Digistore24.</li><li>Click the link to your order.</li><li>Download “HexWerk_Family_Tree.zip”. The latest version is always there.</li></ol><p>The link no longer works? Write to <a href="mailto:hexwerk.shop@proton.me">hexwerk.shop@proton.me</a>.</p></section>
+  <section class="karte"><h3>Etsy</h3><ol><li>Send HexWerk a message on Etsy, ideally from your order.</li><li>“New family tree version” is all you need to write.</li><li>You will then receive the new version.</li></ol></section>
+</div>
+<h2>How to install it</h2>
+<p>It works just like the first time.</p>
+<ol class="schritte"><li><h3>Unzip the file</h3><p>You will usually find “HexWerk_Family_Tree.zip” in your “Downloads” folder. Right-click it, choose “Extract All” and then click “Extract”. A new folder opens.</p></li><li><h3>Open the setup program</h3><p>In the new folder, double-click “HexWerk Family Tree Setup”. If Windows shows a blue warning, click “More info” and then “Run anyway”. If HexWerk Family Tree is still open, save your entries first. The setup asks whether to install the new version and whether to close the open program. Click “Yes” each time.</p></li><li><h3>Done</h3><p>Click “Yes” at the end. HexWerk Family Tree starts in the new version, with all your people and photos. You don’t need to enter your order number again.</p></li></ol>
+<footer>
+  <div class="fusslinks"><a href="/en/">Home page</a><a href="/anleitung/stammbaum/en/">Step-by-step guide</a><a href="#impressum">Legal notice (Impressum)</a><a href="#datenschutz">Privacy</a></div>
+  <p>Questions about the program? Write to HexWerk, ideally through the shop where you bought it.</p>
+  <h3 id="impressum">Legal notice (Impressum)</h3>
+  <p>HexWerk<br>Owner: Alexander Henzel<br>c/o Autorenglück #55815<br>Albert-Einstein-Str. 47<br>02977 Hoyerswerda<br>Germany</p>
+  <p>E-mail: <a href="mailto:hexwerk.shop@proton.me">hexwerk.shop@proton.me</a><br>Small business under Section 19 of the German VAT Act (UStG) – no VAT is shown.</p>
+  <h3 id="datenschutz">Privacy</h3>
+  <p>This page sets no cookies and loads no content from other sites. It is hosted on GitHub Pages (GitHub Inc., USA). When you open it, GitHub processes technically necessary data such as your IP address.</p>
+</footer>
+</main>
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><symbol id="fl-de" viewBox="0 0 5 3" preserveAspectRatio="xMidYMid slice"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#DD0000"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="fl-en" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></symbol></svg>
+<script>(function(){var d=document.getElementById('sprachwahl');document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus();}});})();</script>
+</body>
+</html>
